@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.180.0
+
+* Correction d'un crash et d'erreurs de calcul.
+* Périodes concernées : à partir du 08/04/2022.
+* Zones impactées : `variables/prestations/non_contributives/allocation_familiale.py`.
+* Détails :
+  - **Les allocations familiales non contributives (programme Amen social) n'étaient pas calculables** : l'éligibilité appelait une variable inexistante (`pnafn_eligible`).
+  - **Allocation des 6 à 18 ans** : la condition d'âge `(6 <= age) * (age >= 18)` ne retenait que les jeunes de 18 ans et plus ; la formule utilisait le montant des moins de six ans et commençait en juillet 2022. Elle utilise désormais `allocation_familiale_6_18` et commence au 9 novembre 2025, date à laquelle l'arrêté conjoint du 3 novembre 2025 devient exécutoire.
+  - **Allocation des moins de six ans** : elle commence au 8 avril 2022 (arrêté conjoint du 1er avril 2022), au lieu de juin 2020.
+  - **Bénéficiaires** : familles pauvres (`amg_1`) et familles à revenu limité (`amg_2`) non affiliées à un régime de sécurité sociale. Nouvelles variables : `menage_affilie_securite_sociale` (lue sur `couverture_sociale_legale`) et `eligible_allocation_familiale_non_contributive`. Les textes n'excluent pas expressément les familles pauvres affiliées ; la formule suit leur lettre.
+  - Tests : `tests/formulas/prestations/non_contributives/allocation_familiale_non_contributive.yaml`.
+
 ## 0.179.1 - [#549](https://github.com/openfisca/openfisca-tunisia/pull/549)
 
 * Correction d'un crash et d'un double compte.
