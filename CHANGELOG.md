@@ -1,8 +1,8 @@
 # Changelog
 
-### 0.180.0
+## 0.180.0 - [#551](https://github.com/openfisca/openfisca-tunisia/pull/551)
 
-* Correction d'un crash et d'erreurs de calcul.
+* Évolution du système socio-fiscal : correction d'un crash et d'erreurs de calcul, nouvelles variables.
 * Périodes concernées : à partir du 08/04/2022.
 * Zones impactées : `variables/prestations/non_contributives/allocation_familiale.py`.
 * Détails :
