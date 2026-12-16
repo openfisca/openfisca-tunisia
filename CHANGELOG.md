@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.179.0 - [#550](https://github.com/openfisca/openfisca-tunisia/pull/550)
+
+* Amélioration technique.
+* Zones impactées : `openfisca_tunisia/cas_types/` (nouveau), `tests/test_cas_types_canoniques.py` (nouveau).
+* Détails :
+  - **Cas types canoniques** : cinq ménages fictifs (célibataire au SMIG ; couple, 2 enfants, 3 SMIG ; couple bi-actif du public, 1 enfant, 4 + 2 SMIG ; retraité seul, pension de 2 SMIG ; couple, 3 enfants, SMIG, transfert monétaire permanent) définis dans `canoniques.yaml` par leurs seuls attributs législatifs, montants en multiples du SMIG 48 h (`marche_travail.smig_48h_mensuel`).
+  - `openfisca_tunisia.cas_types.situation(nom, annee, **modifications)` construit la situation en variables natives (`salaire_de_base`, `marie`, `male`, enfants personnes à charge du foyer du déclarant principal) ; salaire imposable, nombre d'enfants à charge, qualité de chef de famille, impôts et transferts sont calculés par le modèle. Un cas amendé est un cas de base plus des modifications explicites.
+  - Convention de couple : l'époux est déclarant principal et chef de famille, les enfants sont à sa charge, l'épouse déclare dans son propre foyer fiscal.
+  - Valeurs attendues 2021 et 2024 (cotisations, salaire imposable, revenu net, déduction pour charges de famille, IRPP, contribution sociale de solidarité, transfert monétaire permanent), recalculées à la main dans le test.
+
 ## 0.178.0 - [#545](https://github.com/openfisca/openfisca-tunisia/pull/545)
 
 * Évolution du système socio-fiscal.
