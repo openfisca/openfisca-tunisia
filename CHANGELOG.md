@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.179.0 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
+## 0.179.0 - [#550](https://github.com/openfisca/openfisca-tunisia/pull/550)
 
 * Amélioration technique.
 * Zones impactées : `openfisca_tunisia/cas_types/` (nouveau), `tests/test_cas_types_canoniques.py` (nouveau).
