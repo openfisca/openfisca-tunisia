@@ -1,0 +1,15 @@
+# deduction_rente (foyer fiscal) somme la rente (individuelle) des membres (issue #548).
+# Avant correction : ValueError, rente demandée pour l'entité foyers_fiscaux.
+
+- name: "Rentes de deux membres du foyer"
+  period: 2024
+  input:
+    individus:
+      a:
+        rente: 1000
+      b:
+        rente: 300
+    foyer_fiscal:
+      declarants: [a, b]
+  output:
+    deduction_rente: 1300

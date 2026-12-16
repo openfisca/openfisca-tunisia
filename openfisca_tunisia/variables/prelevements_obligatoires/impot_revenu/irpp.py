@@ -208,9 +208,10 @@ class deduction_rente(Variable):
     definition_period = YEAR
 
     def formula(foyer_fiscal, period):
-        rente = foyer_fiscal("rente", period=period)
+        # rente est définie pour l'individu : on somme les rentes des membres du foyer.
+        rente = foyer_fiscal.members("rente", period=period)
 
-        return rente  # TODO:
+        return foyer_fiscal.sum(rente)  # TODO:
 
 
 class deduction_assurance_vie(Variable):
