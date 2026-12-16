@@ -4,13 +4,17 @@ from openfisca_tunisia.variables.base import *  # noqa analysis:ignore
 class impots_directs(Variable):
     value_type = float
     entity = Individu
-    label = "Impôts directs"
+    label = "Impôts directs (montant négatif, porté par un seul membre du foyer fiscal)"
     definition_period = YEAR
 
     def formula(individu, period):
+        # L'IRPP est dû par le foyer fiscal : il n'est porté que par un membre (le premier
+        # du foyer dans la simulation) pour ne pas être compté une fois par membre, et il est
+        # négatif puisque revenu_disponible_individuel additionne ses composantes.
         irpp = individu.foyer_fiscal("irpp", period=period)
+        premier_membre = individu.foyer_fiscal.members_position == 0
 
-        return irpp
+        return where(premier_membre, -irpp, 0)
 
 
 class prestations_sociales(Variable):
