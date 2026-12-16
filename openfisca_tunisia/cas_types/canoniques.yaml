@@ -1,0 +1,43 @@
+# Cas types canoniques : ménages fictifs définis par leurs seuls attributs législatifs.
+#
+# Montants : multiples du SMIG mensuel du régime 48 h au 1er janvier de l'année simulée
+# (paramètre marche_travail.smig_48h_mensuel), versés chaque mois de l'année.
+# Les valeurs attendues sont dans tests/test_cas_types_canoniques.py ; le constructeur est
+# openfisca_tunisia.cas_types.situation(nom, annee, **modifications).
+#
+# Conventions (voir openfisca_tunisia/cas_types/__init__.py) :
+# - personne de référence : homme ; s'il a un conjoint, il est marié, déclarant principal de son
+#   foyer fiscal et chef de famille (chef_de_famille = veuf | marié & homme | divorcé & enfants) ;
+#   les enfants sont personnes à charge de son foyer ;
+# - conjoint : femme mariée, déclarante de son propre foyer fiscal (non chef de famille) ;
+# - âges : âge révolu constant toute l'année (adultes nés le 1er janvier, enfants nés un 15 décembre) ;
+#   personne de référence de 40 ans (67 ans si retraitée), conjoint de 38 ans ;
+# - régime : régime de sécurité sociale des actifs du ménage (rsna : salariés du privé, CNSS ;
+#   salarie_cnrps : agents publics) ; la pension relève du régime des salariés du privé (rsna) ;
+# - transfert_monetaire_permanent : ménage admis au programme Amen social (éligibilité posée).
+
+celibataire_smig:
+  libelle: Célibataire au SMIG (privé)
+  salaires_smig: [1]
+
+couple_2_enfants:
+  libelle: Couple, 2 enfants, un salaire de 3 SMIG (privé)
+  salaires_smig: [3, 0]
+  ages_enfants: [6, 3]
+
+bi_actifs_public:
+  libelle: Couple bi-actif du public, 1 enfant, 4 + 2 SMIG
+  salaires_smig: [4, 2]
+  ages_enfants: [3]
+  regime: salarie_cnrps
+
+retraite:
+  libelle: Retraité seul, pension de 2 SMIG
+  salaires_smig: [0]
+  pension_smig: 2
+
+menage_tmp:
+  libelle: Couple, 3 enfants, SMIG, transfert monétaire permanent (Amen social)
+  salaires_smig: [1, 0]
+  ages_enfants: [9, 6, 3]
+  transfert_monetaire_permanent: true
