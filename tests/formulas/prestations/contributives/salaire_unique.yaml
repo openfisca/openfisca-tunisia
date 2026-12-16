@@ -1,0 +1,34 @@
+# salaire_unique (annuelle) lit salaire_imposable (mensuelle) : somme des mois (issue #548).
+# Avant correction : ValueError « 'salaire_imposable' must be computed for a whole month ».
+
+- name: "Un seul salaire dans le ménage"
+  period: 2024
+  input:
+    individus:
+      a:
+        salaire_imposable:
+          2024-01: 1000
+          2024-02: 1000
+      b: {}
+    menage:
+      personne_de_reference: [a]
+      conjoint: [b]
+  output:
+    salaire_unique: true
+
+- name: "Deux salaires dans le ménage"
+  period: 2024
+  input:
+    individus:
+      a:
+        salaire_imposable:
+          2024-01: 1000
+      b:
+        salaire_imposable:
+          2024-06: 800
+    menage:
+      personne_de_reference: [a]
+      conjoint: [b]
+  output:
+    salaire_unique: false
+    majoration_salaire_unique: 0
