@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.179.1 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/XXX)
+
+* Correction d'un crash et d'un double compte.
+* Périodes concernées : toutes.
+* Zones impactées : `variables/mesures.py`, `variables/prestations/contributives/prestations_familiales.py`, `variables/prelevements_obligatoires/impot_revenu/irpp.py`.
+* Détails (issue [#548](https://github.com/openfisca/openfisca-tunisia/issues/548)) :
+  - **`impots_directs`** : l'IRPP du foyer fiscal n'est plus recopié sur chaque membre ni ajouté au revenu disponible ; il est porté, en négatif, par le premier membre du foyer.
+  - **`salaire_unique`** (annuelle) somme les mois de `salaire_imposable` (mensuelle) avec `ADD`, et importe `xor_` (absent) : la variable, `majoration_salaire_unique` et `prestations_familiales` se calculent de nouveau.
+  - **`deduction_rente`** somme la `rente` des membres du foyer fiscal (la variable est individuelle).
+  - Tests YAML : `tests/formulas/mesures/revenu_disponible.yaml`, `tests/formulas/prestations/contributives/salaire_unique.yaml`, `tests/formulas/impot_revenu/deduction_rente.yaml`.
+
 ## 0.179.0 - [#550](https://github.com/openfisca/openfisca-tunisia/pull/550)
 
 * Amélioration technique.
