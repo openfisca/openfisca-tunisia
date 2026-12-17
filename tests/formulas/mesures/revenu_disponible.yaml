@@ -1,11 +1,42 @@
 # Revenu disponible : l'IRPP du foyer fiscal est retranché une seule fois (issue #548).
 #
-# Couple biactif, 2 x 2 500 TND/mois de salaire de base en 2024, un seul foyer fiscal.
 # Avant correction, impots_directs recopiait l'IRPP du foyer (positif) sur chaque membre
-# et revenu_disponible_individuel l'ajoutait : le revenu disponible dépassait le revenu du
-# travail net.
+# et revenu_disponible_individuel l'ajoutait. L'IRPP du foyer ne porte que sur les revenus
+# du déclarant principal : un salarié = un foyer fiscal.
 
-- name: "Couple biactif, un foyer fiscal : IRPP retranché une fois"
+- name: "Salarié seul : revenu disponible = salaire net à payer (pas de double compte avec la retenue à la source)"
+  period: 2024
+  absolute_error_margin: 1
+  input:
+    individus:
+      a:
+        date_naissance: 1985-01-01
+        salaire_de_base:
+          2024-01: 2500
+          2024-02: 2500
+          2024-03: 2500
+          2024-04: 2500
+          2024-05: 2500
+          2024-06: 2500
+          2024-07: 2500
+          2024-08: 2500
+          2024-09: 2500
+          2024-10: 2500
+          2024-11: 2500
+          2024-12: 2500
+    foyer_fiscal:
+      declarants: [a]
+    menage:
+      personne_de_reference: [a]
+  output:
+    irpp: 6140
+    impots_directs: -6140
+    # salaire imposable - contribution sociale de solidarité
+    revenus_du_travail: 29860.5
+    # 29 860,5 - 6 140 = somme sur l'année de salaire_net_a_payer (IRPP retenu à la source : 6 140)
+    revenu_disponible: 23720.5
+
+- name: "Couple, un seul foyer : l'IRPP est porté par le déclarant principal seul"
   period: 2024
   absolute_error_margin: 1
   input:
@@ -27,19 +58,6 @@
           2024-12: 2500
       b:
         date_naissance: 1985-01-01
-        salaire_de_base:
-          2024-01: 2500
-          2024-02: 2500
-          2024-03: 2500
-          2024-04: 2500
-          2024-05: 2500
-          2024-06: 2500
-          2024-07: 2500
-          2024-08: 2500
-          2024-09: 2500
-          2024-10: 2500
-          2024-11: 2500
-          2024-12: 2500
     foyer_fiscal:
       declarants: [a, b]
     menage:
@@ -48,9 +66,7 @@
   output:
     irpp: 6140
     impots_directs: [-6140, 0]
-    revenus_du_travail: [29860.5, 29860.5]
-    # 2 x 29 860,5 - 6 140
-    revenu_disponible: 53581
+    revenu_disponible: 23720.5
 
 - name: "Deux foyers fiscaux dans un ménage : chacun retranche son IRPP"
   period: 2024
