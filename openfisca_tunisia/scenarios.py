@@ -34,12 +34,13 @@ def init_single_entity(
                 individu = individu.copy()
                 id = "ind{}".format(index + count_so_far)
             individus[id] = individu
-            if index <= 1:
+            if index == 0:
                 foyer_fiscal_nth.setdefault("declarants", []).append(id)
-                if index == 0:
-                    menage_nth["personne_de_reference"] = id
-                else:
-                    menage_nth["conjoint"] = id
+                menage_nth["personne_de_reference"] = id
+            elif index == 1:
+                # Un foyer fiscal = un contribuable : le conjoint déclare dans son propre foyer.
+                foyers_fiscaux["ff{}_conjoint".format(nth)] = {"declarants": [id]}
+                menage_nth["conjoint"] = id
             else:
                 foyer_fiscal_nth.setdefault("personnes_a_charge", []).append(id)
                 menage_nth.setdefault("enfants", []).append(id)

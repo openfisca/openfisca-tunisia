@@ -1,9 +1,8 @@
 # Revenu disponible : l'IRPP du foyer fiscal est retranché une seule fois (issue #548).
 #
 # Avant correction, impots_directs recopiait l'IRPP du foyer (positif) sur chaque membre
-# et revenu_disponible_individuel l'ajoutait. L'IRPP du foyer ne porte que sur les revenus
-# du déclarant principal ; un conjoint salarié déclaré dans le même foyer se voit retrancher
-# sa propre retenue à la source.
+# et revenu_disponible_individuel l'ajoutait. L'IRPP du foyer n'est porté que par son déclarant.
+# Un foyer fiscal = un contribuable : les époux déclarent chacun dans leur foyer.
 
 - name: "Salarié seul : revenu disponible = salaire net à payer (pas de double compte avec la retenue à la source)"
   period: 2024
@@ -37,13 +36,15 @@
     # 29 860,5 - 6 140 = somme sur l'année de salaire_net_a_payer (IRPP retenu à la source : 6 140)
     revenu_disponible: 23720.5
 
-- name: "Couple, un seul foyer : l'IRPP est porté par le déclarant principal seul"
+- name: "Couple et un enfant, un seul revenu : l'IRPP est porté par le seul déclarant du foyer"
   period: 2024
   absolute_error_margin: 1
   input:
     individus:
       a:
         date_naissance: 1985-01-01
+        male: true
+        marie: true
         salaire_de_base:
           2024-01: 2500
           2024-02: 2500
@@ -59,15 +60,24 @@
           2024-12: 2500
       b:
         date_naissance: 1985-01-01
-    foyer_fiscal:
-      declarants: [a, b]
+        marie: true
+      c:
+        date_naissance: 2019-01-01
+    foyers_fiscaux:
+      f_a:
+        declarants: [a]
+        personnes_a_charge: [c]
+      f_b:
+        declarants: [b]
     menage:
       personne_de_reference: [a]
       conjoint: [b]
+      enfants: [c]
   output:
-    irpp: 6140
-    impots_directs: [-6140, 0]
-    revenu_disponible: 23720.5
+    irpp: [6028, 0]
+    # salaire net à payer de a (la retenue à la source tient compte des charges de famille)
+    revenu_disponible: 23834
+    impots_directs: [-6028, 0, 0]
 
 - name: "Deux foyers fiscaux dans un ménage : chacun retranche son IRPP"
   period: 2024
@@ -91,13 +101,15 @@
     impots_directs: [-4000, -1500]
     revenu_disponible: 44500
 
-- name: "Deux salariés dans un même foyer : le conjoint retranche sa retenue à la source"
+- name: "Deux salariés mariés, chacun son foyer : chacun retranche son IRPP"
   period: 2024
   absolute_error_margin: 1
   input:
     individus:
       a:
         date_naissance: 1985-01-01
+        male: true
+        marie: true
         salaire_de_base:
           2024-01: 2500
           2024-02: 2500
@@ -113,6 +125,7 @@
           2024-12: 2500
       b:
         date_naissance: 1985-01-01
+        marie: true
         salaire_de_base:
           2024-01: 2500
           2024-02: 2500
@@ -126,15 +139,24 @@
           2024-10: 2500
           2024-11: 2500
           2024-12: 2500
-    foyer_fiscal:
-      declarants: [a, b]
+      c:
+        date_naissance: 2019-01-01
+    foyers_fiscaux:
+      f_a:
+        declarants: [a]
+        personnes_a_charge: [c]
+      f_b:
+        declarants: [b]
     menage:
       personne_de_reference: [a]
       conjoint: [b]
+      enfants: [c]
   output:
-    # l'IRPP du foyer ne porte que sur le déclarant principal
-    irpp: 6140
-    impots_directs: [-6140, -6140]
-    revenus_du_travail: [29860.5, 29860.5]
-    # 2 × 23 720,5 : chacun son salaire net à payer
-    revenu_disponible: 47441
+    # chef de famille (l'époux) : déductions pour situation et charges de famille
+    chef_de_famille: [true, false]
+    irpp: [6028, 6140]
+    impots_directs: [-6028, -6140, 0]
+    # la contribution sociale de solidarité tient compte des charges de famille
+    revenus_du_travail: [29862, 29860, 0]
+    # chacun son salaire net à payer : 23 834 + 23 720
+    revenu_disponible: 47554
