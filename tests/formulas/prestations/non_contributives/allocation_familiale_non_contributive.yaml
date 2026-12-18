@@ -1,0 +1,133 @@
+- name: "Famille à revenu limité non affiliée, enfants de 3 et 10 ans, janvier 2026"
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+      enfant1:
+        date_naissance: 2022-06-01
+      enfant2:
+        date_naissance: 2015-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_2: true
+  output:
+    allocation_familiale_non_contributive_0_5: 30
+    allocation_familiale_non_contributive_6_18: 30
+    allocation_familiale_non_contributive: 60
+
+- name: "Famille à revenu limité affiliée : exclue (arrêté du 3 novembre 2025, art. 1er)"
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+        couverture_sociale_legale: true
+      enfant1:
+        date_naissance: 2022-06-01
+      enfant2:
+        date_naissance: 2015-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_2: true
+  output:
+    allocation_familiale_non_contributive_0_5: 0
+    allocation_familiale_non_contributive_6_18: 0
+    allocation_familiale_non_contributive: 0
+
+- name: "Famille pauvre affiliée : non exclue par la lettre des textes"
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+        couverture_sociale_legale: true
+      enfant1:
+        date_naissance: 2022-06-01
+      enfant2:
+        date_naissance: 2015-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_1: true
+  output:
+    allocation_familiale_non_contributive_0_5: 30
+    allocation_familiale_non_contributive_6_18: 30
+    allocation_familiale_non_contributive: 60
+
+- name: "Avant l'arrêté du 3 novembre 2025 : seule l'allocation des moins de six ans existe"
+  period: 2024-06
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+      enfant1:
+        date_naissance: 2021-06-01
+      enfant2:
+        date_naissance: 2015-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_2: true
+  output:
+    allocation_familiale_non_contributive_0_5: 30
+    allocation_familiale_non_contributive_6_18: 0
+    allocation_familiale_non_contributive: 30
+
+- name: "Avant l'arrêté du 1er avril 2022 : aucune allocation"
+  period: 2022-03
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+      enfant1:
+        date_naissance: 2019-06-01
+      enfant2:
+        date_naissance: 2012-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_2: true
+  output:
+    allocation_familiale_non_contributive_0_5: 0
+    allocation_familiale_non_contributive_6_18: 0
+    allocation_familiale_non_contributive: 0
+
+- name: "Enfant de 19 ans non compté ; enfant de 18 ans compté"
+  period: 2026-01
+  absolute_error_margin: 0.01
+  input:
+    individus:
+      parent1:
+        date_naissance: 1985-01-01
+      enfant1:
+        date_naissance: 2007-06-01
+      enfant2:
+        date_naissance: 2006-06-01
+    menage:
+      personne_de_reference: parent1
+      enfants:
+        - enfant1
+        - enfant2
+      amg_1: true
+  output:
+    allocation_familiale_non_contributive_0_5: 0
+    allocation_familiale_non_contributive_6_18: 30
+    allocation_familiale_non_contributive: 30
