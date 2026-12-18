@@ -13,8 +13,11 @@ FoyerFiscal = build_entity(
         {
             "key": "declarant",
             "plural": "declarants",
-            "label": "Déclarants",
-            "subroles": ["declarant_principal", "conjoint"],
+            "label": "Déclarant",
+            # Un foyer fiscal = un contribuable (Code de l'IRPP et de l'IS, art. 2 et 5) : les époux sont
+            # imposés séparément, chacun dans son foyer. Le chef de famille y ajoute ses enfants à charge
+            # (personnes_a_charge). Le sous-rôle unique limite le rôle à un déclarant.
+            "subroles": ["declarant_principal"],
         },
         {
             "key": "personne_a_charge",

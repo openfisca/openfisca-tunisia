@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.181.0 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/XXX)
+
+* Changement non rétrocompatible.
+* Périodes concernées : toutes.
+* Zones impactées : `entities.py`, `variables/mesures.py`, `scenarios.py`.
+* Détails :
+  - **Un foyer fiscal = un contribuable.** Les époux sont imposés séparément (Code de l'IRPP et de l'IS, art. 2, 5 et 42) : le rôle `declarant` du foyer fiscal n'a plus qu'un sous-rôle, `declarant_principal`, et n'admet qu'un déclarant. Le sous-rôle `conjoint` est retiré. Le chef de famille déclare ses enfants à charge (`personnes_a_charge`) ; son épouse déclare dans son propre foyer.
+  - Une situation à deux déclarants dans un foyer est désormais refusée à la construction (`SituationParsingError`). Elle donnait auparavant un résultat faux sans erreur : l'IRPP du foyer ignorait les revenus du second déclarant. **Migration** : un foyer par époux, `{"declarants": ["conjoint"]}`. Les lectures `foyer_fiscal.declarant_principal(...)` sont inchangées.
+  - `impots_directs` : l'IRPP du foyer est porté, en négatif, par son déclarant ; la retenue à la source retranchée au conjoint d'un même foyer (0.179.1) n'a plus d'objet.
+  - `scenarios.init_single_entity` place `parent2` dans son propre foyer fiscal.
+  - Tests : `tests/test_foyer_fiscal.py` ; `tests/formulas/mesures/revenu_disponible.yaml` et `tests/formulas/impot_revenu/deduction_rente.yaml` réécrits (un foyer par époux).
+
 ## 0.180.0 - [#551](https://github.com/openfisca/openfisca-tunisia/pull/551)
 
 * Évolution du système socio-fiscal : correction d'un crash et d'erreurs de calcul, nouvelles variables.
