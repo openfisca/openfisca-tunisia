@@ -4,13 +4,24 @@ from openfisca_tunisia.variables.base import *  # noqa analysis:ignore
 class impots_directs(Variable):
     value_type = float
     entity = Individu
-    label = "Impôts directs"
+    label = "Impôts directs (montant négatif : IRPP du foyer pour le déclarant principal, retenue à la source pour le conjoint)"
     definition_period = YEAR
 
     def formula(individu, period):
+        # L'IRPP du foyer fiscal ne porte que sur les revenus du déclarant principal
+        # (revenu_assimile_salaire) : il n'est porté que par lui, pour ne pas être recopié sur
+        # les autres membres, et il est négatif puisque revenu_disponible_individuel additionne
+        # ses composantes. revenus_du_travail est brut de la retenue à la source sur salaires :
+        # retrancher l'IRPP ne fait pas double compte avec elle.
+        # Le conjoint déclaré dans le même foyer n'entre pas dans l'IRPP du foyer : on lui
+        # retranche sa propre retenue à la source sur salaires (exacte pour un salaire seul,
+        # approchée s'il a d'autres revenus), faute d'IRPP calculé par déclarant.
         irpp = individu.foyer_fiscal("irpp", period=period)
+        retenue_a_la_source = individu("irpp_salarie_preleve_a_la_source", period, options=[ADD])
+        declarant_principal = individu.has_role(FoyerFiscal.DECLARANT_PRINCIPAL)
+        conjoint = individu.has_role(FoyerFiscal.CONJOINT)
 
-        return irpp
+        return where(declarant_principal, -irpp, where(conjoint, -retenue_a_la_source, 0))
 
 
 class prestations_sociales(Variable):

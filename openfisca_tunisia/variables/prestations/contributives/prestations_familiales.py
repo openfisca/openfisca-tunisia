@@ -1,4 +1,5 @@
 from numpy import (
+    logical_xor as xor_,
     maximum as max_,
     minimum as min_,
     round,
@@ -17,10 +18,13 @@ class salaire_unique(Variable):
     definition_period = YEAR
 
     def formula(menage, period):
+        # salaire_imposable est mensuelle : on somme les mois de l'année.
         salaire_imposable_personne_de_reference = menage.personne_de_reference(
-            "salaire_imposable", period=period
+            "salaire_imposable", period=period, options=[ADD]
         )
-        salaire_imposable_conjoint = menage.conjoint("salaire_imposable", period=period)
+        salaire_imposable_conjoint = menage.conjoint(
+            "salaire_imposable", period=period, options=[ADD]
+        )
         return xor_(
             salaire_imposable_personne_de_reference > 0, salaire_imposable_conjoint > 0
         )
