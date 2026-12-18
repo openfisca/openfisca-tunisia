@@ -1,0 +1,70 @@
+# Code de l'IRPP et de l'IS, art. 5 al. 1 : les revenus des enfants à charge sont ajoutés à ceux du chef de
+# famille. L'imposition distincte d'un enfant se modélise en le plaçant dans son propre foyer, comme déclarant.
+
+- name: Salaire d'un enfant à charge ajouté au foyer du chef de famille
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      parent:
+        male: true
+        statut_marital: 1
+        date_naissance: 1980-01-01
+        salaire_imposable:
+          2024: 30000
+      enfant:
+        date_naissance: 2010-01-01
+        salaire_imposable:
+          2024: 24000
+    foyer_fiscal:
+      declarants: [parent]
+      personnes_a_charge: [enfant]
+  output:
+    revenu_assimile_salaire: 54000
+    rng: 52000
+    irpp: 13660
+
+- name: Retenue à la source sur le salaire d'un enfant à charge, sans déduction pour charges de famille
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      parent:
+        male: true
+        statut_marital: 1
+        date_naissance: 1980-01-01
+        salaire_imposable:
+          2024: 30000
+      enfant:
+        date_naissance: 2010-01-01
+        salaire_imposable:
+          2024: 24000
+    foyer_fiscal:
+      declarants: [parent]
+      personnes_a_charge: [enfant]
+  output:
+    # Montants mensuels (6 028 et 4 460 DT par an).
+    irpp_salarie_preleve_a_la_source:
+      2024-06: [502.33, 371.67]
+
+- name: Revenus fonciers et de capitaux mobiliers d'un enfant à charge ajoutés au foyer
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      parent:
+        male: true
+        statut_marital: 1
+        date_naissance: 1980-01-01
+        foncier_reel_resultat_fiscal: 1000
+        capm_banq: 200
+      enfant:
+        date_naissance: 2010-01-01
+        foncier_reel_resultat_fiscal: 500
+        capm_banq: 100
+    foyer_fiscal:
+      declarants: [parent]
+      personnes_a_charge: [enfant]
+  output:
+    revenus_fonciers: 1500
+    rvcm: 300
