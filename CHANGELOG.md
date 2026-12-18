@@ -6,7 +6,7 @@
 * Périodes concernées : toutes.
 * Zones impactées : `variables/mesures.py`, `variables/prestations/contributives/prestations_familiales.py`, `variables/prelevements_obligatoires/impot_revenu/irpp.py`.
 * Détails (issue [#548](https://github.com/openfisca/openfisca-tunisia/issues/548)) :
-  - **`impots_directs`** : l'IRPP du foyer fiscal n'est plus recopié sur chaque membre ni ajouté au revenu disponible ; il est porté, en négatif, par le déclarant principal. `revenus_du_travail` étant brut de la retenue à la source sur salaires, il n'y a pas de double compte : pour un salarié seul, `revenu_disponible` égale le salaire net à payer.
+  - **`impots_directs`** : l'IRPP du foyer fiscal n'est plus recopié sur chaque membre ni ajouté au revenu disponible ; il est porté, en négatif, par le déclarant principal. `revenus_du_travail` étant brut de la retenue à la source sur salaires, il n'y a pas de double compte : pour un salarié seul, `revenu_disponible` égale le salaire net à payer. Un conjoint déclaré dans le même foyer, dont les revenus n'entrent pas dans l'IRPP du foyer, se voit retrancher sa propre retenue à la source sur salaires (exacte pour un salaire seul, approchée s'il a d'autres revenus ; l'IRPP par déclarant reste à modéliser).
   - **`salaire_unique`** (annuelle) somme les mois de `salaire_imposable` (mensuelle) avec `ADD`, et importe `xor_` (absent) : la variable, `majoration_salaire_unique` et `prestations_familiales` se calculent de nouveau.
   - **`deduction_rente`** somme la `rente` des membres du foyer fiscal (la variable est individuelle).
   - Tests YAML : `tests/formulas/mesures/revenu_disponible.yaml`, `tests/formulas/prestations/contributives/salaire_unique.yaml`, `tests/formulas/impot_revenu/deduction_rente.yaml`.
