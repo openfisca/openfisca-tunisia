@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.182.0 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/XXX)
+## 0.182.0 - [#554](https://github.com/openfisca/openfisca-tunisia/pull/554)
 
 * Évolution du système socio-fiscal : amélioration de la précision du calcul.
 * Périodes concernées : toutes.
@@ -1727,7 +1727,7 @@
   - Scripts CI (.github) mis à jour pour appeler `uv run` (openfisca, python) ; twine ajouté aux dépendances dev pour le déploiement.
   - Reformattage du code avec `ruff format`.
 
-## 0.59 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/528)
+## 0.59 - [#554](https://github.com/openfisca/openfisca-tunisia/pull/528)
 
 * Amélioration technique.
 * Périodes concernées : aucune.
