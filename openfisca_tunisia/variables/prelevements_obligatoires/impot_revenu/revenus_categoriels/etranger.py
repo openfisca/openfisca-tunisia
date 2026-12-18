@@ -1,6 +1,9 @@
 """7. revenus de source étrangère"""
 
 from openfisca_tunisia.variables.base import *  # noqa analysis:ignore
+from openfisca_tunisia.variables.prelevements_obligatoires.impot_revenu.revenus_categoriels import (
+    somme_membres as _somme_membres,
+)
 
 
 class revenus_source_etrangere(Variable):
@@ -10,17 +13,15 @@ class revenus_source_etrangere(Variable):
     definition_period = YEAR
 
     def formula(foyer_fiscal, period, parameters):
-        salaire_etranger = foyer_fiscal.declarant_principal(
-            "salaire_etranger", period=period
+        salaire_etranger = _somme_membres(foyer_fiscal, "salaire_etranger", period)
+        pension_etranger_transferee = _somme_membres(
+            foyer_fiscal, "pension_etranger_transferee", period
         )
-        pension_etranger_transferee = foyer_fiscal.declarant_principal(
-            "pension_etranger_transferee", period=period
+        pension_etranger_non_transferee = _somme_membres(
+            foyer_fiscal, "pension_etranger_non_transferee", period
         )
-        pension_etranger_non_transferee = foyer_fiscal.declarant_principal(
-            "pension_etranger_non_transferee", period=period
-        )
-        autres_revenus_etranger = foyer_fiscal.declarant_principal(
-            "autres_revenus_etranger", period=period
+        autres_revenus_etranger = _somme_membres(
+            foyer_fiscal, "autres_revenus_etranger", period
         )
         tspr = parameters(period.start).impot_revenu.tspr
         abattement_frais_professionnels = min_(

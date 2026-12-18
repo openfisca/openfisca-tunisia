@@ -1,6 +1,9 @@
 """6. Revenus de valeurs mobilières et de capitaux mobiliers"""
 
 from openfisca_tunisia.variables.base import *  # noqa analysis:ignore
+from openfisca_tunisia.variables.prelevements_obligatoires.impot_revenu.revenus_categoriels import (
+    somme_membres as _somme_membres,
+)
 
 
 class rvcm(Variable):
@@ -10,15 +13,15 @@ class rvcm(Variable):
     definition_period = YEAR
 
     def formula(foyer_fiscal, period):
-        capm_banq = foyer_fiscal.declarant_principal("capm_banq", period=period)
-        capm_cent = foyer_fiscal.declarant_principal("capm_cent", period=period)
-        capm_caut = foyer_fiscal.declarant_principal("capm_caut", period=period)
-        capm_part = foyer_fiscal.declarant_principal("capm_part", period=period)
-        capm_oblig = foyer_fiscal.declarant_principal("capm_oblig", period=period)
-        capm_caisse = foyer_fiscal.declarant_principal("capm_caisse", period=period)
-        capm_plfcc = foyer_fiscal.declarant_principal("capm_plfcc", period=period)
-        capm_epinv = foyer_fiscal.declarant_principal("capm_epinv", period=period)
-        capm_aut = foyer_fiscal.declarant_principal("capm_aut", period=period)
+        capm_banq = _somme_membres(foyer_fiscal, "capm_banq", period)
+        capm_cent = _somme_membres(foyer_fiscal, "capm_cent", period)
+        capm_caut = _somme_membres(foyer_fiscal, "capm_caut", period)
+        capm_part = _somme_membres(foyer_fiscal, "capm_part", period)
+        capm_oblig = _somme_membres(foyer_fiscal, "capm_oblig", period)
+        capm_caisse = _somme_membres(foyer_fiscal, "capm_caisse", period)
+        capm_plfcc = _somme_membres(foyer_fiscal, "capm_plfcc", period)
+        capm_epinv = _somme_membres(foyer_fiscal, "capm_epinv", period)
+        capm_aut = _somme_membres(foyer_fiscal, "capm_aut", period)
 
         return (
             capm_banq
