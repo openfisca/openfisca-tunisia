@@ -14,6 +14,15 @@ metadata:
   - echelon_10
   - echelon_11
   - echelon_12
+  reference:
+    1990-06-01:
+    - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
+      href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
+      note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
+    1991-06-01:
+    - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
+      href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
+      note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
 documentation: |-
   Dernière échelle de la grille. Échelons versés : les douze de la grille n° 1 du 1er juin 1990
   (avenant n° 2), seule date de cette série, qui cesse le 1er juin 1991.
@@ -27,15 +36,6 @@ echelon_1:
   metadata:
     short_label: "Échelon 1"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 1 : 313,468 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 1, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -68,15 +68,6 @@ echelon_2:
   metadata:
     short_label: "Échelon 2"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 2 : 331,129 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 2, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -109,15 +100,6 @@ echelon_3:
   metadata:
     short_label: "Échelon 3"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 3 : 348,789 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 3, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -150,15 +132,6 @@ echelon_4:
   metadata:
     short_label: "Échelon 4"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 4 : 366,450 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 4, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -191,15 +164,6 @@ echelon_5:
   metadata:
     short_label: "Échelon 5"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 5 : 384,110 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 5, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -232,15 +196,6 @@ echelon_6:
   metadata:
     short_label: "Échelon 6"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 6 : 401,771 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 6, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -273,15 +228,6 @@ echelon_7:
   metadata:
     short_label: "Échelon 7"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 7 : 419,389 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 7, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -314,15 +260,6 @@ echelon_8:
   metadata:
     short_label: "Échelon 8"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 8 : 436,999 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 8, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -355,15 +292,6 @@ echelon_9:
   metadata:
     short_label: "Échelon 9"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 9 : 454,753 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 9, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -396,15 +324,6 @@ echelon_10:
   metadata:
     short_label: "Échelon 10"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 10 : 472,414 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 10, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -437,15 +356,6 @@ echelon_11:
   metadata:
     short_label: "Échelon 11"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 11 : 492,151 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 11, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
@@ -478,15 +388,6 @@ echelon_12:
   metadata:
     short_label: "Échelon 12"
     unit: currency/mois
-    reference:
-      1990-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990A/Ja07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition arabe, p. 1729 (édition française, p. 1719). La grille prend effet le 1er juin 1990 ; échelle 21, échelon 12 : 507,735 dinars par mois. Valeur lue à l'image. Grille n° 1 de l'avenant, qui « entre en vigueur à compter du 1er juin 1990 et s'applique aux entreprises ayant appliqué l'avenant n° 1 signé le 9 mars 1989 » ; la grille n° 2, de même date, s'applique aux autres entreprises : voir `salaire_base_avant_1993`. Le numéro de la page de l'édition arabe est déduit de l'ordre des pages du fascicule. Note de bas de grille : ces salaires ne comprennent pas les augmentations prévues par les décrets n° 81-437 et n° 82-501 (indemnité complémentaire provisoire)."
-      1991-06-01:
-      - title: "Avenant n° 2 à la convention collective nationale des assurances, agréé par arrêté du 9 novembre 1990"
-        href: https://www.pist.tn/jort/1990/1990F/Jo07490.pdf
-        note: "JORT n° 74 du 16 novembre 1990, édition française, p. 1721. La grille n° 3 de l'avenant n° 2, qui prend effet le 1er juin 1991, s'applique à toutes les entreprises : la grille n° 1 cesse. Sans valeur à compter de cette date : voir `salaire_base_avant_1993`."
   documentation: |-
     Salaire mensuel de base de l'échelle 21, échelon 12, de la grille n° 1 que l'avenant n° 2 à la
     convention collective des assurances fait entrer en vigueur le 1er juin 1990.
