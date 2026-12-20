@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.181.1 - [#555](https://github.com/openfisca/openfisca-tunisia/pull/555)
+
+* Amélioration technique.
+* Périodes concernées : aucune.
+* Zones impactées : `pyproject.toml`, `uv.lock`.
+* Détails :
+  - **openfisca-core** : borne relevée à `>=44, <47`, pour permettre openfisca-core 46 (46.1.1). Le verrou fourche selon la version de Python : openfisca-core 46 abandonne Python 3.10, qui reste sur 45.0.5 ; Python 3.11 et plus reçoivent 46.1.1.
+  - Changements cassants de la 46.0.0 sans effet ici : retrait de Python 3.10 et des extras `dev` et `tracker` (l'extra `web-api`, utilisé, est conservé). La 46.0.3 corrige `Simulation.clone`, qui partageait son stockage avec la simulation d'origine.
+  - Sous openfisca-core 46.1.1 (Python 3.14) : les 8 189 tests de `openfisca test tests`, les 7 803 tests `pytest tests` et les 302 tests du système des pensions passent, comme sous 45.0.5.
+
 ## 0.181.0 - [#552](https://github.com/openfisca/openfisca-tunisia/pull/552)
 
 * Changement non rétrocompatible.
