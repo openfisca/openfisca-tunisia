@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.182.3 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
+
+* Amélioration technique.
+* Périodes concernées : aucune (aucune valeur ne change).
+* Zones impactées : `parameters/` (hors `marche_travail/conventions_collectives` et `fonction_publique`), `scripts/libelles_ar.py`, `scripts/libelles_ar.csv`.
+* Détails :
+  - **Libellés arabes** : 1 567 paramètres et nœuds reçoivent `metadata.label_ar`, que l'explorateur de législation affiche en arabe (LexImpact, MR !7). Les conventions collectives et la fonction publique (≈ 32 000 libellés de grilles) viendront dans un second lot.
+  - **Sources** : `scripts/libelles_ar.csv` (1 418 libellés français distincts) porte pour chacun le libellé arabe, son `statut` et sa `source`. 35 sont `valide` (repris du glossaire bilingue des repères socio-fiscaux tunisiens ou de l'édition arabe du JORT) ; 1 382 sont `provisoire` (traduction imposant les termes du glossaire, à relire).
+  - **Script** : `scripts/libelles_ar.py extraire` régénère le CSV depuis les `description` en gardant les traductions ; `appliquer` écrit `label_ar` par édition de lignes (le reste des fichiers est intact) et relit chaque fichier.
+  - **Dépendance** : à fusionner seulement après la publication d'`@tax-benefit/openfisca-json-model` acceptant `label_ar` et le déploiement de l'explorateur correspondant ; avant, la conversion des paramètres (explorateur, DBnomics) refuse la clé (« Unexpected entry »).
+  - `marche_travail/temps_travail/travail_domestique/index.yaml` : espaces de fin de ligne retirées (yamllint).
+
 ## 0.182.2 - [#559](https://github.com/openfisca/openfisca-tunisia/pull/559)
 
 * Amélioration technique.
