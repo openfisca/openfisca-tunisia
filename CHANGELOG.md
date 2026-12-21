@@ -1,5 +1,7 @@
 # Changelog
 
+## 0.182.3 - [#557](https://github.com/openfisca/openfisca-tunisia/pull/557)
+
 ## 0.182.3 - PR à ouvrir (empilée sur #557)
 
 * Amélioration technique.
@@ -19,11 +21,15 @@
 
 * Amélioration technique.
 * Périodes concernées : aucune (aucune valeur ne change).
-* Zones impactées : `parameters/` (hors `marche_travail/conventions_collectives` et `fonction_publique`), `units.yaml`, `scripts/libelles_ar.py`, `scripts/libelles_ar.csv`.
+* Zones impactées : `parameters/`, `units.yaml`, `scripts/libelles_ar.py`, `scripts/libelles_ar.csv`, `scripts/libelles_ar_grilles.py`, `scripts/libelles_ar_grilles.csv`, `.gitignore`.
 * Détails :
-  - **Libellés arabes** : 1 567 paramètres et nœuds reçoivent `metadata.label_ar`, que l'explorateur de législation affiche en arabe (LexImpact, MR !7). Les conventions collectives et la fonction publique (≈ 32 000 libellés de grilles) viendront dans un second lot.
+  - **Libellés arabes** : 1 567 paramètres et nœuds reçoivent `metadata.label_ar`, que l'explorateur de législation affiche en arabe (LexImpact, MR !7). Les grilles (fonction publique, conventions collectives) sont traitées à part, ci-dessous.
   - **Sources** : `scripts/libelles_ar.csv` (1 418 libellés français distincts) porte pour chacun le libellé arabe, son `statut` et sa `source`. 41 sont `valide` (repris du glossaire bilingue des repères socio-fiscaux tunisiens ou de l'édition arabe du JORT) ; 1 376 sont `provisoire` (traduction imposant les termes du glossaire). Une relecture terminologique (cohérence avec le glossaire, 21/12/2026) a corrigé deux libellés (« industrie du cuir », « salaire de référence » du régime agricole amélioré) ; un libellé composé reste `provisoire` tant qu'il n'est pas attesté en entier ou relu par un arabophone.
   - **Script** : `scripts/libelles_ar.py extraire` régénère le CSV depuis les `description` en gardant les traductions ; `appliquer` écrit `label_ar` par édition de lignes (le reste des fichiers est intact) et relit chaque fichier.
+  - **Libellés arabes des grilles** : les 32 441 paramètres et nœuds de la fonction publique (30 737) et des conventions collectives sectorielles (1 704 : assurances, bâtiment et travaux publics, textile) reçoivent `metadata.label_ar`, tous `provisoire`.
+  - **Composition par motifs** : `scripts/libelles_ar_grilles.py` ne traduit que les unités — 629 grades et 115 titres de corps dans `scripts/libelles_ar_grilles.csv` (colonnes `fr`, `type`, `corps`, `ar`, `statut`, `source`, `motif`) — et compose le reste : `رتبة {grade}`, `المرتب الأساسي الشهري للدرجة N من رتبة {grade}`, `المنحة الخصوصية الشهرية …` ; les conventions collectives sont traduites segment par segment (السلم, الصنف, الدرجة, « دون اعتبار المنحة الإضافية المؤقتة »). `composer` échoue si une description échappe aux motifs ; le CSV complet composé (`libelles_ar_grilles_composes.csv`, 11 Mo) est régénéré et non versionné.
+  - **Termes** : الرتبة (grade), الدرجة (échelon), المرتب الأساسي, المنحة الإضافية المؤقتة suivent le glossaire bilingue (entrées `valide`) ; « degré », « ordre » et « grade » numérotés d'un grade sont rendus par الصنف pour ne pas se confondre avec l'échelon. Noms de grades et de corps non attestés par l'édition arabe des statuts particuliers : à relire.
+  - `scripts/libelles_ar.py` : `fichiers(grilles=…)` et `appliquer(traductions, grilles=…)` servent les deux lots.
   - **Dépendance** : à fusionner seulement après la publication d'`@tax-benefit/openfisca-json-model` acceptant `label_ar` et le déploiement de l'explorateur correspondant ; avant, la conversion des paramètres (explorateur, DBnomics) refuse la clé (« Unexpected entry »).
   - **Unités** : `units.yaml` donne `label_ar` et `short_label_ar` aux 36 unités (د.ت, دينار في الشهر…), affichés par l'explorateur sur les pages arabes ; « dinar pour cent kilogrammes » devient دينار للقنطار (terme des arrêtés de campagne).
   - `marche_travail/temps_travail/travail_domestique/index.yaml` : espaces de fin de ligne retirées (yamllint).
