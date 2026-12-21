@@ -8,7 +8,8 @@ Le CSV, trié et dédoublonné par libellé français, est la source de relectur
 glossaire bilingue ou de l'édition arabe du JORT ; `provisoire` : traduction à relire),
 `source` (clé du glossaire, texte du JORT ou `traduction`), `parametres` (noms, séparés
 par `;`). Seules les lignes dont `ar` est rempli sont appliquées. Les conventions
-collectives et la fonction publique (≈ 32 000 libellés de grilles) sont hors de ce lot.
+collectives et la fonction publique (≈ 32 000 libellés de grilles) relèvent de
+`libelles_ar_grilles.py`, qui compose leurs libellés par motifs.
 `appliquer` est idempotent : il écrit ou remplace `label_ar` dans `metadata` par édition
 de lignes, sans réécrire le reste du fichier, et relit chaque fichier modifié.
 """
@@ -29,10 +30,11 @@ NON_ENFANTS = {"metadata", "values", "brackets", "reference", "documentation", "
 COLONNES = ["fr", "ar", "statut", "source", "parametres"]
 
 
-def fichiers():
+def fichiers(grilles: bool = False):
+    """Fichiers YAML du lot : hors grilles (défaut) ou grilles seules (`grilles=True`)."""
     for chemin in sorted(RACINE.rglob("*.yaml")):
         relatif = chemin.relative_to(RACINE).as_posix()
-        if relatif.startswith(EXCLUS):
+        if relatif.startswith(EXCLUS) != grilles:
             continue
         yield chemin, relatif
 
@@ -90,13 +92,14 @@ def indentation(ligne: str) -> int:
     return len(ligne) - len(ligne.lstrip(" "))
 
 
-def appliquer() -> None:
+def appliquer(traductions: dict[str, str] | None = None, grilles: bool = False) -> None:
     """Insère ou remplace `metadata.label_ar` par édition de lignes (le reste du fichier intact)."""
-    with CSV.open(encoding="utf-8") as f:
-        traductions = {ligne["fr"]: ligne["ar"].strip() for ligne in csv.DictReader(f) if ligne["ar"].strip()}
+    if traductions is None:
+        with CSV.open(encoding="utf-8") as f:
+            traductions = {ligne["fr"]: ligne["ar"].strip() for ligne in csv.DictReader(f) if ligne["ar"].strip()}
     yaml = YAML()
     modifies = ecrits = 0
-    for chemin, relatif in fichiers():
+    for chemin, relatif in fichiers(grilles):
         texte = chemin.read_text(encoding="utf-8")
         lignes = texte.split("\n")
         editions = []  # (ligne, nombre de lignes remplacées, nouvelles lignes)
