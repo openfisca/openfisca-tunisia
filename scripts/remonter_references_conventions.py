@@ -20,6 +20,9 @@ ancêtre le plus proche qui en porte une à cette date (une liste non datée, au
 cite les sources générales et ne vaut pour aucune date). Le script vérifie, avant d'écrire, que cette
 référence effective est la référence d'origine au segment près.
 
+Une grille rangée en dossier (une case par fichier, comme le personnel occasionnel du bâtiment) est
+traitée de même : ses cases sont les fichiers du dossier et son nœud est l'`index.yaml` du dossier.
+
 Idempotent. Lancement, depuis la racine du dépôt :
 
     uv run --with ruamel.yaml python scripts/remonter_references_conventions.py
@@ -30,6 +33,7 @@ from __future__ import annotations
 import re
 import sys
 from collections import Counter
+from io import StringIO
 from pathlib import Path
 
 from ruamel.yaml import YAML
@@ -56,9 +60,14 @@ def cle(references: list) -> tuple:
     return tuple(tuple(sorted(r.items())) for r in references)
 
 
-def remonter(noeud: CommentedMap) -> tuple[int, int]:
-    """Remonte les références partagées des cases de ``noeud`` ; rend (dates remontées, dates gardées)."""
-    cases = {k: v for k, v in noeud.items() if isinstance(v, dict) and "values" in v}
+def remonter(noeud: CommentedMap, cases: dict | None = None) -> tuple[int, int]:
+    """Remonte les références partagées des cases de ``noeud`` ; rend (dates remontées, dates gardées).
+
+    Les cases sont les enfants de ``noeud`` qui portent des ``values`` ; pour une grille rangée en
+    dossier (une case par fichier), ``cases`` les donne et ``noeud`` est l'``index.yaml`` du dossier.
+    """
+    if cases is None:
+        cases = {k: v for k, v in noeud.items() if isinstance(v, dict) and "values" in v}
     origine = {}
     par_date: dict = {}
     for nom, case in cases.items():
@@ -139,6 +148,15 @@ def main() -> int:
     yaml.representer.add_representer(   # `value: null` reste écrit (aller-retour à l'identique)
         type(None), lambda r, _d: r.represent_scalar("tag:yaml.org,2002:null", "null"))
     total = [0, 0, 0]
+
+    def ecrire(fichier: Path, texte: str, noeud) -> None:
+        sortie = StringIO()
+        yaml.dump(noeud, sortie)
+        if sortie.getvalue() != texte:
+            fichier.write_text(sortie.getvalue(), encoding="utf-8")
+            total[0] += 1
+
+    # grilles rangées en un fichier : les cases sont les enfants du nœud du fichier
     for fichier in sorted(RACINE.rglob("*.yaml")):
         texte = fichier.read_text(encoding="utf-8")
         noeud = yaml.load(texte)
@@ -147,12 +165,25 @@ def main() -> int:
         remontees, gardees = remonter(noeud)
         if not remontees and not gardees:
             continue
-        from io import StringIO
-        sortie = StringIO()
-        yaml.dump(noeud, sortie)
-        if sortie.getvalue() != texte:
-            fichier.write_text(sortie.getvalue(), encoding="utf-8")
-            total[0] += 1
+        ecrire(fichier, texte, noeud)
+        total[1] += remontees
+        total[2] += gardees
+    # grilles rangées en dossier (une case par fichier) : le nœud est l'index.yaml du dossier
+    for index in sorted(RACINE.rglob("index.yaml")):
+        fichiers = {f: f.read_text(encoding="utf-8") for f in sorted(index.parent.glob("*.yaml")) if f != index}
+        charges = {f: yaml.load(t) for f, t in fichiers.items()}
+        cases = {f.stem: n for f, n in charges.items() if isinstance(n, dict) and "values" in n}
+        if len(cases) < 2:
+            continue
+        texte_index = index.read_text(encoding="utf-8")
+        noeud = yaml.load(texte_index)
+        remontees, gardees = remonter(noeud, cases)
+        if not remontees and not gardees:
+            continue
+        ecrire(index, texte_index, noeud)
+        for f, n in charges.items():
+            if f.stem in cases:
+                ecrire(f, fichiers[f], n)
         total[1] += remontees
         total[2] += gardees
     print(f"{total[0]} fichier(s) réécrit(s), {total[1]} date(s) remontée(s) au nœud, "
