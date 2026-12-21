@@ -22,6 +22,9 @@ référence effective est la référence d'origine au segment près.
 
 Une grille rangée en dossier (une case par fichier, comme le personnel occasionnel du bâtiment) est
 traitée de même : ses cases sont les fichiers du dossier et son nœud est l'`index.yaml` du dossier.
+Une grille rangée une échelle par fichier l'est en deux temps : les cases d'une échelle vers le nœud
+du fichier, puis les échelles vers l'`index.yaml` du dossier de la grille. La référence d'une case se
+lit alors sur trois niveaux au plus (case, échelle, grille), par la même règle.
 
 Idempotent. Lancement, depuis la racine du dépôt :
 
@@ -60,12 +63,15 @@ def cle(references: list) -> tuple:
     return tuple(tuple(sorted(r.items())) for r in references)
 
 
-def remonter(noeud: CommentedMap, cases: dict | None = None) -> tuple[int, int]:
+def remonter(noeud: CommentedMap, cases: dict | None = None, herite: dict | None = None) -> tuple[int, int]:
     """Remonte les références partagées des cases de ``noeud`` ; rend (dates remontées, dates gardées).
 
     Les cases sont les enfants de ``noeud`` qui portent des ``values`` ; pour une grille rangée en
     dossier (une case par fichier), ``cases`` les donne et ``noeud`` est l'``index.yaml`` du dossier.
+    ``herite`` ({date (texte): références}) : ce que les ancêtres de ``noeud`` portent déjà ; une date
+    qu'ils portent n'est pas remontée au nœud, les cases qui la partagent la perdent (relance).
     """
+    herite = herite or {}
     if cases is None:
         cases = {k: v for k, v in noeud.items() if isinstance(v, dict) and "values" in v}
     origine = {}
@@ -90,6 +96,8 @@ def remonter(noeud: CommentedMap, cases: dict | None = None) -> tuple[int, int]:
         compte = Counter(cle(r) for _, r in lst)
         choisie, n = compte.most_common(1)[0]
         deja = au_noeud.get(date)
+        if deja is None and str(date) in herite:   # relance : un ancêtre porte déjà cette date
+            deja = herite[str(date)]
         if deja is not None:                       # relance : le nœud porte déjà cette date
             choisie, n = cle([dict(r) for r in deja]), 2
         for nom, reduite in lst:
@@ -110,7 +118,7 @@ def remonter(noeud: CommentedMap, cases: dict | None = None) -> tuple[int, int]:
             del case["metadata"]
     if au_noeud:
         meta["reference"] = CommentedMap(sorted(au_noeud.items(), key=lambda kv: str(kv[0])))
-    _verifier(noeud, cases, origine)
+    _verifier(noeud, cases, origine, herite)
     return remontees, gardees
 
 
@@ -130,9 +138,9 @@ def _liste_noeud(lst, choisie) -> list:
     raise AssertionError
 
 
-def _verifier(noeud, cases, origine) -> None:
+def _verifier(noeud, cases, origine, herite) -> None:
     au_noeud = (noeud.get("metadata") or {}).get("reference") or {}
-    au_noeud = {str(d): v for d, v in au_noeud.items()}
+    au_noeud = {**herite, **{str(d): v for d, v in au_noeud.items()}}
     for (nom, date), attendue in origine.items():
         propres = {str(d): v for d, v in ((cases[nom].get("metadata") or {}).get("reference") or {}).items()}
         effective = propres.get(date, au_noeud.get(date))
@@ -156,28 +164,49 @@ def main() -> int:
             fichier.write_text(sortie.getvalue(), encoding="utf-8")
             total[0] += 1
 
+    def herite_de(dossier: Path) -> dict:
+        """Références datées des index.yaml de ``dossier`` et de ses ancêtres (le plus proche l'emporte)."""
+        h: dict = {}
+        while True:
+            index = dossier / "index.yaml"
+            if index.exists():
+                ref = ((yaml.load(index.read_text(encoding="utf-8")) or {}).get("metadata") or {}).get("reference")
+                if isinstance(ref, dict):
+                    h = {**{str(d): v for d, v in ref.items()}, **h}
+            if dossier == RACINE:
+                return h
+            dossier = dossier.parent
+
     # grilles rangées en un fichier : les cases sont les enfants du nœud du fichier
     for fichier in sorted(RACINE.rglob("*.yaml")):
+        if fichier.name == "index.yaml":
+            continue
         texte = fichier.read_text(encoding="utf-8")
         noeud = yaml.load(texte)
         if not isinstance(noeud, dict):
             continue
-        remontees, gardees = remonter(noeud)
+        remontees, gardees = remonter(noeud, herite=herite_de(fichier.parent))
         if not remontees and not gardees:
             continue
         ecrire(fichier, texte, noeud)
         total[1] += remontees
         total[2] += gardees
-    # grilles rangées en dossier (une case par fichier) : le nœud est l'index.yaml du dossier
+    # grilles rangées en dossier : le nœud est l'index.yaml du dossier, les « cases » ses fichiers,
+    # qu'ils soient des cases (une case par fichier) ou des échelles (nœuds de fichier qui portent,
+    # après la passe précédente, les références de leurs cases)
     for index in sorted(RACINE.rglob("index.yaml")):
         fichiers = {f: f.read_text(encoding="utf-8") for f in sorted(index.parent.glob("*.yaml")) if f != index}
         charges = {f: yaml.load(t) for f, t in fichiers.items()}
-        cases = {f.stem: n for f, n in charges.items() if isinstance(n, dict) and "values" in n}
+        cases = {
+            f.stem: n for f, n in charges.items()
+            if isinstance(n, dict)
+            and ("values" in n or isinstance((n.get("metadata") or {}).get("reference"), dict))
+        }
         if len(cases) < 2:
             continue
         texte_index = index.read_text(encoding="utf-8")
         noeud = yaml.load(texte_index)
-        remontees, gardees = remonter(noeud, cases)
+        remontees, gardees = remonter(noeud, cases, herite_de(index.parent.parent) if index.parent != RACINE else {})
         if not remontees and not gardees:
             continue
         ecrire(index, texte_index, noeud)
