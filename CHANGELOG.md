@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.182.1 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
+
+* Amélioration technique.
+* Périodes concernées : aucune.
+* Zones impactées : `parameters/marche_travail/conventions_collectives`, `scripts/remonter_references_conventions.py`, `tests/test_conventions_collectives.py`.
+* Détails :
+  - **Références portées au nœud de la grille.** Chaque case d'une grille de salaires répétait, à chaque date, la référence entière du texte qui publie la grille. Les références que les cases partagent à une date sont désormais portées par le nœud qui les regroupe (`metadata.reference`, daté) : le nœud du fichier pour les cases d'une échelle ; l'`index.yaml` du dossier pour les échelles d'une grille rangée une échelle par fichier, et pour la grille du personnel occasionnel du bâtiment, rangée une case par fichier. Une case ou une échelle dont la référence lui est propre la garde. Le nœud `conventions_collectives` passe de 21 Mo à 4,5 Mo.
+  - La note de chaque référence ne recopie plus la valeur de la case (« échelle 12, échelon 1 : 293,894 dinars par mois »), qui doublait `values`. Aucune valeur n'est modifiée.
+  - **Lecture** : la référence d'une case à une date est la sienne si elle en a une, sinon celle du nœud ancêtre le plus proche qui en porte une à cette date. Les outils qui lisent les références case par case doivent appliquer cette règle ; l'explorateur des paramètres le fait depuis legislation-parameters-explorer!6.
+  - `scripts/remonter_references_conventions.py` (idempotent) fait la transformation et vérifie, avant d'écrire, que la référence effective de chaque case est inchangée, au segment de valeur près.
+  - Le script vérifie que la référence effective de chaque case est inchangée ; un contrôle indépendant le confirme sur les 1 581 cases et leurs 32 184 dates.
+  - Tests : `references_de` applique la règle de lecture ; les 7 803 tests `pytest tests` et les 8 189 tests de `openfisca test tests` passent.
+
 ## 0.182.0 - [#554](https://github.com/openfisca/openfisca-tunisia/pull/554)
 
 * Évolution du système socio-fiscal : amélioration de la précision du calcul.
