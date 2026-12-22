@@ -2,23 +2,6 @@
 
 ## 0.182.3 - [#557](https://github.com/openfisca/openfisca-tunisia/pull/557)
 
-## 0.182.3 - PR à ouvrir (empilée sur #557)
-
-* Amélioration technique.
-* Périodes concernées : aucune (aucune valeur ne change).
-* Zones impactées : `parameters/fonction_publique`, `parameters/marche_travail/conventions_collectives`, `scripts/libelles_ar.py`, `scripts/libelles_ar_grilles.py`, `scripts/libelles_ar_grilles.csv`, `.gitignore`.
-* Détails :
-  - **Libellés arabes des grilles** : les 32 441 paramètres et nœuds de la fonction publique (30 737) et des conventions collectives sectorielles (1 704 : assurances, bâtiment et travaux publics, textile) reçoivent `metadata.label_ar`, tous `provisoire`.
-  - **Composition par motifs** : `scripts/libelles_ar_grilles.py` ne traduit que les unités — 629 grades et 115 titres de corps dans `scripts/libelles_ar_grilles.csv` (colonnes `fr`, `type`, `corps`, `ar`, `statut`, `source`, `motif`) — et compose le reste : `رتبة {grade}`, `المرتب الأساسي الشهري للدرجة N من رتبة {grade}`, `المنحة الخصوصية الشهرية …` ; les conventions collectives sont traduites segment par segment (السلم, الصنف, الدرجة, « دون اعتبار المنحة الإضافية المؤقتة »). `composer` échoue si une description échappe aux motifs ; le CSV complet composé (`libelles_ar_grilles_composes.csv`, 11 Mo) est régénéré et non versionné.
-  - **Termes** : الرتبة (grade), الدرجة (échelon), المرتب الأساسي, المنحة الإضافية المؤقتة suivent le glossaire bilingue (entrées `valide`) ; « degré », « ordre » et « grade » numérotés d'un grade sont rendus par الصنف pour ne pas se confondre avec l'échelon. Noms de grades et de corps non attestés par l'édition arabe des statuts particuliers : à relire.
-  - `scripts/libelles_ar.py` : `fichiers(grilles=…)` et `appliquer(traductions, grilles=…)` servent les deux lots.
-
-## 0.182.3 - [#557](https://github.com/openfisca/openfisca-tunisia/pull/557)
-
-## 0.182.3 - [#557](https://github.com/openfisca/openfisca-tunisia/pull/557)
-
-## 0.182.3 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
-
 * Amélioration technique.
 * Périodes concernées : aucune (aucune valeur ne change).
 * Zones impactées : `parameters/`, `units.yaml`, `scripts/libelles_ar.py`, `scripts/libelles_ar.csv`, `scripts/libelles_ar_grilles.py`, `scripts/libelles_ar_grilles.csv`, `.gitignore`.
