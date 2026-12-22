@@ -254,6 +254,17 @@ make test
 
 Pour en savoir plus, voir [la section Tests](http://openfisca.org/doc/contribute/tests.html) de la documentation officielle.
 
+### Audit des sources des paramètres
+
+Le rapport `reports/source_audit.md` mesure, par sous-arbre, ce que les paramètres disent de leur fondement juridique (références, liens vers `www.pist.tn`, textes cités retrouvés dans le JORT, fichiers non chargés). Il est produit par la commande `ppg-source-audit` du [socle socio-fiscal](https://github.com/benjello/socle-socio-fiscal), qui n'est pas une dépendance du paquet : on la lance à la demande depuis un clone local du socle.
+
+```
+make source-audit                              # SOCLE=~/projets/socle-socio-fiscal par défaut
+make source-audit AUDIT_OPTIONS=--no-resolve   # sans le corpus JORT
+```
+
+Les réglages tunisiens (hôtes probants, motif des textes cités) sont dans `socle.toml` ; le rapprochement avec le cache du JORT (`jort_cache.db` du dépôt voisin `PDFs-legislation-tunisie`, ou `JORT_CACHE_DB`) dans `scripts/audit_sources_jort.py`.
+
 ## Web API
 
 L'API est issue du dépôt [GitHub du module central OpenFisca-Core](https://github.com/openfisca/openfisca-core).

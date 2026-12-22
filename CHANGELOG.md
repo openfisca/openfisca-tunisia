@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.182.2 - [#559](https://github.com/openfisca/openfisca-tunisia/pull/559)
+
+* Amélioration technique.
+* Périodes concernées : aucune (aucune valeur modifiée).
+* Zones impactées : `prelevements_sociaux/atmp`, `prelevements_sociaux/atmp_avant_transfert`, `scripts`, `socle.toml`, `Makefile`, `reports/source_audit.md`.
+* Détails :
+  - **Audit des sources par la commande du socle.** `scripts/generate_source_audit.py` est retiré au profit de `ppg-source-audit`, commande générique du [socle socio-fiscal](https://github.com/benjello/socle-socio-fiscal), lancée par `make source-audit` (`uv run --with-editable`, sans dépendance nouvelle du paquet). Les réglages tunisiens (hôte probant `www.pist.tn`, hôte non probant `gitlab.com`, motif des textes cités) sont dans `socle.toml` ; le rapprochement avec le cache du JORT, repris du script, dans `scripts/audit_sources_jort.py` (fonction `resoudre`). Sur le même arbre, la commande redonne tous les compteurs du script retiré (31 547 paramètres avec valeur, 26 052 référencés, 2 712 liens probants, 555 textes cités dont 14 introuvables, 9 012 valeurs antérieures à la signature, 3 067 dates non couvertes) et la même résolution texte par texte. `reports/source_audit.md` est régénéré, au format plus compact de la commande.
+  - **Six fichiers de taux AT/MP renommés** : leur nom portait une espace, si bien que le paramètre, chargé, était inatteignable en accès pointé (`parameters(period).prelevements_sociaux.atmp...`). Les valeurs sont inchangées ; les `index.yaml` suivent.
+    - `atmp/construction_et_reparation navale` → `atmp/construction_et_reparation_navale` ;
+    - `atmp/location_de_la main_d_oeuvre_pour_les_services_administratifs` → `atmp/location_de_la_main_d_oeuvre_pour_les_services_administratifs` ;
+    - `atmp/activites_annexes_du_btp/installation_de menuiserie_bois_métallique_et_serrurerie` → `atmp/activites_annexes_du_btp/installation_de_menuiserie_bois_metallique_et_serrurerie` ;
+    - les trois mêmes sous `atmp_avant_transfert`.
+  - Seul l'identifiant exposé par l'API Web (`/parameter/<nom>`) change pour ces six paramètres ; aucune variable ni aucun test ne les lisait.
+
 ## 0.182.1 - [#556](https://github.com/openfisca/openfisca-tunisia/pull/556)
 
 * Amélioration technique.

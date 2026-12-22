@@ -1,0 +1,16 @@
+# Réglages des commandes du socle socio-fiscal (https://github.com/benjello/socle-socio-fiscal)
+# appliquées à ce dépôt. Le socle n'est pas une dépendance du paquet : on le lance à la demande,
+#     uv run --with-editable ~/projets/socle-socio-fiscal ppg-source-audit --parameters openfisca_tunisia/parameters
+# (voir `make source-audit`).
+
+[audit_sources]                                     # `ppg-source-audit`
+hotes_probants = ["www.pist.tn"]
+hotes_non_probants = ["gitlab.com"]
+# Un numéro de texte précédé de son type. Le `n°` est facultatif — le dépôt écrit « Décret 97-1832 »
+# aussi bien que « décret n° 97-1832 » —, mais le type reste obligatoire : c'est lui qui empêche
+# « JORT n° 104 des 30-31 décembre » et « pp. 838-839 » de passer pour des numéros de texte.
+motif_texte = '''\b(?P<type>lois?(?:\s+organique|\s+constitutionnelle|\s+d['’]orientation)?|d[ée]crets?(?:[-‑\s]lois?|\s+gouvernemental|\s+pr[ée]sidentiel)?|arr[êe]t[ée]s?|circulaires?|d[ée]cisions?|avis)[-‑\s]*(?:n[°º]\s*)?(?P<a>\d{2,4})[-‑](?P<b>\d{1,4})(?!\d)'''
+# Un texte cité par sa seule date : « arrêté conjoint … du 19 mai 2020 ».
+motif_sans_numero = '''\b(lois?|d[ée]crets?(?:[-‑\s]lois?)?|arr[êe]t[ée]s?|circulaires?|d[ée]cisions?)\b(?![^.;]{0,40}\d{2,4}[-‑]\d)[^.;]{0,60}?\bdu\s+\d{1,2}(?:er)?\s+\w+\s+\d{4}'''
+# Rapprochement des textes cités avec le cache du JORT (`JORT_CACHE_DB`, sinon dépôts voisins).
+resolveur = "scripts.audit_sources_jort:resoudre"
