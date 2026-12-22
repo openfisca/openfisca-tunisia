@@ -1083,6 +1083,30 @@ def parametre(chemin):
     return noeud
 
 
+def references_de(p):
+    """{date (texte): [références]} d'une case : la sienne à une date, sinon celle du nœud ancêtre
+    le plus proche qui en porte une à cette date (une grille porte au nœud de son fichier les
+    références que ses cases partagent ; une liste non datée ne vaut pour aucune date)."""
+    noms = p.name.split(".")
+    racine = CONVENTIONS.name.split(".")
+    chaine, noeud = [], CONVENTIONS
+    for nom in noms[len(racine) : -1]:
+        noeud = noeud.children[nom]
+        chaine.append(noeud)
+    datees = [
+        {str(d): r for d, r in (n.metadata.get("reference") or {}).items()}
+        for n in [p, *reversed(chaine)]
+        if isinstance(n.metadata.get("reference"), dict)
+    ]
+    return {
+        v.instant_str: next(
+            (d[v.instant_str] for d in datees if v.instant_str in d), None
+        )
+        for v in p.values_list
+        if any(v.instant_str in d for d in datees)
+    }
+
+
 @pytest.mark.parametrize(("chemin", "instant", "attendu"), VALEURS)
 def test_valeur(chemin, instant, attendu):
     assert parametre(chemin)(instant) == pytest.approx(attendu)
@@ -1108,7 +1132,7 @@ def test_decompte(chemin, dates, vides):
 @pytest.mark.parametrize(("chemin", "dates", "vides"), DECOMPTE)
 def test_chaque_date_porte_sa_reference(chemin, dates, vides):
     p = parametre(chemin)
-    references = p.metadata["reference"]
+    references = references_de(p)
     assert {v.instant_str for v in p.values_list} == {str(d) for d in references}
     for date, liste in references.items():
         assert liste, f"{chemin} : aucune référence au {date}"
@@ -1214,9 +1238,7 @@ def test_les_cases_illisibles_du_textile_disent_leur_raison():
         for categorie, colonnes in cases.items():
             for n in colonnes:
                 p = grille.children[categorie].children[TEXTILE_MENSUEL_COLONNES[n]]
-                (reference,) = {str(d): r for d, r in p.metadata["reference"].items()}[
-                    date
-                ]
+                (reference,) = {str(d): r for d, r in references_de(p).items()}[date]
                 assert "case illisible sur le fascicule" in reference["note"]
                 assert "dinars par mois" not in reference["note"]
 
@@ -1227,12 +1249,9 @@ def test_les_cases_du_textile_lues_sans_controle_croise_le_disent():
     trouvees = set()
     for categorie in TEXTILE_MENSUEL_CATEGORIES:
         for colonne in TEXTILE_MENSUEL_COLONNES:
-            for date, (reference,) in (
-                grille.children[categorie]
-                .children[colonne]
-                .metadata["reference"]
-                .items()
-            ):
+            for date, (reference,) in references_de(
+                grille.children[categorie].children[colonne]
+            ).items():
                 if "sans contrôle croisé" in reference["note"]:
                     trouvees.add((str(date), categorie, colonne))
     assert trouvees == {
@@ -1324,9 +1343,9 @@ def test_la_grille_des_assurances_compte_8359_valeurs():
 def test_une_case_illisible_dit_sa_raison():
     """La note d'une case illisible le dit, et ne cite aucune valeur."""
     for (echelle, n), dates in ASSURANCES_ILLISIBLES.items():
-        references = parametre(
-            f"assurances.salaire_base.{echelle}.echelon_{n}"
-        ).metadata["reference"]
+        references = references_de(
+            parametre(f"assurances.salaire_base.{echelle}.echelon_{n}")
+        )
         for date in dates:
             (reference,) = {str(d): r for d, r in references.items()}[date]
             assert "case illisible sur le fascicule" in reference["note"]
@@ -1407,7 +1426,7 @@ def test_les_grilles_des_assurances_avant_1993_se_closent():
             assert p.values_list[0].instant_str == "1993-06-01"
             assert p.values_list[0].value is None
             assert p("1993-05-31") is not None
-            (reference,) = {str(d): r for d, r in p.metadata["reference"].items()}[
+            (reference,) = {str(d): r for d, r in references_de(p).items()}[
                 "1993-06-01"
             ]
             assert "`salaire_base`" in reference["note"]
@@ -1431,12 +1450,12 @@ def test_les_deux_grilles_des_assurances_de_1990():
             assert n1("1990-06-01") < n2("1990-06-01")
             assert n1("1991-05-31") == n1("1990-06-01")
             assert n1("1990-05-31") is None and n1("1991-06-01") is None
-            references = {str(d): r for d, r in n1.metadata["reference"].items()}
+            references = {str(d): r for d, r in references_de(n1).items()}
             (reference,) = references["1990-06-01"]
             assert "Grille n° 1 de l'avenant" in reference["note"]
             assert "ayant appliqué l'avenant n° 1" in reference["note"]
             assert "`salaire_base_avant_1993`" in reference["note"]
-            (reference,) = {str(d): r for d, r in n2.metadata["reference"].items()}[
+            (reference,) = {str(d): r for d, r in references_de(n2).items()}[
                 "1990-06-01"
             ]
             assert "Grille n° 2 de l'avenant" in reference["note"]
@@ -1455,9 +1474,7 @@ def test_les_notes_des_grilles_des_assurances_avant_1993_disent_leurs_reserves()
     grille = parametre(ASSURANCES_AVANT)
 
     def notes(echelle, n):
-        references = (
-            grille.children[echelle].children[f"echelon_{n}"].metadata["reference"]
-        )
+        references = references_de(grille.children[echelle].children[f"echelon_{n}"])
         return {str(d): [r["note"] for r in liste] for d, liste in references.items()}
 
     for date, cases in ASSURANCES_AVANT_ILLISIBLES.items():
@@ -1577,9 +1594,7 @@ def test_les_grilles_du_batiment_comptent_248_et_5418_valeurs():
 def test_les_cases_illisibles_du_batiment_disent_leur_raison():
     for (c, n), dates in BATIMENT_ILLISIBLES.items():
         chemin = f"batiment.salaire_base.personnel_administratif_technique.categorie_{c}.echelon_{n}"
-        references = {
-            str(d): r for d, r in parametre(chemin).metadata["reference"].items()
-        }
+        references = {str(d): r for d, r in references_de(parametre(chemin)).items()}
         for date in dates:
             (reference,) = references[date]
             assert "case illisible sur le fascicule" in reference["note"]
@@ -1593,9 +1608,7 @@ def test_l_avenant_16_du_batiment_est_lu_sur_une_reproduction():
             ".ouvrier_hautement_qualifie"
         ):
             continue
-        references = {
-            str(d): r for d, r in parametre(chemin).metadata["reference"].items()
-        }
+        references = {str(d): r for d, r in references_de(parametre(chemin)).items()}
         for date in ("2021-12-01", "2023-01-01", "2024-01-01"):
             (reference,) = references[date]
             assert "reproduction" in reference["note"] and "href" not in reference
