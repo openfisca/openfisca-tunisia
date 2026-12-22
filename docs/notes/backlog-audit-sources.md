@@ -1,6 +1,6 @@
 # Backlog — audit des sources (`ppg-source-audit`)
 
-Reports de la branche `audit-sources-socle` (0.181.2).
+Reports de la branche `audit-sources-socle` (0.182.2).
 
 ## Questions ouvertes
 
@@ -21,7 +21,7 @@ Reports de la branche `audit-sources-socle` (0.181.2).
 2. **Deux noms non ASCII atteignables** : `atmp{,_avant_transfert}/industries_chimiques/fabrication_produits_minéraux_divers.yaml`.
    Atteignables en accès pointé (identifiant Python valide) : non renommés (rupture d'un chemin
    public). À traiter lors d'une version majeure, si l'on veut des noms ASCII.
-3. **Version de 0.181.2** : patch retenu, car les six paramètres renommés étaient inatteignables
+3. **Version 0.182.2** : patch retenu, car les six paramètres renommés étaient inatteignables
    en accès pointé et lus par aucune variable ; leur identifiant change toutefois dans l'API Web
    (`/parameter/...`). Si l'API est considérée comme contrat public, passer en mineure ou majeure.
 
