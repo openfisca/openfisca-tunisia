@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.185.0 - [#562](https://github.com/openfisca/openfisca-tunisia/pull/562)
+
+* Évolution du système socio-fiscal (grandeurs non juridiques).
+* Périodes concernées : année 2015 (coût de revient de l'électricité) ; du 01/05/2014 au 31/12/2014 (subventions unitaires des carburants).
+* Zones impactées : `parameters/energie/electricite/cout_de_revient.yaml`, `parameters/produits_subventionnes/carburants/`, `tests/test_non_droit_2015.py`.
+* Détails :
+  - **Coût de revient moyen du kWh STEG** : 218,4 millimes/kWh en 2015 (Observatoire national de l'énergie et des mines, Mémento 2016, p. 38 ; lu sur image), null au 1er janvier 2016. Grandeur comptable, pas de droit ; sert à mesurer la subvention implicite.
+  - **Subventions unitaires estimées des carburants** (Banque mondiale, WPS 7312, tableau 3, « valid May 2014 ») : essence 0,186 DT/l, gasoil 0,334 DT/l, GPL 1,220 DT/kg ; null au 1er janvier 2015 (aucune estimation de 2015 trouvée).
+
 ## 0.184.0 - [#561](https://github.com/openfisca/openfisca-tunisia/pull/561)
 
 * Évolution du système socio-fiscal.

@@ -1,0 +1,17 @@
+description: Subvention unitaire estimée — gasoil (0,2 % de soufre)
+values:
+  2014-05-01:
+    value: 0.334
+  2015-01-01:
+    value: null
+metadata:
+  label_ar: الدعم بالوحدة المقدر للغازوال
+  short_label: gasoil (0,2 % de soufre)
+  unit: currency/l
+  reference:
+    2014-05-01:
+    - title: "Banque mondiale, Policy Research Working Paper 7312 (2015), J. Cuesta, A. El-Lahga, G. Lara Ibarra, « The Socioeconomic Impacts of Energy Reform in Tunisia : A Simulation Approach », juin 2015, tableau 3 (« valid May 2014 »)"
+      note: "Prix non subventionné 1,584 DT/l ; subvention 0,334 DT/l (21 %) ; prix de vente 1,250 DT/l (gasoil à 0,2 % de soufre). Fichier : tunisia-data, data/raw/banque-mondiale-rapports/wb_2015_wps7312_energy_reform_simulation.pdf (lu le 22/12/2026)."
+documentation: |
+  Estimation de la Banque mondiale (écart de prix), statut « vérifié » pour mai 2014 ; aucune valeur pour 2015
+  (voir l'index du dossier).
