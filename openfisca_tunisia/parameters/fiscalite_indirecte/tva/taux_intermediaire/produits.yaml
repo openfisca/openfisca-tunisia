@@ -1,5 +1,13 @@
 description: Liste des produits soumis au taux de TVA de 13%
 values:
+  '2015-01-01':
+    value:
+    - depense_annuelle_d_electricite_steg
+    - depense_d_electricite_steg
+    - gasoil_pour_vehicule
+    - gaz_en_bouteille
+    - gaz_oil_fuel_lourd
+    - petrole
   '2021-01-01':
     value:
     - achat_de_logement
@@ -18,7 +26,13 @@ values:
     - gaz_pour_vehicule
     - petrole
 metadata:
+  reference:
+    '2015-01-01':
+    - title: "Loi n° 2014-59 du 26 décembre 2014, portant loi de finances pour l'année 2015, article 36 (ajout des n° 5 et 6 au tableau « B bis » annexé au code de la TVA) et article 46 (application à compter du 1er janvier 2015)"
+      href: "https://www.pist.tn/jort/2014/2014F/Jo1052014.pdf"
+      note: "JORT n° 105 du 30 décembre 2014, p. 3468 (art. 36) et p. 3472 (art. 46), lus dans le fascicule. Électricité basse tension à usage domestique ; produits pétroliers Ex 27-10 (pétrole lampant, gaz-oil, fuel-oil domestique, léger, lourd) et Ex 27-11 (propane et butane, en bouteilles ou en vrac), au taux de 12 %."
   label_ar: قائمة المنتجات الخاضعة للأداء على القيمة المضافة بنسبة 13%
   unit: list
-documentation: Liste exhaustive des produits et services soumis au taux de TVA de
-  13% en Tunisie. Les produits sont identifiés par leur nom de variable OpenFisca.
+documentation: |-
+  Liste exhaustive des produits et services soumis au taux de TVA de 13% en Tunisie (12% avant 2018). Les produits sont identifiés par leur nom de variable OpenFisca.
+  Liste de 2015 : limitée aux produits dont le régime de 2015 est lu (loi de finances pour 2015, art. 36). Les autres produits de la liste de 2021 (frais de notaire, d'avocat, achat de logement, gaz de ville, gaz pour véhicule, etc.) n'y figurent pas, faute de texte lu pour 2015. Cette liste vaut jusqu'à la liste de 2021 ; elle n'est pas lue pour 2016-2020.
