@@ -61,6 +61,94 @@ class nb_parents(Variable):
     definition_period = YEAR
 
 
+# Revenus individuels qui font d'une personne une « source de revenu » au sens de la règle du chef de
+# famille (Code de l'IRPP et de l'IS, art. 40 ; note commune sur le chef de famille). Montants
+# individuels saisis ou calculés, avant toute agrégation au foyer.
+REVENUS_INDIVIDUELS = [
+    ("salaire_imposable", True),
+    ("salaire_en_nature", True),
+    ("revenu_assimile_pension", False),
+    ("avantages_nature_assimile_pension", False),
+    ("bic_reel_res", False),
+    ("bnc_reel_res_fiscal", False),
+    ("bnc_forfaitaire_benefice_fiscal", False),
+    ("bnc_part_benef_sp", False),
+    ("beap_reel_res_fiscal", False),
+    ("beap_reliq_benef_fiscal", False),
+    ("beap_monogr", False),
+    ("beap_part_benef_sp", False),
+    ("foncier_reel_resultat_fiscal", False),
+    ("foncier_societes_personnes", False),
+    ("foncier_forfaitaire_batis_recettes", False),
+    ("foncier_forfaitaire_non_batis_recettes", False),
+    ("capm_banq", False),
+    ("capm_cent", False),
+    ("capm_caut", False),
+    ("capm_part", False),
+    ("capm_oblig", False),
+    ("capm_caisse", False),
+    ("capm_plfcc", False),
+    ("capm_epinv", False),
+    ("capm_aut", False),
+    ("salaire_etranger", False),
+    ("pension_etranger_transferee", False),
+    ("pension_etranger_non_transferee", False),
+    ("autres_revenus_etranger", False),
+]
+
+
+class dispose_d_un_revenu(Variable):
+    value_type = bool
+    entity = Individu
+    label = "La personne dispose d'une source de revenu propre durant l'année"
+    definition_period = YEAR
+
+    def formula(individu, period):
+        total = individu.empty_array()
+        for nom, mensuel in REVENUS_INDIVIDUELS:
+            montant = (
+                individu(nom, period, options=[ADD])
+                if mensuel
+                else individu(nom, period)
+            )
+            total = total + (montant != 0)
+        # Le chiffre d'affaires du régime forfaitaire est saisi au foyer : il est attribué au déclarant.
+        forfait = individu.foyer_fiscal("chiffre_affaires_soumis_au_forfait", period)
+        declarant = individu.has_role(FoyerFiscal.DECLARANT_PRINCIPAL)
+        return (total > 0) + declarant * (forfait > 0)
+
+
+class conjoint_dans_le_menage(Variable):
+    value_type = bool
+    entity = Individu
+    label = "Le conjoint de la personne vit dans le même ménage"
+    definition_period = YEAR
+
+    def formula(individu, period):
+        menage = individu.menage
+        a_un_conjoint = menage.nb_persons(Menage.CONJOINT) > 0
+        est_reference = individu.has_role(Menage.PERSONNE_DE_REFERENCE)
+        est_conjoint = individu.has_role(Menage.CONJOINT)
+        return est_conjoint + est_reference * a_un_conjoint
+
+
+class conjoint_dispose_d_un_revenu(Variable):
+    value_type = bool
+    entity = Individu
+    label = (
+        "Le conjoint de la personne (même ménage) dispose d'une source de revenu propre"
+    )
+    definition_period = YEAR
+
+    def formula(individu, period):
+        menage = individu.menage
+        revenu_reference = menage.personne_de_reference("dispose_d_un_revenu", period)
+        revenu_conjoint = menage.conjoint("dispose_d_un_revenu", period)
+        est_reference = individu.has_role(Menage.PERSONNE_DE_REFERENCE)
+        est_conjoint = individu.has_role(Menage.CONJOINT)
+        return est_reference * revenu_conjoint + est_conjoint * revenu_reference
+
+
 class chef_de_famille(Variable):
     value_type = bool
     entity = FoyerFiscal
@@ -76,7 +164,7 @@ class chef_de_famille(Variable):
     # Cependant, l’épouse a la qualité de chef de famille dans les deux cas suivants :
     # - Lorsqu’elle justifie que le mari ne dispose d’aucune source de revenu durant l’année de réalisation du
     #   revenu. Tel est le cas d’une femme qui dispose d’un revenu et dont le mari, poursuivant des études, ne dispose
-    #   d’aucun revenu propre. (marie & sexe & revenu_epoux == 0 & revenu_individu > 0) TODO
+    #   d’aucun revenu propre. (dispose_d_un_revenu, conjoint_dispose_d_un_revenu)
     # - Lorsque remariée, elle a la garde d’enfants issus d’un précédent mariage. TODO
     # Compte tenu de ce qui précède, n’est pas considéré comme chef de famille et ne bénéficie d’aucune déduction :
     # - Le célibataire ou la célibataire ;
@@ -85,16 +173,31 @@ class chef_de_famille(Variable):
     # - L’époux qui ne dispose pas d’une source de revenu. Dans ce cas, l’épouse acquiert la qualité de chef de famille
     #   au cas où elle réalise des revenus.
 
+    # Les époux sont imposés séparément, chacun dans son foyer : la règle de l'épouse lit le revenu
+    # du conjoint dans le ménage (rôles personne de référence et conjoint). Sans conjoint dans le
+    # ménage, l'époux reste chef de famille et l'épouse ne l'est pas. Lorsque ni l'un ni l'autre n'a
+    # de revenu, l'époux reste chef de famille (sans effet sur l'impôt).
     def formula(foyer_fiscal, period):
         male = foyer_fiscal.declarant_principal("male", period=period)
         marie = foyer_fiscal.declarant_principal("marie", period=period)
         divorce = foyer_fiscal.declarant_principal("divorce", period=period)
         veuf = foyer_fiscal.declarant_principal("veuf", period=period)
         nb_enf = foyer_fiscal("nb_enf", period=period)
-        chef_de_famille = (
-            veuf | (marie & male) | (divorce & (nb_enf > 0))  # | (marie & (not male)) |
+        revenu = foyer_fiscal.declarant_principal("dispose_d_un_revenu", period=period)
+        conjoint_present = foyer_fiscal.declarant_principal(
+            "conjoint_dans_le_menage", period=period
         )
-        return chef_de_famille
+        revenu_conjoint = foyer_fiscal.declarant_principal(
+            "conjoint_dispose_d_un_revenu", period=period
+        )
+        # L'épouse est chef de famille si le mari n'a aucune source de revenu et qu'elle en a une ;
+        # le mari perd alors cette qualité.
+        transfert = conjoint_present & not_(revenu_conjoint)
+        epouse_chef = marie & not_(male) & transfert & revenu
+        epoux_chef = (
+            marie & male & not_(conjoint_present & not_(revenu) & revenu_conjoint)
+        )
+        return veuf | epoux_chef | epouse_chef | (divorce & (nb_enf > 0))
 
 
 # Revenus catégoriels (voir répertoire idoine)
@@ -749,9 +852,11 @@ class irpp_salarie_preleve_a_la_source(Variable):
 
     def formula(individu, period, parameters):
         salaire_imposable = individu("salaire_imposable", period=period)
+        # Les déductions pour charges de famille ne s'appliquent qu'au salaire du chef de famille
+        # (déclarant), pas à celui d'une personne à charge dont le revenu est ajouté au foyer (art. 5).
         deduction_famille_annuelle = individu.foyer_fiscal(
             "deduction_famille", period=period.this_year
-        )
+        ) * individu.has_role(FoyerFiscal.DECLARANT_PRINCIPAL)
 
         return calcule_impot_revenu_brut(
             salaire_imposable,

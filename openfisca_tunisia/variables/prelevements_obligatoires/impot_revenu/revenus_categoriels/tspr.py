@@ -1,6 +1,9 @@
 """6. Revenus de valeurs mobilières et de capitaux mobiliers."""
 
 from openfisca_tunisia.variables.base import *  # noqa analysis:ignore
+from openfisca_tunisia.variables.prelevements_obligatoires.impot_revenu.revenus_categoriels import (
+    somme_membres as _somme_membres,
+)
 
 
 class tspr(Variable):
@@ -30,11 +33,11 @@ class revenu_assimile_salaire(Variable):
     definition_period = YEAR
 
     def formula(foyer_fiscal, period):
-        salaire_imposable = foyer_fiscal.declarant_principal(
-            "salaire_imposable", period=period, options=[ADD]
+        salaire_imposable = _somme_membres(
+            foyer_fiscal, "salaire_imposable", period, options=[ADD]
         )
-        salaire_en_nature = foyer_fiscal.declarant_principal(
-            "salaire_en_nature", period=period, options=[ADD]
+        salaire_en_nature = _somme_membres(
+            foyer_fiscal, "salaire_en_nature", period, options=[ADD]
         )
         return salaire_imposable + salaire_en_nature
 
@@ -107,11 +110,11 @@ class revenu_assimile_pension_apres_abattements(Variable):
     definition_period = YEAR
 
     def formula(foyer_fiscal, period, parameters):
-        revenu_assimile_pension = foyer_fiscal.declarant_principal(
-            "revenu_assimile_pension", period=period
+        revenu_assimile_pension = _somme_membres(
+            foyer_fiscal, "revenu_assimile_pension", period
         )
-        avantages_nature_assimile_pension = foyer_fiscal.declarant_principal(
-            "avantages_nature_assimile_pension", period=period
+        avantages_nature_assimile_pension = _somme_membres(
+            foyer_fiscal, "avantages_nature_assimile_pension", period
         )
         tspr = parameters(period.start).impot_revenu.tspr
         return (revenu_assimile_pension + avantages_nature_assimile_pension) * (

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.182.0 - [#554](https://github.com/openfisca/openfisca-tunisia/pull/554)
+
+* Évolution du système socio-fiscal : amélioration de la précision du calcul.
+* Périodes concernées : toutes.
+* Zones impactées : `variables/prelevements_obligatoires/impot_revenu/irpp.py`, `variables/prelevements_obligatoires/impot_revenu/revenus_categoriels/`.
+* Détails :
+  - **Revenus des enfants à charge** (Code de l'IRPP et de l'IS, art. 5 al. 1) : ils sont ajoutés à ceux du chef de famille pour toutes les catégories. Les salaires et pensions (`tspr`), les revenus fonciers, les revenus de capitaux mobiliers (`rvcm`) et les revenus de source étrangère n'étaient lus que sur le déclarant, alors que `bic`, `bnc` et `beap` sommaient déjà tous les membres du foyer. L'imposition distincte d'un enfant se modélise en le plaçant dans son propre foyer, comme déclarant.
+  - **Retenue à la source** : la déduction pour charges de famille n'est appliquée qu'au salaire du déclarant, plus à celui d'une personne à charge.
+  - **Épouse chef de famille** : l'épouse est chef de famille lorsque son mari ne dispose d'aucune source de revenu et qu'elle en a une ; le mari perd alors cette qualité. Les époux étant imposés séparément, le revenu du conjoint est lu dans le ménage (rôles `personne_de_reference` et `conjoint`). Sans conjoint dans le ménage, la règle antérieure s'applique. Nouvelles variables : `dispose_d_un_revenu`, `conjoint_dans_le_menage`, `conjoint_dispose_d_un_revenu`.
+  - Limites : les abattements forfaitaires plafonnés (frais professionnels, revenus fonciers forfaitaires) s'appliquent au total du foyer et non par personne ; le cas de l'épouse remariée ayant la garde d'enfants d'un précédent mariage n'est pas modélisé.
+  - Tests : `tests/formulas/impot_revenu/chef_de_famille.yaml`, `tests/formulas/impot_revenu/revenus_personnes_a_charge.yaml`.
+
 ## 0.181.1 - [#555](https://github.com/openfisca/openfisca-tunisia/pull/555)
 
 * Amélioration technique.
@@ -1715,7 +1727,7 @@
   - Scripts CI (.github) mis à jour pour appeler `uv run` (openfisca, python) ; twine ajouté aux dépendances dev pour le déploiement.
   - Reformattage du code avec `ruff format`.
 
-## 0.59 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/528)
+## 0.59 - [#554](https://github.com/openfisca/openfisca-tunisia/pull/528)
 
 * Amélioration technique.
 * Périodes concernées : aucune.

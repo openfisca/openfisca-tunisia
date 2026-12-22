@@ -1,0 +1,96 @@
+# Chef de famille (Code de l'IRPP et de l'IS, art. 40 I) : l'époux, sauf s'il ne dispose d'aucune source de
+# revenu alors que son épouse en a une ; l'épouse devient alors chef de famille. Les époux sont imposés
+# séparément, chacun dans son foyer ; le revenu du conjoint est lu dans le ménage.
+
+- name: Couple, deux revenus - l'époux est chef de famille
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      epoux:
+        male: true
+        statut_marital: 1
+        salaire_imposable:
+          2024: 30000
+      epouse:
+        male: false
+        statut_marital: 1
+        salaire_imposable:
+          2024: 20000
+    foyers_fiscaux:
+      foyer_epoux:
+        declarants: [epoux]
+      foyer_epouse:
+        declarants: [epouse]
+    menages:
+      menage:
+        personne_de_reference: [epoux]
+        conjoint: [epouse]
+  output:
+    chef_de_famille: [true, false]
+    deduction_famille: [300, 0]
+    irpp: [6056, 3380]
+
+- name: Couple, l'épouse seule a un revenu - elle est chef de famille
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      epoux:
+        male: true
+        statut_marital: 1
+      epouse:
+        male: false
+        statut_marital: 1
+        salaire_imposable:
+          2024: 20000
+    foyers_fiscaux:
+      foyer_epoux:
+        declarants: [epoux]
+      foyer_epouse:
+        declarants: [epouse]
+    menages:
+      menage:
+        personne_de_reference: [epoux]
+        conjoint: [epouse]
+  output:
+    dispose_d_un_revenu: [false, true]
+    conjoint_dispose_d_un_revenu: [true, false]
+    chef_de_famille: [false, true]
+    deduction_famille: [0, 300]
+    irpp: [0, 3302]
+
+- name: Couple sans revenu - l'époux reste chef de famille
+  period: 2024
+  input:
+    individus:
+      epoux:
+        male: true
+        statut_marital: 1
+      epouse:
+        male: false
+        statut_marital: 1
+    foyers_fiscaux:
+      foyer_epoux:
+        declarants: [epoux]
+      foyer_epouse:
+        declarants: [epouse]
+    menages:
+      menage:
+        personne_de_reference: [epoux]
+        conjoint: [epouse]
+  output:
+    chef_de_famille: [true, false]
+
+- name: Épouse sans conjoint dans le ménage - pas chef de famille
+  period: 2024
+  input:
+    individus:
+      epouse:
+        male: false
+        statut_marital: 1
+        salaire_imposable:
+          2024: 20000
+  output:
+    conjoint_dans_le_menage: false
+    chef_de_famille: false
