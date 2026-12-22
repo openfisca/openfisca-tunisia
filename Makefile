@@ -48,6 +48,15 @@ test: clean check-syntax-errors check-style check-yaml
 	@echo "> Yaml tests..."
 	$(UV) openfisca test --country-package openfisca_tunisia tests
 
+# Audit des sources des paramètres : commande `ppg-source-audit` du socle socio-fiscal, lancée à la
+# demande sans en faire une dépendance du paquet. Réglages et résolveur JORT : `socle.toml`,
+# `scripts/audit_sources_jort.py`. Sans corpus JORT : `make source-audit AUDIT_OPTIONS=--no-resolve`.
+SOCLE ?= $(HOME)/projets/socle-socio-fiscal
+AUDIT_OPTIONS ?=
+source-audit:
+	uv run --with-editable $(SOCLE) ppg-source-audit --parameters openfisca_tunisia/parameters \
+		--load --markdown reports/source_audit.md --csv /tmp/openfisca-tunisia-source-audit.csv $(AUDIT_OPTIONS)
+
 # Le système des pensions exige l'extra [pension] (numba) : `uv sync --extra pension`.
 test-pension:
 	@echo "> Tests du système des pensions..."
