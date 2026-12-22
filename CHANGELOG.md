@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.184.0 - [#561](https://github.com/openfisca/openfisca-tunisia/pull/561)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : à compter du 01/01/2016 (droits de consommation sur l'essence super sans plomb et le gaz-oil) ; à compter du 01/01/2015 (liste des produits au taux de TVA intermédiaire).
+* Zones impactées : `parameters/fiscalite_indirecte/accises/produits_petroliers/`, `parameters/fiscalite_indirecte/tva/taux_intermediaire/produits.yaml`, `tests/test_droit_2015.py`.
+* Détails :
+  - **Droit de consommation** : essence super sans plomb 19,9615 → 41,382 D/hl et gaz-oil 5,8309 → 12,116 D/hl au 1er janvier 2016 (loi n° 2015-53, art. 44 et 92 ; JORT n° 104 du 29/12/2015, p. 3150). Le tarif de 1999 ne court donc plus au-delà de 2015. Propane et butane (≤ 13 kg : 8,256 ; vrac : 44,700 D/t) : valeurs de 1999 reconfirmées en 2016, documentation complétée.
+  - **TVA au taux de 12 %** : liste de produits valable dès le 1er janvier 2015 (électricité basse tension domestique, pétrole lampant, gaz-oil, fuel-oil, gaz de pétrole en bouteille), loi n° 2014-59, art. 36 et 46 ; JORT n° 105 du 30/12/2014, p. 3468 et 3472.
+
 ## 0.183.0 - [#560](https://github.com/openfisca/openfisca-tunisia/pull/560)
 
 * Évolution du système socio-fiscal.
