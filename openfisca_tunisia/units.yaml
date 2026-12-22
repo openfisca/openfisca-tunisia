@@ -4,126 +4,175 @@
     other: pourcents
   ratio: true
   short_label: "%"
+  label_ar: "نسبة مائوية"
+  short_label_ar: "%"
 - name: currency
   label:
     one: Dinar
     other: Dinars
   short_label: DT
+  label_ar: "دينار"
+  short_label_ar: "د.ت"
 - name: currency/heure
   label:
     one: Dinar par heure
     other: Dinars par heure
   short_label: DT/heure
+  label_ar: "دينار في الساعة"
+  short_label_ar: "د.ت/ساعة"
 - name: currency/mois
   label:
     one: Dinar par mois
     other: Dinars par mois
   short_label: DT/mois
+  label_ar: "دينار في الشهر"
+  short_label_ar: "د.ت/شهر"
 - name: millimes
   label:
     one: Millime
     other: Millimes
   short_label: millimes
+  label_ar: "مليم"
+  short_label_ar: "مليم"
 - name: currency/kg
   label:
     one: Dinar pour un kilogramme
     other: Dinars pour un kilogramme
   short_label: DT/kg
+  label_ar: "دينار للكيلوغرام"
+  short_label_ar: "د.ت/كغ"
 - name: currency/100kg
   label:
     one: Dinar pour cent kilogrammes
     other: Dinars pour cent kilogrammes
   short_label: DT/100 kg
+  label_ar: "دينار للقنطار"
+  short_label_ar: "د.ت/قنطار"
 - name: currency/hl
   label:
     one: Dinar pour un hectolitre
     other: Dinars pour hectolitre
   short_label: DT/hl
+  label_ar: "دينار للهكتولتر"
+  short_label_ar: "د.ت/هل"
 - name: currency/cl
   label:
     one: Dinar pour un centilitre
     other: Dinars pour centilitre
   short_label: DT/cl
+  label_ar: "دينار للسنتيلتر"
+  short_label_ar: "د.ت/سل"
 - name: currency/l
   label:
     one: Dinar pour un litre
     other: Dinars pour litre
   short_label: DT/l
+  label_ar: "دينار للتر"
+  short_label_ar: "د.ت/ل"
 - name: currency/tonne
   label:
     one: Dinar pour une tonne
     other: Dinars pour tonne
   short_label: DT/tonne
+  label_ar: "دينار للطن"
+  short_label_ar: "د.ت/طن"
 - name: currency/m3
   label:
     one: Dinar par mètre cube
     other: Dinars par mètre cube
   short_label: DT/m3
+  label_ar: "دينار للمتر المكعب"
+  short_label_ar: "د.ت/م³"
 - name: currency/m2
   label:
     one: Dinar par mètre carré
     other: Dinars par mètre carré
   short_label: DT/m2
+  label_ar: "دينار للمتر المربع"
+  short_label_ar: "د.ت/م²"
 - name: currency/unit
   label:
     one: Dinar pour une unité
     other: Dinars pour une unité
   short_label: DT/unité
+  label_ar: "دينار للوحدة"
+  short_label_ar: "د.ت/وحدة"
 - name: currency/page
   label:
     one: Dinar par page
     other: Dinars par page
   short_label: DT/page
+  label_ar: "دينار للصفحة"
+  short_label_ar: "د.ت/صفحة"
 - name: currency/tranche
   label:
     one: Dinar par tranche
     other: Dinars par tranche
   short_label: DT/tranche
+  label_ar: "دينار للشريحة"
+  short_label_ar: "د.ت/شريحة"
 - name: day
   label:
     one: jour
     other: jours
+  label_ar: "يوم"
 - name: list
   label:
     one: Produit
     other: Produits
+  label_ar: "منتج"
 - name: m3
   label:
     one: mètre cube
     other: mètres cube
   short_label: m3
+  label_ar: "متر مكعب"
+  short_label_ar: "م³"
 - name: m2
   label:
     one: mètre carré
     other: mètres carrés
   short_label: m2
+  label_ar: "متر مربع"
+  short_label_ar: "م²"
 - name: millimes/kWh
   label:
     one: Millime par kilowatt-heure
     other: Millimes par kilowatt-heure
   short_label: millimes/kWh
+  label_ar: "مليم للكيلواط ساعة"
+  short_label_ar: "مليم/ك.و.س"
 - name: millimes/m3
   label:
     one: Millime par mètre cube
     other: Millimes par mètre cube
   short_label: millimes/m³
+  label_ar: "مليم للمتر المكعب"
+  short_label_ar: "مليم/م³"
 - name: kWh/mois
   label:
     one: Kilowatt-heure par mois
     other: Kilowatt-heures par mois
   short_label: kWh/mois
+  label_ar: "كيلواط ساعة في الشهر"
+  short_label_ar: "ك.و.س/شهر"
 - name: m3/mois
   label:
     one: Mètre cube par mois
     other: Mètres cubes par mois
   short_label: m³/mois
+  label_ar: "متر مكعب في الشهر"
+  short_label_ar: "م³/شهر"
 - name: kWh
   label:
     one: Kilowatt-heure
     other: Kilowatt-heures
   short_label: kWh
+  label_ar: "كيلواط ساعة"
+  short_label_ar: "ك.و.س"
 - name: month
   label: mois
+  label_ar: "شهر"
 - name: year
   label:
     one: année
@@ -131,43 +180,56 @@
   short_label:
     one: an
     other: ans
+  label_ar: "سنة"
+  short_label_ar: "سنة"
 - name: day/month
   label:
     one: jour par mois
     other: jours par mois
   short_label: j/mois
+  label_ar: "يوم في الشهر"
+  short_label_ar: "يوم/شهر"
 - name: month/year
   label:
     one: mois par année
     other: mois par année
   short_label: mois/an
+  label_ar: "شهر في السنة"
+  short_label_ar: "شهر/سنة"
 - name: smig
   label:
     one: Smig
     other: Smigs
   # parameter: marche_travail.salaire_minimum.smig.
+  label_ar: "الأجر الأدنى المضمون لمختلف المهن"
 - name: remuneration_indice_100
   label:
     one: rémunération afférente à l'indice 100
     other: rémunérations afférentes à l'indice 100
   # Grille indiciaire de la fonction publique ; aucun paramètre n'en porte la valeur.
+  label_ar: "الأجر الموافق للمؤشر 100"
 - name: heure
   label:
     one: heure
     other: heures
+  label_ar: "ساعة"
 - name: trimestre
   label:
     one: trimestre
     other: trimestres
+  label_ar: "ثلاثية"
 - name: decile
   label:
     one: décile
     other: déciles
+  label_ar: "عُشير"
 - name: diviseur
   label:
     one: diviseur
     other: diviseurs
+  label_ar: "قاسم"
 - name: jour_ferie
   label:
     one: jour férié
     other: jours fériés
+  label_ar: "يوم عطلة"
