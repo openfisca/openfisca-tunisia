@@ -5,6 +5,7 @@ metadata:
   order:
     - tarifs_par_tranche
     - cout_fixe
+    - cout_de_revient
     - reduction_puissance
     - taxe_fte
 documentation: |-
@@ -13,5 +14,6 @@ documentation: |-
   Les paramètres incluent :
   - Tarifs par tranche de consommation
   - Coût fixe mensuel
+  - Coût de revient moyen du kWh (grandeur comptable, non juridique)
   - Réduction pour faible puissance
   - Taxe FTE (Fonds de Transition Énergétique)

@@ -1,0 +1,19 @@
+description: Subvention unitaire estimée des carburants et du GPL (écart entre prix de référence et prix de vente)
+metadata:
+  label_ar: الدعم بالوحدة المقدر للمحروقات وغاز البترول المسيل
+  short_label: Subvention unitaire
+  order:
+  - essence
+  - gasoil
+  - gpl
+documentation: |
+  Subvention par unité vendue, estimée par la méthode de l'écart de prix (« price gap ») : prix de référence
+  non subventionné (prix international, taxes et coûts de distribution intérieurs compris) moins prix de vente
+  au public. Ce ne sont pas des paramètres de droit mais des estimations, utiles pour mesurer la subvention
+  implicite dans une analyse d'incidence de type CEQ.
+
+  Source unique : Banque mondiale, document de travail WPS 7312 (2015), tableau 3, « valid May 2014 »
+  (calculs des services de la Banque). Valeurs portées du 1er mai 2014 au 31 décembre 2014 (null au
+  1er janvier 2015) : aucune estimation de 2015 n'a été trouvée (recherche du 22 décembre 2026 : lois de
+  finances complémentaires, FMI, Observatoire de l'énergie). Le prix du baril a presque été divisé par deux entre
+  2014 et 2015 ; appliquer ces valeurs à 2015 surestime la subvention, ce que l'utilisateur doit dire.
