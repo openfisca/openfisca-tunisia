@@ -205,3 +205,26 @@ def test_amen_seuils_d_eligibilite_executoires_le_25_mai_2020():
     assert seuils.trois_quatre_membres == 1.5
     assert seuils.plus_de_cinq_membres == 2
     assert seuils.handicap_lourd.un_membre == pytest.approx(7 / 6, abs=1e-12)
+
+
+def test_pnafn_palier_de_150_a_partir_d_avril_2015():
+    """120 D jusqu'au 31 mars 2015, 150 D à partir du 1er avril (annonce du 24 mars 2015)."""
+    assert nc("2015-03-31").pnafn.allocation == 120
+    assert nc("2015-04-01").pnafn.allocation == 150
+
+
+def test_pnafn_montants_d_avant_le_arrete_du_19_mai_2020():
+    """Pratique administrative sans texte au JORT, relayée par l'Amen social le 25 mai 2020."""
+    p = nc("2015-06-01").pnafn
+    assert p.complement_enfant.montant == 10
+    assert p.complement_enfant.nombre_max == 3
+    assert p.aides_ponctuelles.fetes_religieuses.ramadan == 40
+    assert p.aides_ponctuelles.fetes_religieuses.aid_al_fitr == 40
+    assert p.aides_ponctuelles.fetes_religieuses.aid_al_adha == 40
+    assert p.aides_ponctuelles.scolarite.rentree_scolaire == 30
+    assert p.aides_ponctuelles.scolarite.rentree_universitaire == 100
+    assert p.aides_ponctuelles.scolarite.rentree_scolaire_nombre_max == 3
+    assert p.aides_ponctuelles.scolarite.rentree_universitaire_nombre_max == 2
+    with pytest.raises(ParameterNotFoundError):
+        nc("2020-05-25").pnafn.complement_enfant.montant
+    assert nc("2020-05-25").amen_social.aides_ponctuelles.fetes_religieuses.ramadan == 60

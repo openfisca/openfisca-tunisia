@@ -2,7 +2,7 @@ description: Montant de l'allocation aux familles nécessiteuses dans le cadre d
 values:
   2018-04-01:
     value: 180
-  2015-01-01:
+  2015-04-01:
     value: 150
   2014-07-01:
     value: 120
@@ -26,6 +26,15 @@ metadata:
   label_ar: مقدار المنحة المسندة للعائلات المعوزة في إطار البرنامج الوطني لمساعدة العائلات المعوزة
   unit: currency
   reference:
+    2015-04-01:
+    - title: "L'Économiste maghrébin, 24 mars 2015, programme des cent premiers jours du gouvernement Essid"
+      href: https://www.leconomistemaghrebin.com/2015/03/24/tunis-gouvernement-essid-priorites-cent-premiers-jours/
+      note: "Statut : établi. « la majoration de 30 dinars de l'allocation servie aux familles nécessiteuses, soit de 120 à 150DT destinés à 230 mille familles » (page ouverte)."
+    - title: "Présidence du gouvernement, communiqué sur les priorités du ministre des affaires sociales pour les cent premiers jours, 14 avril 2015"
+      href: http://www.sicad.gov.tn/Fr/Actualites_7_11_D229
+      note: "Statut : établi. « Augmentation des allocations destinées aux familles démunies de 120 à 150 dinars. Ces allocations seront versées à partir du mois d'avril 2015 au profit de 250 000 familles » (page ouverte). Annonce de M. Essid « à partir du mois d'avril prochain » (Tuniscope) : non ouverte."
+    - title: "Banque mondiale, note de politique, décembre 2015 (divergence)"
+      note: "Écrit 130 dinars en 2015 ; probablement une moyenne annuelle (120 dinars en janvier-mars, 150 dinars à partir d'avril, soit 142,5 en moyenne pondérée) ; non retenu comme palier. Non ouverte par le modélisateur."
     2018-04-01:
       title: Montant constaté à 180 dinars par l'arrêté conjoint du ministre des affaires sociales et de la ministre des finances du 10 juillet 2024
 documentation: |
@@ -62,5 +71,9 @@ documentation: |
   plafonné au niveau du transfert AMEN — 240 dinars, porté à 260 par l'arrêté du 29 août 2025 —
   sans fixer de nouveau montant. Encoder 240 ou 260 comme des valeurs serait une
   sur-interprétation : ce sont des plafonds sur une revalorisation, pas des barèmes.
+
+  Palier de 150 dinars : daté d'avril 2015 (annonce de mars 2015, versement « à partir du mois d'avril 2015 », communiqué du 14 avril 2015) ; il était daté du 1er janvier 2015, date conventionnelle sans source. Le montant de 120 dinars reste en vigueur jusqu'au 31 mars 2015. Datation : début de la mise en paiement annoncée ; la date exacte d'effet n'est pas lue.
+
+  Les majorations par enfant et les aides ponctuelles d'avant mai 2020 sont dans les sous-nœuds de ce programme.
 
   La série s'arrête donc en juillet 2024, faute de montant publié.
