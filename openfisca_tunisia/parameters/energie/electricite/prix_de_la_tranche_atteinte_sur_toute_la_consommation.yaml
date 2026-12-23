@@ -1,0 +1,16 @@
+description: Toute la consommation est facturée au prix de la tranche atteinte, sans seuil (1) ; sinon prix unique jusqu'au seuil, puis paliers (0)
+values:
+  2014-05-01:
+    value: false
+  2022-05-01:
+    value: true
+metadata:
+  label_ar: فوترة كامل الاستهلاك بسعر الشريحة المبلغة
+  reference:
+    '2022-05-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 1er mai 2022"
+      note: "steg_tarifs_bt_sys_2025.pdf et steg_tarifs_bt_2024.pdf (série steg-tarifs-residentiels de tunisia-data) ; règle confirmée par un communiqué de la STEG repris par la presse les 12 et 13 mai 2022."
+documentation: |-
+  Règle de facturation de la tranche économique résidentielle. Faux : grilles de 2014 à 2019 (prix unique jusqu'à
+  `seuil_du_prix_unique`, paliers au-delà). Vrai : grille du 1er mai 2022 (prix de la tranche atteinte sur toute la
+  consommation, quelle qu'elle soit).

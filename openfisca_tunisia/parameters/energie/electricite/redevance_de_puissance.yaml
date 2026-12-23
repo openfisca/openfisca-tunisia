@@ -1,0 +1,19 @@
+description: Redevance de puissance de la basse tension, hors taxes
+values:
+  2014-05-01:
+    value: 500
+  2018-09-01:
+    value: 700
+metadata:
+  label_ar: إتاوة القدرة للجهد المنخفض
+  unit: millimes/kVA/mois
+  reference:
+    '2014-05-01':
+    - title: "STEG, tarifs de l'électricité en basse tension à compter du 1er mai 2014"
+      note: "steg_tarifs_bt_20140501.pdf, lu à l'image le 24/12/2026 (500 mill/kVA/mois, inchangé dans la grille du 1er janvier 2017). Valeur antérieure au 1er mai 2014 non établie ici."
+    '2018-09-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 1er septembre 2018"
+      note: "steg_tarifs_bt_2018b.pdf ; 700 mill/kVA/mois, inchangé dans les grilles de 2019 et 2022 (série steg-tarifs-residentiels de tunisia-data)."
+documentation: |-
+  Redevance mensuelle par kVA souscrit, due quelle que soit la consommation. Le paramètre `reduction_puissance`
+  (700 millimes en 2024) porte probablement la même grandeur sous un autre libellé (non vérifié).

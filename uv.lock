@@ -2202,7 +2202,7 @@ web-api = [
 
 [[package]]
 name = "openfisca-tunisia"
-version = "0.192.0"
+version = "0.193.0"
 source = { editable = "." }
 dependencies = [
     { name = "openfisca-core", version = "45.0.5", source = { registry = "https://pypi.org/simple" }, extra = ["web-api"], marker = "python_full_version < '3.11'" },
@@ -2244,7 +2244,7 @@ requires-dist = [
     { name = "pandas", marker = "extra == 'notebook'", specifier = ">=0.22.0" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "requests", marker = "extra == 'dev'", specifier = ">=2.28.2,<3.0" },
-    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.6.9,<0.17" },
+    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.6.9,<0.18" },
     { name = "scipy", marker = "extra == 'dev'", specifier = ">=1.10.1,<2.0" },
     { name = "twine", marker = "extra == 'dev'", specifier = ">=6.0.0" },
     { name = "yamllint", marker = "extra == 'dev'", specifier = ">=1.30.0,<2.0" },

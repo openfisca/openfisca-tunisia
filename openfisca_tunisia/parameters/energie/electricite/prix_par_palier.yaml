@@ -1,0 +1,117 @@
+description: Prix hors taxes de l'énergie électrique par palier, tranche économique résidentielle, au-delà du seuil du prix unique
+metadata:
+  label_ar: تعريفات الكهرباء حسب الشرائح فوق عتبة السعر الموحد
+  rate_unit: millimes/kWh
+  threshold_unit: kWh/mois
+  reference:
+    '2014-05-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 2014-05-01"
+      note: "steg_tarifs_bt_20140501.pdf (« Tarifs de l'électricité en basse tension à compter du 1er mai 2014 », lu à l'image le 24/12/2026) ; série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2017-01-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 2017-01-01"
+      note: "steg_tarifs_bt_20170104.pdf (grille du 1er janvier 2017) ; série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2018-09-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 2018-09-01"
+      note: "steg_tarifs_bt_2018b.pdf (grille du 1er septembre 2018) ; série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2019-06-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 2019-06-01"
+      note: "steg_tarifs_bt_2019.pdf (grille du 1er juin 2019) ; série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2022-05-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 2022-05-01"
+      note: "steg_tarifs_bt_sys_2025.pdf et steg_tarifs_bt_2024.pdf (grille du 1er mai 2022, en vigueur en 2024) ; série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+brackets:
+- threshold:
+    2014-05-01:
+      value: 0
+    2017-01-01:
+      value: 0
+    2018-09-01:
+      value: 0
+    2019-06-01:
+      value: 0
+    2022-05-01:
+      value: 0
+  rate:
+    2014-05-01:
+      value: 151
+    2017-01-01:
+      value: 167
+    2018-09-01:
+      value: 176
+    2019-06-01:
+      value: 176
+    2022-05-01:
+      value: 176
+- threshold:
+    2014-05-01:
+      value: 200
+    2017-01-01:
+      value: 200
+    2018-09-01:
+      value: 200
+    2019-06-01:
+      value: 200
+    2022-05-01:
+      value: 200
+  rate:
+    2014-05-01:
+      value: 184
+    2017-01-01:
+      value: 198
+    2018-09-01:
+      value: 218
+    2019-06-01:
+      value: 218
+    2022-05-01:
+      value: 218
+- threshold:
+    2014-05-01:
+      value: 300
+    2017-01-01:
+      value: 300
+    2018-09-01:
+      value: 300
+    2019-06-01:
+      value: 300
+    2022-05-01:
+      value: 300
+  rate:
+    2014-05-01:
+      value: 280
+    2017-01-01:
+      value: 285
+    2018-09-01:
+      value: 295
+    2019-06-01:
+      value: 341
+    2022-05-01:
+      value: 341
+- threshold:
+    2014-05-01:
+      value: 500
+    2017-01-01:
+      value: 500
+    2018-09-01:
+      value: 500
+    2019-06-01:
+      value: 500
+    2022-05-01:
+      value: 500
+  rate:
+    2014-05-01:
+      value: 350
+    2017-01-01:
+      value: 350
+    2018-09-01:
+      value: 355
+    2019-06-01:
+      value: 414
+    2022-05-01:
+      value: 414
+documentation: |-
+  Quand la consommation mensuelle dépasse `seuil_du_prix_unique` (grilles de 2014 à 2019), chaque palier
+  (1-200, 201-300, 301-500, 501 et plus) est facturé à son prix sur la part de la consommation qui s'y trouve ; le
+  « taux » du barème est un prix en millimes par kWh. Les tranches 1-50 et 51-100 ne s'appliquent plus au-delà du
+  seuil. Depuis la grille du 1er mai 2022, toute la consommation est facturée au prix de la tranche atteinte
+  (`prix_de_la_tranche_atteinte_sur_toute_la_consommation`) : ce barème n'est plus appliqué ; ses valeurs de 2019
+  sont gardées.

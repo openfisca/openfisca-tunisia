@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.193.0 - [#570](https://github.com/openfisca/openfisca-tunisia/pull/570)
+
+* Évolution du système socio-fiscal (non rétrocompatible pour les dates du barème : `tarifs_par_tranche` est daté du 01/05/2014 au lieu du 01/01/2024, valeurs de 2024 inchangées).
+* Périodes concernées : à compter du 01/05/2014.
+* Zones impactées : `parameters/energie/electricite/` (`tarifs_par_tranche`, nouveaux `prix_par_palier`, `seuil_du_prix_unique`, `prix_de_la_tranche_atteinte_sur_toute_la_consommation`, `redevance_de_puissance`), `variables/energie/electricite.py`, `tests/formulas/energie/`.
+* Détails :
+  - **Grille résidentielle de la STEG (tranche économique, basse tension) datée de 2014 à 2022** : grilles du 1er mai 2014 (lue à l'image sur le document de la STEG), du 1er janvier 2017, du 1er septembre 2018, du 1er juin 2019 et du 1er mai 2022 (série steg-tarifs-residentiels de tunisia-data, concordante avec le guide socio-fiscal) ; règle de facturation : prix de la tranche atteinte sur toute la consommation jusqu'au seuil (200 kWh/mois, 100 depuis le 01/09/2018), paliers au-delà, prix de la tranche atteinte sur toute la consommation depuis le 01/05/2022.
+  - Nouvelles variables `electricite_consommation_mensuelle` (kWh) et `electricite_prix_energie_hors_taxes` (millimes par mois, hors redevance et taxes).
+  - Redevance de puissance : 500 mill/kVA/mois (01/05/2014), 700 (01/09/2018).
+  - Limites : tarif économique (1 et 2 kVA) supposé ; aucun arrêté tarifaire au JORT depuis 1992 (acte d'homologation non identifié) ; `reduction_puissance` porte probablement la redevance sous un autre libellé (non vérifié).
+
 ## 0.192.0 - [#569](https://github.com/openfisca/openfisca-tunisia/pull/569)
 
 * Correction d'un paramètre.
