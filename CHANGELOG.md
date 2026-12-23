@@ -1,13 +1,23 @@
 # Changelog
 
+## 0.190.0 - [#567](https://github.com/openfisca/openfisca-tunisia/pull/567)
+
+* Correction d'un paramètre.
+* Périodes concernées : à compter du 01/01/2023 (listes de produits de la TVA).
+* Zones impactées : `parameters/fiscalite_indirecte/tva/taux_intermediaire/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_normal/produits.yaml`, références des quatre listes, `tests/test_tva_listes_2015_2023.py`.
+* Détails :
+  - **Avocats, huissiers et notaires au taux normal au 01/01/2023** : le décret-loi n° 2022-79 (loi de finances pour 2023, art. 44 §1 ; JORT n° 141 du 23/12/2022, p. 3564) abroge le troisième tiret de l'article 7 n° 3 du code de la TVA, qui soumettait les professions libérales au taux de 13 %. Les autres frais de tribunaux restent au taux intermédiaire (contenu du poste non établi).
+  - Référence de la LF 2023 relue (art. 44 §2 : chirurgie esthétique au taux normal, confirmé).
+  - **Pages corrigées** dans les références (vérifiées page par page sur les PDF) : LF 2016, tableaux A et B en p. 3298-3304 ; LF 2017, art. 25 et 27 en p. 3834-3836 (restauration en p. 3836) ; LF 2019, art. 64 en p. 4549. Le CHANGELOG de la 0.189.0 est corrigé en conséquence.
+
 ## 0.189.0 - [#566](https://github.com/openfisca/openfisca-tunisia/pull/566)
 
 * Correction d'un paramètre.
 * Périodes concernées : à compter du 01/01/2015 (listes de produits de la TVA) ; bloc ajouté au 01/01/2023.
 * Zones impactées : `parameters/fiscalite_indirecte/tva/*/produits.yaml`, `reforms/de_net_a_imposable.py`, `reforms/de_net_a_salaire_de_base.py`, `tests/test_tva_listes_2015_2023.py`.
 * Détails :
-  - **Restauration au taux normal depuis le 01/01/2017** (23 produits, et la glace consommée en restauration) : la loi de finances pour 2017 abroge le tableau B bis et limite le n° 4 du tableau B §II aux restaurants et cafés de 1re catégorie (loi n° 2016-78, art. 27 §3 et §5 ; JORT n° 105 du 27/12/2016, p. 3835). L'enquête ne distingue pas la 1re catégorie. Le transport de marchandises reste au taux réduit.
-  - **Téléphonie fixe des particuliers au taux réduit depuis le 01/01/2019** (factures, recharges, frais d'installation ; l'appareil reste au taux normal) : tableau B §II n° 29 (loi n° 2018-56, art. 64 ; JORT n° 104 du 28/12/2018, p. 4548).
+  - **Restauration au taux normal depuis le 01/01/2017** (23 produits, et la glace consommée en restauration) : la loi de finances pour 2017 abroge le tableau B bis et limite le n° 4 du tableau B §II aux restaurants et cafés de 1re catégorie (loi n° 2016-78, art. 27 §3 et §5 ; JORT n° 105 du 27/12/2016, p. 3836). L'enquête ne distingue pas la 1re catégorie. Le transport de marchandises reste au taux réduit.
+  - **Téléphonie fixe des particuliers au taux réduit depuis le 01/01/2019** (factures, recharges, frais d'installation ; l'appareil reste au taux normal) : tableau B §II n° 29 (loi n° 2018-56, art. 64 ; JORT n° 104 du 28/12/2018, p. 4549).
   - **Gaz naturel et gaz de ville au taux normal** (et non au taux intermédiaire en 2021) : l'article 7 n° 3 ne vise que le GPL ; classement probable, la portée du tableau A I n° 51 restant à établir.
   - **Chirurgie esthétique au taux réduit des médecins jusqu'au 31/12/2022**, au taux normal ensuite (LF 2023, art. 44, non relu) : nouveau bloc au 01/01/2023.
   - **Théâtre et transport rural exonérés** (tableau A II n° 6 et 7 d) ; **bicyclettes et cyclomoteurs au taux normal** (retirés du tableau A en 1992) ; **fournitures scolaires au taux réduit en 2021** (cahiers, tableau B I n° 12 bis), et non exonérées.
