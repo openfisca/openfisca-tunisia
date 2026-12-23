@@ -1,0 +1,119 @@
+- name: "Électricité, grille du 1er mai 2014 : prix unique jusqu'à 200 kWh, paliers au-delà (200 x 151 + 50 x 184) ; 50 kWh"
+  period: 2015-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 50
+  output:
+    electricite_prix_energie_hors_taxes: 3750
+
+- name: "Électricité, grille du 1er mai 2014 : prix unique jusqu'à 200 kWh, paliers au-delà (200 x 151 + 50 x 184) ; 150 kWh"
+  period: 2015-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 150
+  output:
+    electricite_prix_energie_hors_taxes: 21000
+
+- name: "Électricité, grille du 1er mai 2014 : prix unique jusqu'à 200 kWh, paliers au-delà (200 x 151 + 50 x 184) ; 200 kWh"
+  period: 2015-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 200
+  output:
+    electricite_prix_energie_hors_taxes: 28000
+
+- name: "Électricité, grille du 1er mai 2014 : prix unique jusqu'à 200 kWh, paliers au-delà (200 x 151 + 50 x 184) ; 250 kWh"
+  period: 2015-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 250
+  output:
+    electricite_prix_energie_hors_taxes: 39400
+
+- name: "Électricité, grille du 1er janvier 2017 : 101-200 à 162 sur tout ; au-delà de 200, paliers 167/198 ; 150 kWh"
+  period: 2018-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 150
+  output:
+    electricite_prix_energie_hors_taxes: 24300
+
+- name: "Électricité, grille du 1er janvier 2017 : 101-200 à 162 sur tout ; au-delà de 200, paliers 167/198 ; 250 kWh"
+  period: 2018-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 250
+  output:
+    electricite_prix_energie_hors_taxes: 43300
+
+- name: "Électricité, grille du 1er juin 2019 : prix unique jusqu'à 100 kWh, paliers 176/218/341/414 au-delà ; 50 kWh"
+  period: 2021-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 50
+  output:
+    electricite_prix_energie_hors_taxes: 3100
+
+- name: "Électricité, grille du 1er juin 2019 : prix unique jusqu'à 100 kWh, paliers 176/218/341/414 au-delà ; 80 kWh"
+  period: 2021-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 80
+  output:
+    electricite_prix_energie_hors_taxes: 7680
+
+- name: "Électricité, grille du 1er juin 2019 : prix unique jusqu'à 100 kWh, paliers 176/218/341/414 au-delà ; 150 kWh"
+  period: 2021-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 150
+  output:
+    electricite_prix_energie_hors_taxes: 26400
+
+- name: "Électricité, grille du 1er juin 2019 : prix unique jusqu'à 100 kWh, paliers 176/218/341/414 au-delà ; 400 kWh"
+  period: 2021-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 400
+  output:
+    electricite_prix_energie_hors_taxes: 91100
+
+- name: "Électricité, grille du 1er juin 2019 : prix unique jusqu'à 100 kWh, paliers 176/218/341/414 au-delà ; 600 kWh"
+  period: 2021-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 600
+  output:
+    electricite_prix_energie_hors_taxes: 166600
+
+- name: "Électricité, grille du 1er mai 2022 : prix de la tranche atteinte sur toute la consommation ; 100 kWh"
+  period: 2024-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 100
+  output:
+    electricite_prix_energie_hors_taxes: 9600
+
+- name: "Électricité, grille du 1er mai 2022 : prix de la tranche atteinte sur toute la consommation ; 101 kWh"
+  period: 2024-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 101
+  output:
+    electricite_prix_energie_hors_taxes: 17776
+
+- name: "Électricité, grille du 1er mai 2022 : prix de la tranche atteinte sur toute la consommation ; 400 kWh"
+  period: 2024-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 400
+  output:
+    electricite_prix_energie_hors_taxes: 136400
+
+- name: "Électricité, grille du 1er mai 2022 : prix de la tranche atteinte sur toute la consommation ; 600 kWh"
+  period: 2024-06
+  absolute_error_margin: 0.01
+  input:
+    electricite_consommation_mensuelle: 600
+  output:
+    electricite_prix_energie_hors_taxes: 248400

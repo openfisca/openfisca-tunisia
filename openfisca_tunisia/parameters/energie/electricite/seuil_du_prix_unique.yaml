@@ -1,0 +1,20 @@
+description: Seuil de consommation mensuelle jusqu'auquel le prix de la tranche atteinte s'applique à toute la consommation
+values:
+  2014-05-01:
+    value: 200
+  2018-09-01:
+    value: 100
+metadata:
+  label_ar: عتبة السعر الموحد على كامل الاستهلاك
+  unit: kWh/mois
+  reference:
+    '2014-05-01':
+    - title: "STEG, tarifs de l'électricité en basse tension à compter du 1er mai 2014"
+      note: "steg_tarifs_bt_20140501.pdf, lu à l'image le 24/12/2026 : « Tranche économique (1 et 2 kVA & C° ≤ 200 kWh/mois) »."
+    '2018-09-01':
+    - title: "STEG, tarifs de l'électricité en basse tension, grille du 1er septembre 2018"
+      note: "steg_tarifs_bt_2018b.pdf (série steg-tarifs-residentiels de tunisia-data) : seuil ramené de 200 à 100 kWh/mois."
+documentation: |-
+  Jusqu'à ce seuil (inclus), toute la consommation est facturée au prix de la tranche atteinte (`tarifs_par_tranche`) ;
+  au-delà, par palier (`prix_par_palier`). Sans objet depuis le 1er mai 2022
+  (`prix_de_la_tranche_atteinte_sur_toute_la_consommation`).

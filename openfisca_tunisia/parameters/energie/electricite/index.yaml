@@ -4,6 +4,10 @@ metadata:
   short_label: Électricité
   order:
     - tarifs_par_tranche
+    - prix_par_palier
+    - seuil_du_prix_unique
+    - prix_de_la_tranche_atteinte_sur_toute_la_consommation
+    - redevance_de_puissance
     - cout_fixe
     - cout_de_revient
     - reduction_puissance
