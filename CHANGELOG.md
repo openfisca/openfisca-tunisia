@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.188.0 - [#565](https://github.com/openfisca/openfisca-tunisia/pull/565)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : du 01/01/2015 au 31/12/2020 (listes de produits de la TVA).
+* Zones impactées : `parameters/fiscalite_indirecte/tva/taux_nul/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_reduit/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_intermediaire/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_normal/produits.yaml`, `tests/test_tva_listes_2015_2019.py`, `tests/test_droit_2015.py`.
+* Détails :
+  - **Listes datées de 2015 à 2019** pour les quatre taux (jusqu'ici, seule une liste intermédiaire partielle existait en 2015, et aucune liste n'était lue de 2016 à 2020). Chaque produit de la liste de 2021 est classé dans une seule liste à chaque date.
+  - **Mouvements** : hôtellerie et excursions au taux réduit au 29/08/2015 (loi n° 2015-30, art. 20) ; cahiers au taux intermédiaire au 01/01/2016 (loi n° 2015-53, annexe 5) puis réduit au 01/01/2017 ; douches retirées des exonérations au 01/01/2016 ; enseignement, crèches, formation professionnelle et auto-écoles du taux nul au taux réduit au 01/09/2016 (loi n° 2015-53, art. 31) ; au 01/01/2017 (loi n° 2016-78), restauration et transport de marchandises au taux réduit, services internet au taux normal, sucre, lampes économiques et matériel informatique au taux réduit ; achat de logement au taux intermédiaire au 01/01/2018 (loi n° 2017-66, art. 44) ; internet au taux réduit au 01/01/2019 (loi n° 2018-56, art. 64).
+  - **Liste intermédiaire de 2015 complétée** : gaz pour véhicule (propane et butane en vrac, loi n° 2014-59, art. 36), restauration, hôtellerie, internet, transport de marchandises et professions libérales (tableau B bis, 12 %).
+  - Limites : hors mouvements relevés au registre des textes du guide socio-fiscal, la liste de 2015 est celle de 2021 ramenée au barème de 2015, sans vérification ligne à ligne contre les tableaux de 2015 ; les lois de finances pour 2017, 2018, 2019 et la loi de finances complémentaire pour 2015 sont citées d'après le guide, non relues au fascicule ; les mouvements de 2019 et 2020 autres que l'internet n'ont pas été recherchés ; indécidables (formation en coiffure ou couture, leçons particulières, matériel informatique, lampes économiques, postes mixtes électricité et gaz, bicyclettes, théâtre, chirurgie esthétique) documentés dans les références.
+
 ## 0.187.0 - [#564](https://github.com/openfisca/openfisca-tunisia/pull/564)
 
 * Correction d'un paramètre.
