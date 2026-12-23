@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.195.0 - [#572](https://github.com/openfisca/openfisca-tunisia/pull/572)
+
+* Évolution du système socio-fiscal (non rétrocompatible : paramètres retirés).
+* Périodes concernées : toutes.
+* Zones impactées : `parameters/energie/electricite/` (`cout_de_revient`, `cout_fixe`), `parameters/energie/gaz/cout_fixe`, `parameters/produits_subventionnes/carburants/`, `tests/test_non_droit_2015.py`.
+* Détails :
+  - Retrait de grandeurs qui ne sont pas du droit : coût de revient moyen du kWh de la STEG (2015, Observatoire national de l'énergie et des mines) et subventions unitaires estimées des carburants (Banque mondiale, WPS 7312, mai 2014), versés par la PR #562 (0.185.0). Ils vivent désormais dans ceq-tunisie (`parameters/hors_droit/`, mêmes chemins, même contenu), qui surcharge ce modèle avec ses grandeurs hors droit.
+  - Retrait de `energie.electricite.cout_fixe` (472,2, 2024) et `energie.gaz.cout_fixe` (1 778, 2024), libellés « coût fixe mensuel » de la facture : ce sont les coûts de fourniture de 2024 du classeur de la Banque mondiale (feuilles SubsidyElec et SubsidyGas), non un élément de la facture ; ils sont portés par ceq-tunisie.
+  - Aucune variable du modèle ne lisait ces paramètres.
+
 ## 0.194.0 - [#571](https://github.com/openfisca/openfisca-tunisia/pull/571)
 
 * Évolution du système socio-fiscal (non rétrocompatible pour les dates du barème : `energie.gaz.tarifs_par_tranche` est daté du 01/01/2017 au lieu du 01/01/2024, valeurs de 2024 inchangées).
