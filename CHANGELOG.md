@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.194.0 - [#571](https://github.com/openfisca/openfisca-tunisia/pull/571)
+
+* Évolution du système socio-fiscal (non rétrocompatible pour les dates du barème : `energie.gaz.tarifs_par_tranche` est daté du 01/01/2017 au lieu du 01/01/2024, valeurs de 2024 inchangées).
+* Périodes concernées : à compter du 01/01/2017.
+* Zones impactées : `parameters/energie/gaz/tarifs_par_tranche.yaml`, `tests/test_grille_gaz_steg.py`.
+* Détails :
+  - **Grille résidentielle du gaz naturel de la STEG (basse pression BP1) datée de 2017 à 2022**, en millimes par m3 pour les tranches 1-30, 31-60, 61-150 et 151 m3 et plus : 231/290/375/439 (01/01/2017), 231/309/403/504 (11/08/2018, secteur résidentiel selon la note (3) de la grille du 1er septembre 2018), 231/341/447/557 (01/06/2019), 231/368/556/824 (01/05/2022, en vigueur en 2024). Source : série steg-tarifs-residentiels de tunisia-data (documents de la STEG lus à l'image).
+  - Règle : prix de la tranche atteinte sur toute la consommation (lecture de la mise en page des grilles) ; une consommation égale à une borne appartient à la tranche inférieure, comme pour l'électricité.
+  - Limites : aucun arrêté tarifaire au JORT depuis 1992 ; prix par thermie non versés ; le paramètre `energie.gaz.prix` (2015, en dinars) reste sans source établie ; `cout_fixe` (1 778) et `reduction_puissance` (15) non revus.
+
 ## 0.193.0 - [#570](https://github.com/openfisca/openfisca-tunisia/pull/570)
 
 * Évolution du système socio-fiscal (non rétrocompatible pour les dates du barème : `tarifs_par_tranche` est daté du 01/05/2014 au lieu du 01/01/2024, valeurs de 2024 inchangées).

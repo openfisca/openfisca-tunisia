@@ -1,40 +1,103 @@
-description: Tarifs du gaz naturel par tranche de consommation
+description: Prix hors taxes du gaz naturel, basse pression résidentielle (BP1), selon la tranche de consommation mensuelle atteinte
 metadata:
+  type: single_amount
   label_ar: تعريفات الغاز الطبيعي حسب شرائح الاستهلاك
   amount_unit: millimes/m3
-  # threshold_unit: m3/mois
-  reference: Tarification progressive du gaz naturel en Tunisie
+  threshold_unit: m3/mois
+  reference:
+    '2017-01-01':
+    - title: "STEG, tarifs du gaz naturel en basse pression, grille du 2017-01-01"
+      note: "steg_tarifs_bp_20180102.pdf (« à compter du 1er janvier 2017 », document du 2 janvier 2018) ; lu à l'image, série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2018-08-11':
+    - title: "STEG, tarifs du gaz naturel en basse pression, grille du 2018-08-11"
+      note: "steg_tarifs_bp_2018b.pdf (titre : 1er septembre 2018 ; note (3) du document : secteur résidentiel à compter du 11 août 2018) ; lu à l'image, série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2019-06-01':
+    - title: "STEG, tarifs du gaz naturel en basse pression, grille du 2019-06-01"
+      note: "steg_tarifs_bp_2019.pdf (grille du 1er juin 2019) ; lu à l'image, série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
+    '2022-05-01':
+    - title: "STEG, tarifs du gaz naturel en basse pression, grille du 2022-05-01"
+      note: "steg_tarifs_bp_sys_2025.pdf et steg_tarifs_gaz_2024.pdf (grille du 1er mai 2022, en vigueur en 2024) ; lu à l'image, série steg-tarifs-residentiels de tunisia-data (data/raw/minenergie/steg/tarifs). Aucun arrêté tarifaire publié au JORT depuis 1992."
 brackets:
 - threshold:
-    2024-01-01:
+    2017-01-01:
+      value: 0
+    2018-08-11:
+      value: 0
+    2019-06-01:
+      value: 0
+    2022-05-01:
       value: 0
   amount:
-    2024-01-01:
+    2017-01-01:
+      value: 231
+    2018-08-11:
+      value: 231
+    2019-06-01:
+      value: 231
+    2022-05-01:
       value: 231
 - threshold:
-    2024-01-01:
+    2017-01-01:
+      value: 30
+    2018-08-11:
+      value: 30
+    2019-06-01:
+      value: 30
+    2022-05-01:
       value: 30
   amount:
-    2024-01-01:
+    2017-01-01:
+      value: 290
+    2018-08-11:
+      value: 309
+    2019-06-01:
+      value: 341
+    2022-05-01:
       value: 368
 - threshold:
-    2024-01-01:
+    2017-01-01:
+      value: 60
+    2018-08-11:
+      value: 60
+    2019-06-01:
+      value: 60
+    2022-05-01:
       value: 60
   amount:
-    2024-01-01:
+    2017-01-01:
+      value: 375
+    2018-08-11:
+      value: 403
+    2019-06-01:
+      value: 447
+    2022-05-01:
       value: 556
 - threshold:
-    2024-01-01:
+    2017-01-01:
+      value: 150
+    2018-08-11:
+      value: 150
+    2019-06-01:
+      value: 150
+    2022-05-01:
       value: 150
   amount:
-    2024-01-01:
+    2017-01-01:
+      value: 439
+    2018-08-11:
+      value: 504
+    2019-06-01:
+      value: 557
+    2022-05-01:
       value: 824
 documentation: |-
-  Tarifs progressifs du gaz naturel en Tunisie.
-
-  Structure du barème :
-  - threshold: Seuil de consommation mensuelle en m³/mois
-  - amount: Tarif applicable en millimes par m³
-
-  Le tarif applicable à une consommation est déterminé par la tranche
-  dans laquelle elle se situe (tarification par paliers).
+  Basse pression, secteur résidentiel (BP1) de la STEG : prix hors taxes de l'énergie, en millimes par mètre cube,
+  selon la tranche de consommation mensuelle atteinte (1-30, 31-60, 61-150, 151 m3 et plus ; une consommation égale
+  à une borne appartient à la tranche inférieure). Le prix de la tranche atteinte s'applique à TOUTE la consommation
+  (libellé des grilles : « 1 à 60 m3/mois » pour la tranche de 31 à 60 m3) ; lecture de la mise en page, non
+  confirmée par un texte.
+  Les grilles donnent aussi les prix par thermie (24,3 / 38,7 / 58,5 / 86,7 millimes en 2022, tranches de 1-300,
+  301-600, 601-1 500 et 1 501 thermies et plus) ; seuls les prix au mètre cube sont versés ici.
+  Grilles lues à l'image sur les documents de la STEG (série steg-tarifs-residentiels de tunisia-data, fiche
+  sources/steg-tarifs-residentiels.md) ; aucun arrêté tarifaire au Journal officiel depuis 1992 (acte d'homologation
+  non identifié). Le paramètre `prix` (2015, en dinars par m3) n'est pas relié à ces grilles : source non établie.
