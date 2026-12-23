@@ -298,7 +298,6 @@ values:
     - abonnement_scolaire_metro
     - abonnement_scolaire_train
     - abonnement_train
-    - achat_carte_internet
     - ampoule_electrique_economique
     - autres_frais_d_enseignement
     - autres_frais_d_enseignement_prescolaire
@@ -391,7 +390,6 @@ values:
     - abonnement_scolaire_metro
     - abonnement_scolaire_train
     - abonnement_train
-    - achat_carte_internet
     - ampoule_electrique_economique
     - autres_frais_d_enseignement
     - autres_frais_d_enseignement_prescolaire
@@ -494,7 +492,7 @@ metadata:
     '2019-01-01':
     - title: "Loi n° 2018-56 du 27 décembre 2018, portant loi de finances pour l'année 2019, article 64"
       href: "https://www.pist.tn/jort/2018/2018F/Jo1042018.pdf"
-      note: "JORT n° 104 du 28 décembre 2018, p. 4549 (relu le 24/12/2026). Services de téléphonie fixe et d'internet fixe des personnes physiques, hors usage professionnel, au tableau B §II n° 29 (7 %) : abonnement à internet, factures, recharges et frais d'installation du téléphone fixe ; l'appareil reste au taux normal. Les autres mouvements des lois de finances pour 2019 et 2020 n'ont pas été recherchés."
+      note: "JORT n° 104 du 28 décembre 2018, p. 4549 (relu le 24/12/2026). Services de téléphonie fixe et d'internet fixe des personnes physiques, hors usage professionnel, au tableau B §II n° 29 (7 %) : abonnement à internet, factures, recharges et frais d'installation du téléphone fixe ; l'appareil reste au taux normal. La carte internet (recharge prépayée, internet mobile, probable : l'abonnement est un poste distinct) n'est pas visée par le n° 29, limité au fixe, ni par la LF 2021, art. 26 (JORT n° 128 du 25/12/2020, p. 3132, qui l'étend aux mêmes services facturés aux fournisseurs d'accès) : taux normal, comme depuis le 01/01/2016 (tableau B bis de la LF 2016, n° 7, limité à l'« Internet fixe »). Les autres mouvements des lois de finances pour 2019 et 2020 n'ont pas été recherchés."
     '2023-01-01':
     - title: "Décret-loi n° 2022-79 du 22 décembre 2022, portant loi de finances pour l'année 2023, article 44"
       href: "https://www.pist.tn/jort/2022/2022F/Jo1412022.pdf"
@@ -504,4 +502,4 @@ metadata:
 documentation: |-
   Liste exhaustive des produits et services soumis au taux de TVA de 6 % (7 % depuis 2018) en Tunisie. Les produits sont identifiés par leur nom de variable OpenFisca (snake_case).
   Listes datées de 2015 à 2023 : recherche par produit sur le registre des textes du guide socio-fiscal (24/12/2026). Classement de 2015 : liste de 2021 ramenée au barème de 2015 (0, 6, 12, 18 %), sauf mouvements relevés au registre des textes du guide socio-fiscal (tableaux A, B, B bis, 1988-2026) ; aucun mouvement n'y est relevé pour les autres produits, mais la liste n'a pas été vérifiée ligne à ligne contre les tableaux de 2015 (convention « probable »). Les listes de 2018 et 2019 valent jusqu'à celle de 2021.
-  Limites : Les restaurants et cafés de 1re catégorie (7 %) ne sont pas distingués dans l'enquête : toute la restauration est au taux normal depuis 2017. Le poste des fournitures scolaires mêle cahiers (7 %) et autres fournitures (19 %) : classé au taux réduit. La carte internet suit l'abonnement (indécidable).
+  Limites : Les restaurants et cafés de 1re catégorie (7 %) ne sont pas distingués dans l'enquête : toute la restauration est au taux normal depuis 2017. Le poste des fournitures scolaires mêle cahiers (7 %) et autres fournitures (19 %) : classé au taux réduit. La carte internet est supposée viser l'internet mobile (taux normal depuis 2016) ; le libellé de l'enquête ne dit pas fixe ou mobile.
