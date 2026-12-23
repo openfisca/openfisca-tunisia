@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.192.0 - [#569](https://github.com/openfisca/openfisca-tunisia/pull/569)
+
+* Correction d'un paramètre.
+* Périodes concernées : du 29/08/2015 au 31/12/2015 (listes de produits de la TVA) ; notes seulement au-delà.
+* Zones impactées : `parameters/fiscalite_indirecte/tva/taux_intermediaire/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_normal/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_reduit/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_nul/produits.yaml`, `tests/test_tva_listes_2015_2023.py`.
+* Détails :
+  - **Carte internet au taux normal dès le 29/08/2015** (et non au 01/01/2016) : la loi de finances complémentaire pour 2015 (loi n° 2015-30, art. 13 ; JORT n° 67 du 21/08/2015, p. 1890, relu) limite le n° 14 du tableau B bis (12 %) à l'internet « fixe » ; le n° 7 du tableau B bis de la LF 2016 ne fait que reprendre cette restriction. Nouvelle liste du taux normal datée du 29/08/2015 (date d'effet déjà retenue pour l'art. 20 de la même loi, dont la page 1892 est relue).
+  - Limite : avant le 29/08/2015, le n° 14 ne visait que les fournisseurs de services internet et les centres publics d'internet ; une carte vendue par un opérateur de télécommunications n'en relevait pas (indécidable, statu quo à 12 %).
+  - Transport rural « régulier » : références du transport mixte rural exonéré (LF 1993, art. 89) et de sa distinction du transport régulier (décret n° 98-2554, art. 31 et 32 ; arrêté du 22 janvier 2010) ajoutées à la note ; classement inchangé.
+
 ## 0.191.0 - [#568](https://github.com/openfisca/openfisca-tunisia/pull/568)
 
 * Correction d'un paramètre.
