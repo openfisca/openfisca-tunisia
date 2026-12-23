@@ -36,6 +36,9 @@ def test_partition(date):
      [('2016-12-31', 'taux_intermediaire'), ('2017-01-01', 'taux_reduit')]),
     ('depenses_abonnement_internet',
      [('2016-12-31', 'taux_intermediaire'), ('2017-01-01', 'taux_normal'), ('2019-01-01', 'taux_reduit')]),
+    # Carte internet (mobile, probable) : B bis 2016 et B II n° 29 limités à l'internet fixe
+    ('achat_carte_internet', [('2015-12-31', 'taux_intermediaire'), ('2016-01-01', 'taux_normal'),
+                              ('2021-01-01', 'taux_normal'), ('2024-01-01', 'taux_normal')]),
     ('achat_de_logement', [('2017-12-31', 'taux_nul'), ('2018-01-01', 'taux_intermediaire')]),  # LF 2018, art. 44
     ('gaz_pour_vehicule', [('2015-01-01', 'taux_intermediaire')]),                               # LF 2015, art. 36
     ('depense_de_gaz_de_ville_steg', [('2015-01-01', 'taux_normal'), ('2021-01-01', 'taux_normal')]),

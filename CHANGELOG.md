@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.191.0 - [#568](https://github.com/openfisca/openfisca-tunisia/pull/568)
+
+* Correction d'un paramètre.
+* Périodes concernées : à compter du 01/01/2016 (listes de produits de la TVA).
+* Zones impactées : `parameters/fiscalite_indirecte/tva/taux_intermediaire/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_normal/produits.yaml`, `parameters/fiscalite_indirecte/tva/taux_reduit/produits.yaml`, `tests/test_tva_listes_2015_2023.py`.
+* Détails :
+  - **Carte internet au taux normal depuis le 01/01/2016** (et non au taux réduit depuis 2019) : le n° 29 du tableau B §II (loi n° 2018-56, art. 64 ; JORT n° 104 du 28/12/2018, p. 4549) ne vise que la téléphonie fixe et l'internet fixe des particuliers, et la loi de finances pour 2021 (art. 26 ; JORT n° 128 du 25/12/2020, p. 3132) ne l'étend pas à l'internet mobile ; le tableau B bis de la loi de finances pour 2016 (n° 7) visait déjà le seul « Internet fixe ».
+  - Limite : la carte de recharge est supposée viser l'internet mobile (l'abonnement à internet est un poste distinct de l'enquête) ; le libellé de l'enquête ne dit pas fixe ou mobile.
+
 ## 0.190.0 - [#567](https://github.com/openfisca/openfisca-tunisia/pull/567)
 
 * Correction d'un paramètre.
