@@ -30,7 +30,7 @@ def test_partition(date):
       ('2021-01-01', 'taux_reduit')]),                                                         # B I n° 12 bis
     ('frais_de_scolarite', [('2016-08-31', 'taux_nul'), ('2016-09-01', 'taux_reduit')]),         # LF 2016, art. 31
     ('sucre_en_morceau', [('2016-12-31', 'taux_nul'), ('2017-01-01', 'taux_reduit')]),           # LF 2017, art. 16, 19
-    # LF 2017, art. 27 §3 et §5 : B bis abrogé, B II n° 4 limité à la 1re catégorie (JORT n° 105/2016, p. 3835)
+    # LF 2017, art. 27 §3 et §5 : B bis abrogé, B II n° 4 limité à la 1re catégorie (JORT n° 105/2016, p. 3836)
     ('repas_dans_restaurant', [('2016-12-31', 'taux_intermediaire'), ('2017-01-01', 'taux_normal')]),
     ('frais_de_transport_de_bagage_et_de_porte_faix_demenagement',
      [('2016-12-31', 'taux_intermediaire'), ('2017-01-01', 'taux_reduit')]),
@@ -43,6 +43,9 @@ def test_partition(date):
     ('achat_d_appareil_telephone_fixe', [('2021-01-01', 'taux_normal')]),
     ('frais_de_chirurgie_esthetique_lifting_liposuccion_et_autres_operations_esthetiques',
      [('2021-01-01', 'taux_reduit'), ('2023-01-01', 'taux_normal')]),                         # LF 2023, art. 44
+    ('frais_de_notaire', [('2022-12-31', 'taux_intermediaire'), ('2023-01-01', 'taux_normal')]),  # LF 2023, art. 44 §1
+    ('frais_d_avocat_huissier_notaire_ecrivain_public', [('2023-01-01', 'taux_normal')]),
+    ('autres_frais_de_tribunaux', [('2023-01-01', 'taux_intermediaire')]),
     ('theatre', [('2015-01-01', 'taux_nul'), ('2021-01-01', 'taux_nul')]),                     # tableau A II n° 6
     ('transport_rural', [('2021-01-01', 'taux_nul')]),                                         # tableau A II n° 7 d
     ('achat_de_bicyclette', [('2015-01-01', 'taux_normal'), ('2021-01-01', 'taux_normal')]),

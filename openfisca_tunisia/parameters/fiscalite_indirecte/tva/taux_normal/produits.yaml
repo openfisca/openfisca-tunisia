@@ -2131,6 +2131,7 @@ values:
     - fourrage_pour_monture_animale
     - fouta
     - fouta_et_blousa
+    - frais_d_avocat_huissier_notaire_ecrivain_public
     - frais_d_entretien_et_de_reparation_de_mobilier_complet
     - frais_de_ceremonie_funebre
     - frais_de_chirurgie_esthetique_lifting_liposuccion_et_autres_operations_esthetiques
@@ -2139,6 +2140,7 @@ values:
     - frais_de_location_d_articles_pour_ceremonie_camera_video
     - frais_de_location_d_habillement
     - frais_de_location_de_salle
+    - frais_de_notaire
     - frais_de_parution_d_annonce_et_de_publicite_dans_la_presse
     - frais_de_reparation_de_telephone
     - frais_de_reparation_non_ventiles
@@ -2362,7 +2364,7 @@ metadata:
     '2015-01-01':
     - title: "Loi n° 2014-59 du 26 décembre 2014, portant loi de finances pour l'année 2015, articles 36 et 46"
       href: "https://www.pist.tn/jort/2014/2014F/Jo1052014.pdf"
-      note: "JORT n° 105 du 30 décembre 2014, p. 3468 et 3472. Classement de 2015 : liste de 2021 ramenée au barème de 2015 (0, 6, 12, 18 %), sauf mouvements relevés au registre des textes du guide socio-fiscal (tableaux A, B, B bis, 1988-2026) ; aucun mouvement n'y est relevé pour les autres produits, mais la liste n'a pas été vérifiée ligne à ligne contre les tableaux de 2015 (convention « probable »). Corrigé le 24/12/2026 au texte (tableaux A et B annexés au code, LF 2016, JORT n° 104 du 29/12/2015, p. 3297-3303) : théâtre et transport mixte rural exonérés (tableau A II n° 6 et 7 d) ; chirurgie esthétique au taux réduit des médecins et cliniques (B II n° 1 et 3) ; bicyclettes et cyclomoteurs au taux normal (retirés du tableau A par la LF 1992, art. 40) ; gaz naturel et gaz de ville au taux normal (art. 7 n° 3 limité au GPL ; probable, la portée du tableau A I n° 51 « hydrocarbures liquides et gazeux » n'étant pas établie)."
+      note: "JORT n° 105 du 30 décembre 2014, p. 3468 et 3472. Classement de 2015 : liste de 2021 ramenée au barème de 2015 (0, 6, 12, 18 %), sauf mouvements relevés au registre des textes du guide socio-fiscal (tableaux A, B, B bis, 1988-2026) ; aucun mouvement n'y est relevé pour les autres produits, mais la liste n'a pas été vérifiée ligne à ligne contre les tableaux de 2015 (convention « probable »). Corrigé le 24/12/2026 au texte (tableaux A et B annexés au code, LF 2016, JORT n° 104 du 29/12/2015, p. 3298-3304) : théâtre et transport mixte rural exonérés (tableau A II n° 6 et 7 d) ; chirurgie esthétique au taux réduit des médecins et cliniques (B II n° 1 et 3) ; bicyclettes et cyclomoteurs au taux normal (retirés du tableau A par la LF 1992, art. 40) ; gaz naturel et gaz de ville au taux normal (art. 7 n° 3 limité au GPL ; probable, la portée du tableau A I n° 51 « hydrocarbures liquides et gazeux » n'étant pas établie)."
     '2016-01-01':
     - title: "Loi n° 2015-53 du 25 décembre 2015, portant loi de finances pour l'année 2016, article 31 et annexe 5"
       href: "https://www.pist.tn/jort/2015/2015F/Jo1042015.pdf"
@@ -2370,17 +2372,18 @@ metadata:
     '2017-01-01':
     - title: "Loi n° 2016-78 du 17 décembre 2016, portant loi de finances pour l'année 2017, articles 16, 19, 25 et 27"
       href: "https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf"
-      note: "JORT n° 105 du 27 décembre 2016, p. 3834-3835 (art. 25 et 27 relus le 24/12/2026). Tableau B bis abrogé (art. 27 §5) ; tableau B II n° 4 limité aux restaurants et cafés de 1re catégorie (art. 27 §3) : l'enquête ne distinguant pas la catégorie, les produits de restauration sont classés au taux normal ; transport de marchandises au tableau B II n° 2 (6 %) ; services internet au taux normal ; sucre (abrogation du tableau A n° 6, tableau B n° 9 bis), cahiers (B I n° 12 bis), lampes économiques (B n° 18 bis, indécidable), ordinateurs (B n° 2 bis « importation et vente » ; imprimantes rangées avec eux, indécidable) au taux réduit."
+      note: "JORT n° 105 du 27 décembre 2016, p. 3834-3836 (art. 25 et 27 relus le 24/12/2026). Tableau B bis abrogé (art. 27 §5) ; tableau B II n° 4 limité aux restaurants et cafés de 1re catégorie (art. 27 §3) : l'enquête ne distinguant pas la catégorie, les produits de restauration sont classés au taux normal ; transport de marchandises au tableau B II n° 2 (6 %) ; services internet au taux normal ; sucre (abrogation du tableau A n° 6, tableau B n° 9 bis), cahiers (B I n° 12 bis), lampes économiques (B n° 18 bis, indécidable), ordinateurs (B n° 2 bis « importation et vente » ; imprimantes rangées avec eux, indécidable) au taux réduit."
     '2019-01-01':
     - title: "Loi n° 2018-56 du 27 décembre 2018, portant loi de finances pour l'année 2019, article 64"
       href: "https://www.pist.tn/jort/2018/2018F/Jo1042018.pdf"
-      note: "JORT n° 104 du 28 décembre 2018, p. 4548 (relu le 24/12/2026). Services de téléphonie fixe et d'internet fixe des personnes physiques, hors usage professionnel, au tableau B §II n° 29 (7 %) : abonnement à internet, factures, recharges et frais d'installation du téléphone fixe ; l'appareil reste au taux normal. Les autres mouvements des lois de finances pour 2019 et 2020 n'ont pas été recherchés."
+      note: "JORT n° 104 du 28 décembre 2018, p. 4549 (relu le 24/12/2026). Services de téléphonie fixe et d'internet fixe des personnes physiques, hors usage professionnel, au tableau B §II n° 29 (7 %) : abonnement à internet, factures, recharges et frais d'installation du téléphone fixe ; l'appareil reste au taux normal. Les autres mouvements des lois de finances pour 2019 et 2020 n'ont pas été recherchés."
     '2023-01-01':
     - title: "Décret-loi n° 2022-79 du 22 décembre 2022, portant loi de finances pour l'année 2023, article 44"
-      note: "Non relu ; d'après le guide socio-fiscal et la note commune n° 5/2023 : opérations de chirurgie esthétique exclues du taux réduit des médecins et cliniques (tableau B II n° 1 et 3), au taux normal (19 %)."
+      href: "https://www.pist.tn/jort/2022/2022F/Jo1412022.pdf"
+      note: "JORT n° 141 du 23 décembre 2022, p. 3564 (relu ; entrée en vigueur au 1er janvier 2023, art. 76). §1 : abrogation du troisième tiret de l'article 7 n° 3 (professions libérales à 13 %) : frais d'avocat, d'huissier et de notaire au taux normal ; les autres frais de tribunaux restent au taux intermédiaire (contenu du poste non établi). §2 : médecine et chirurgie esthétiques non thérapeutiques exclues du tableau B II n° 1 : taux normal."
   label_ar: قائمة المنتجات الخاضعة للنسبة العادية للأداء على القيمة المضافة
   unit: list
 documentation: |-
   Liste exhaustive des produits et services soumis au taux de TVA de 18 % (19 % depuis 2018) en Tunisie. Les produits sont identifiés par leur nom de variable OpenFisca (snake_case).
   Listes datées de 2015 à 2023 : recherche par produit sur le registre des textes du guide socio-fiscal (24/12/2026). Classement de 2015 : liste de 2021 ramenée au barème de 2015 (0, 6, 12, 18 %), sauf mouvements relevés au registre des textes du guide socio-fiscal (tableaux A, B, B bis, 1988-2026) ; aucun mouvement n'y est relevé pour les autres produits, mais la liste n'a pas été vérifiée ligne à ligne contre les tableaux de 2015 (convention « probable »). Les listes de 2018 et 2019 valent jusqu'à celle de 2021.
-  Limites : Restauration au taux normal depuis 2017, y compris la 1re catégorie (7 %), que l'enquête ne distingue pas. Chirurgie esthétique au taux normal à compter de 2023 (texte non relu).
+  Limites : Restauration au taux normal depuis 2017, y compris la 1re catégorie (7 %), que l'enquête ne distingue pas. Chirurgie esthétique, avocats, huissiers et notaires au taux normal à compter de 2023.
