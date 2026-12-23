@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.186.0 - [#563](https://github.com/openfisca/openfisca-tunisia/pull/563)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : du 01/01/1994 au 31/12/2017 (droit de consommation sur le café, le thé, le tabac et les boissons non alcoolisées).
+* Zones impactées : `parameters/fiscalite_indirecte/accises/cafe_the/taux_25pct/`, `parameters/fiscalite_indirecte/accises/tabac/`, `parameters/fiscalite_indirecte/accises/boissons/`, `tests/test_droit_consommation_1994_2017.py`.
+* Détails :
+  - **Café et thé à 25 %** : café (09.01) et thé (09.02) dès le 1er janvier 1994 (loi n° 93-125, art. 50, tableau « L » ; JORT n° 100 du 31/12/1993, p. 2199 et 2295-2299) ; café soluble (Ex 21.01, slug `cafe`) ajouté au 1er janvier 2005 (loi n° 2004-90, art. 73 ; JORT n° 105 du 31/12/2004, p. 3444) ; liste vide en 2016-2017, le tableau de la loi de finances pour 2016 n'inscrivant plus ces positions (loi n° 2015-53, art. 44 et 92 ; JORT n° 104 du 29/12/2015, p. 3149-3151).
+  - **Tabac à 135 %** (24.02, 24.03) dès le 1er janvier 1994 (tableau « L »), confirmé par le tableau de 2016.
+  - **Boissons non alcoolisées à 25 %** : Ex 22-02 dès le 1er janvier 1994 ; legmi fermenté (22-06) dès le 4 août 1997 (décret n° 97-1368) ; jus de fruits et de légumes (20.09) dès le 1er janvier 2016.
+  - Limites : aucun texte modificatif relevé de 1995 à 2015 sur ces positions, mais les lois de finances complémentaires et les décrets de suspension de la période n'ont pas été parcourus un à un ; jus avant 2016 indécidable (hors liste).
+
 ## 0.185.0 - [#562](https://github.com/openfisca/openfisca-tunisia/pull/562)
 
 * Évolution du système socio-fiscal (grandeurs non juridiques).
