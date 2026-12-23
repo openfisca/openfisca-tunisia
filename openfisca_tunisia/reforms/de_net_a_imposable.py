@@ -2,8 +2,13 @@ from openfisca_tunisia.variables.base import *
 
 try:
     from scipy.optimize import fsolve
-except ImportError:
-    fsolve = None
+except ImportError:  # scipy est une dépendance facultative (extra « dev »)
+
+    def fsolve(*args, **kwargs):
+        raise ImportError(
+            "Cette réforme inverse le salaire avec scipy.optimize.fsolve : installer scipy "
+            "(par exemple `uv sync --extra dev` ou `pip install scipy`)."
+        )
 
 
 def calculate_net_from(salaire_imposable, individu, period):
