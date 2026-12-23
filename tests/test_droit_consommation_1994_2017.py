@@ -18,16 +18,16 @@ CAFE_THE_1994 = {'autres_cafe', 'cafe_nature_melange', 'cafe_nature_pur', 'capsu
     ('2015-06-30', CAFE_THE_1994 | {'cafe'}),
     ('2016-01-01', set()),                           # ni 09.01, ni 09.02, ni Ex 21.01 au tableau de la LF 2016
     ('2017-12-31', set()),
-    ('2018-01-01', {'autres_cafe', 'capsule_cafe', 'the_infusion'}),
+    ('2018-01-01', {'autres_cafe', 'cafe', 'capsule_cafe', 'the_infusion'}),  # café soluble : 21.01
     ])
 def test_cafe_the_25pct(date, attendu):
     assert set(accises.cafe_the.taux_25pct.produits(date)) == attendu
     assert accises.cafe_the.taux_25pct.taux(date) == pytest.approx(0.25)
 
 
-@pytest.mark.parametrize('date', ['1994-01-01', '2015-06-30', '2017-12-31'])
+@pytest.mark.parametrize('date', ['1994-01-01', '2015-06-30', '2017-12-31', '2021-06-01'])
 def test_tabac_135pct(date):
-    assert set(accises.tabac.produits(date)) == {'autre_tabac', 'cigarette', 'paquet_de_cigarette'}
+    assert set(accises.tabac.produits(date)) == {'autre_tabac', 'cigarette', 'nefa', 'paquet_de_cigarette'}
     assert accises.tabac.taux(date) == pytest.approx(1.35)
 
 
