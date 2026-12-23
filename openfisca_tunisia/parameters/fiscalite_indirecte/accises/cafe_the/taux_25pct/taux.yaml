@@ -1,11 +1,17 @@
 description: Taux d'accise de 25%
 values:
+  '1994-01-01':
+    value: 0.25
   '2018-01-01':
     value: 0.25
 metadata:
   label_ar: نسبة المعلوم على الاستهلاك 25%
   unit: /1
   reference:
+    '1994-01-01':
+    - title: "Loi n° 93-125 du 27 décembre 1993, portant loi de finances pour la gestion 1994, article 50 et tableau « L »"
+      href: "https://www.pist.tn/jort/1993/1993F/Jo10093.pdf"
+      note: "JORT n° 100 du 31 décembre 1993, p. 2199 (article 50) et pp. 2295-2299 (tableau « L », « Liste des produits soumis au droit de consommation »). L'article 50 modifie la liste des produits soumis au droit de consommation conformément au tableau « L » (remplacement de la liste, hors alcools et produits pétroliers régis par l'article 86 de la loi de finances pour 1989 et l'article 35 de celle pour 1990). Effet au 1er janvier 1994 déduit de la loi de finances de la gestion. Aucun texte modificatif de ces positions relevé de 1995 à 2015 ; les lois de finances complémentaires et les décrets de suspension de cette période n'ont pas été parcourus un à un."
     '2018-01-01':
     - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour l'année 2018, article 45"
       href: "https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf"

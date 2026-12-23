@@ -1,5 +1,10 @@
 description: Liste des produits du tabac soumis aux accises
 values:
+  '1994-01-01':
+    value:
+    - autre_tabac
+    - cigarette
+    - paquet_de_cigarette
   '2018-01-01':
     value:
     - autre_tabac
@@ -8,3 +13,15 @@ values:
 metadata:
   label_ar: قائمة منتجات التبغ الخاضعة للمعلوم على الاستهلاك
   unit: list
+  reference:
+    '1994-01-01':
+    - title: "Loi n° 93-125 du 27 décembre 1993, portant loi de finances pour la gestion 1994, article 50 et tableau « L »"
+      href: "https://www.pist.tn/jort/1993/1993F/Jo10093.pdf"
+      note: "JORT n° 100 du 31 décembre 1993, p. 2199 (article 50) et pp. 2295-2299 (tableau « L », « Liste des produits soumis au droit de consommation »). L'article 50 modifie la liste des produits soumis au droit de consommation conformément au tableau « L » (remplacement de la liste, hors alcools et produits pétroliers régis par l'article 86 de la loi de finances pour 1989 et l'article 35 de celle pour 1990). Effet au 1er janvier 1994 déduit de la loi de finances de la gestion. Aucun texte modificatif de ces positions relevé de 1995 à 2015 ; les lois de finances complémentaires et les décrets de suspension de cette période n'ont pas été parcourus un à un."
+    - title: "Loi n° 2015-53 du 25 décembre 2015, portant loi de finances pour l'année 2016, articles 44 et 92"
+      href: "https://www.pist.tn/jort/2015/2015A/Ja1042015.pdf"
+      note: "JORT n° 104 du 29 décembre 2015, édition française pp. 3149-3151 (pist.tn ne sert que l'édition arabe). L'article 44 abroge le tableau annexé à la loi n° 88-62 et le remplace ; l'article 92 l'applique à compter du 1er janvier 2016. Le nouveau tableau porte 20.09 (jus de fruits ou de légumes) 25 %, Ex 22-02 (eaux sucrées ou aromatisées et autres boissons non alcooliques) 25 %, 22-06 (autres boissons fermentées) 25 %, 24-02 et 24-03 (cigarettes, cigares, autres tabacs fabriqués) 135 % ; il n'inscrit plus le café (09.01), le thé (09.02) ni les extraits de café (Ex 21.01)."
+    '2018-01-01':
+    - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour l'année 2018, article 45"
+      href: "https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf"
+      note: "JORT n° 101 du 19 décembre 2017, pp. 4282-4284. Tableau annexé à la loi n° 88-62 abrogé et remplacé."
