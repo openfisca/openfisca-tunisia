@@ -4,11 +4,13 @@ values:
     value:
     - autre_tabac
     - cigarette
+    - nefa
     - paquet_de_cigarette
   '2018-01-01':
     value:
     - autre_tabac
     - cigarette
+    - nefa
     - paquet_de_cigarette
 metadata:
   label_ar: قائمة منتجات التبغ الخاضعة للمعلوم على الاستهلاك
@@ -25,3 +27,6 @@ metadata:
     - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour l'année 2018, article 45"
       href: "https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf"
       note: "JORT n° 101 du 19 décembre 2017, pp. 4282-4284. Tableau annexé à la loi n° 88-62 abrogé et remplacé."
+documentation: |-
+  Positions 24.02 (cigares, cigarillos, cigarettes) et 24.03 (autres tabacs et succédanés de tabac fabriqués, y compris
+  le tabac à priser ou à chiquer : slug nefa, ajouté en 0.187.0). Les tabacs bruts (24.01, 40 %) sont hors liste.

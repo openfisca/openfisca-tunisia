@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.187.0 - [#XXX](https://github.com/openfisca/openfisca-tunisia/pull/XXX)
+
+* Correction d'un paramètre.
+* Périodes concernées : à compter du 01/01/2018 (café soluble) ; à compter du 01/01/1994 (tabac à priser).
+* Zones impactées : `parameters/fiscalite_indirecte/accises/cafe_the/taux_25pct/produits.yaml`, `parameters/fiscalite_indirecte/accises/tabac/produits.yaml`, `tests/test_droit_consommation_1994_2017.py`.
+* Détails :
+  - **Café soluble** (slug `cafe`, « nescafé ») ajouté à la liste à 25 % de 2018 : la position 21.01 du tableau de la loi de finances pour 2018 (art. 45 ; JORT n° 101 du 19/12/2017, p. 4282-4284) vise les extraits, essences et concentrés de café, donc le café soluble, déjà inscrit dans la liste 2005-2015 (loi n° 2004-90, art. 73 : « y compris le café soluble »).
+  - **Tabac à priser ou à chiquer** (slug `nefa`) ajouté à la liste du tabac à 135 % (1994 et 2018) : position 24.03, autres tabacs fabriqués (tableau « L » de 1994, tableaux de 2016 et 2018).
+
 ## 0.186.0 - [#563](https://github.com/openfisca/openfisca-tunisia/pull/563)
 
 * Évolution du système socio-fiscal.

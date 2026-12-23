@@ -24,6 +24,7 @@ values:
   '2018-01-01':
     value:
     - autres_cafe
+    - cafe
     - capsule_cafe
     - the_infusion
 metadata:
@@ -51,4 +52,6 @@ documentation: |-
   thé vert, thé en infusion) au taux de 25 % (tableau « L » de la loi de finances pour 1994). Le café soluble
   (« nescafé », slug cafe, Ex 21.01) s'y ajoute en 2005. 2016-2017 : aucun produit (le tableau de la loi de finances
   pour 2016 n'inscrit ni 09.01, ni 09.02, ni Ex 21.01). Le classement des slugs autres_cafe (09.01 ou 21.01) et
-  the_infusion (09.02) est une lecture des libellés de l'enquête.
+  the_infusion (09.02) est une lecture des libellés de l'enquête. Depuis 2018 : position 21.01 (extraits, essences et
+  concentrés de café, de thé ou de maté et préparations à base de ces produits), qui comprend le café soluble (slug
+  cafe, « nescafé ») ; ce slug manquait à la liste 2018 jusqu'à la version 0.187.0.
