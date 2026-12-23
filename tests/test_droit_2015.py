@@ -43,4 +43,4 @@ def test_taux_tva_2015_2016():
 def test_liste_tva_intermediaire_2015():
     liste = at("2015-06-01").fiscalite_indirecte.tva.taux_intermediaire.produits
     assert {"gasoil_pour_vehicule", "petrole", "gaz_en_bouteille", "depense_d_electricite_steg"} <= set(liste)
-    assert "frais_de_notaire" not in liste
+    assert {"gaz_pour_vehicule", "frais_de_notaire", "repas_dans_restaurant", "frais_d_hotel"} <= set(liste)
