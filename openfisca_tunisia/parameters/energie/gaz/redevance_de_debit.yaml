@@ -1,0 +1,25 @@
+description: Redevance de débit du gaz naturel en basse pression résidentielle (BP1), hors taxes
+values:
+  2008-09-01:
+    value: 5
+  2014-05-01:
+    value: 10
+  2018-09-01:
+    value: 15
+metadata:
+  label_ar: إتاوة الدفق للغاز الطبيعي بالضغط المنخفض
+  unit: millimes/thermie-heure/mois
+  reference:
+    '2008-09-01':
+    - title: "STEG, tarifs du gaz en basse pression à compter du 1er septembre 2008"
+      note: "steg_tarifs_bp_20080901.pdf, lu à l'image le 24/12/2026 (5 mill/th-h/mois, inchangé dans la grille du 1er juin 2010)."
+    '2014-05-01':
+    - title: "STEG, tarifs du gaz naturel en basse pression à compter du 1er mai 2014"
+      note: "steg_tarifs_bp_20140501.pdf, lu à l'image le 24/12/2026 (10 mill/th-h/mois, inchangé dans la grille du 1er janvier 2017)."
+    '2018-09-01':
+    - title: "STEG, tarifs du gaz naturel en basse pression, grille du 1er septembre 2018"
+      note: "steg_tarifs_bp_2018b.pdf ; 15 mill/th-h/mois, inchangé dans les grilles de 2019 et 2022 (série steg-tarifs-residentiels de tunisia-data)."
+documentation: |-
+  Redevance mensuelle par thermie-heure de débit souscrit (50 ou 100 th/h en BP1), due quelle que soit la
+  consommation. Remplace le paramètre `reduction_puissance` (15 millimes, daté 2024, sans source), qui portait la
+  même grandeur sous un libellé erroné. Grilles intermédiaires éventuelles non recherchées.
