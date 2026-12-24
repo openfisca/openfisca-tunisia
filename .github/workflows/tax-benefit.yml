@@ -11,6 +11,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      # Les libellés arabes (label_ar, short_label_ar des unités, metadata.label_ar des paramètres)
+      # ne sont pas admis par les validateurs stricts de @tax-benefit/openfisca-json-model
+      # (« Unexpected entry »), et l'explorateur ne les lit pas encore. On les retire de la copie de
+      # travail du job, jamais de la source. yq (mikefarah, v4) est préinstallé sur ubuntu-latest.
+      - name: Strip Arabic labels from the working copy
+        run: .github/strip-arabic-labels.sh
       - name: Clone Legislation Parameters Explorer
         run: git clone https://git.leximpact.dev/leximpact/legislation-parameters-explorer.git
       - name: Install Node.js version LTS
@@ -106,6 +112,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      # Même retrait des libellés arabes que pour l'explorateur (voir plus haut).
+      - name: Strip Arabic labels from the working copy
+        run: .github/strip-arabic-labels.sh
       - name: Configure ssh for DBnomics openfisca-tunisia-json-data
         uses: tanmancan/action-setup-ssh-agent-key@1.0.0
         with:

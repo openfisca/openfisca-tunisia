@@ -149,6 +149,29 @@
   short_label: millimes/m³
   label_ar: "مليم للمتر المكعب"
   short_label_ar: "مليم/م³"
+# Unités des redevances STEG et du prix de la bouteille de GPL, employées par des paramètres
+# sans être déclarées (l'explorateur et DBnomics les rejetaient). Libellés arabes provisoires.
+- name: millimes/kVA/mois
+  label:
+    one: Millime par kilovoltampère et par mois
+    other: Millimes par kilovoltampère et par mois
+  short_label: millimes/kVA/mois
+  label_ar: "مليم للكيلوفولت أمبير في الشهر"
+  short_label_ar: "مليم/ك.ف.أ/شهر"
+- name: millimes/thermie-heure/mois
+  label:
+    one: Millime par thermie-heure et par mois
+    other: Millimes par thermie-heure et par mois
+  short_label: millimes/th/h/mois
+  label_ar: "مليم للترمي في الساعة في الشهر"
+  short_label_ar: "مليم/ترمي-ساعة/شهر"
+- name: currency/bouteille
+  label:
+    one: Dinar par bouteille
+    other: Dinars par bouteille
+  short_label: DT/bouteille
+  label_ar: "دينار للقارورة"
+  short_label_ar: "د.ت/قارورة"
 - name: kWh/mois
   label:
     one: Kilowatt-heure par mois

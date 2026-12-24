@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.200.1 - [#578](https://github.com/openfisca/openfisca-tunisia/pull/578)
+
+* Amélioration technique.
+* Zones impactées : `units.yaml`, `.github/workflows/tax-benefit.yml`.
+* Détails :
+  - Rétablit le déploiement de l'explorateur des paramètres et la publication DBnomics, en échec depuis le 22/12 : les validateurs stricts de `@tax-benefit/openfisca-json-model` rejettent les clés `label_ar` / `short_label_ar` des unités et `metadata.label_ar` des paramètres. Les deux jobs retirent ces clés d'une copie de travail (yq) avant validation ; la source les garde.
+  - Déclare trois unités employées sans être déclarées : `millimes/kVA/mois`, `millimes/thermie-heure/mois` (redevances STEG), `currency/bouteille` (GPL), libellés arabes provisoires.
+
 ## 0.200.0 - [#579](https://github.com/openfisca/openfisca-tunisia/pull/579)
 
 * Évolution du système socio-fiscal.
