@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.200.0 - [#579](https://github.com/openfisca/openfisca-tunisia/pull/579)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : du 28/08/2009 au 24/05/2020.
+* Zones impactées : `parameters/prestations/non_contributives/pnafn/complement_enfant/`, `scripts/libelles_ar.csv`, `tests/test_prestations_assistance.py`.
+* Détails :
+  - Nouveaux paramètres `pnafn.complement_enfant.age_min` (6), `age_max` (16) et `age_max_scolarise` (25) : conditions d'âge de la majoration de 10 D par enfant du PNAFN, fixées par la circulaire du ministère des affaires sociales n° 11 du 28 août 2009, p. 4 (non publiée au JORT ; relue sur l'OCR arabe du scan) ; valeurs jusqu'au 24/05/2020, relais par l'Amen social.
+  - `pnafn.complement_enfant.montant` (10 D) daté « au moins depuis » le 01/01/2010 au lieu du 01/01/2012 : l'étude INS-BAD-CRES de 2013 le décrit pour 2010 (p. 37, note 50). La circulaire de 2009 ne donne aucun montant. Écart signalé, non tranché : la même note donne 70 D d'allocation de base en 2010, contre 63,333 D au paramètre `pnafn.allocation`.
+  - `nombre_max` : citation de la circulaire relue (trois enfants au plus, sans égard au rang). Libellés arabes des trois nouveaux nœuds, statut `provisoire`.
+
 ## 0.199.0 - [#577](https://github.com/openfisca/openfisca-tunisia/pull/577)
 
 * Évolution du système socio-fiscal.

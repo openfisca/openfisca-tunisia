@@ -2,17 +2,17 @@ description: Majoration mensuelle de l'allocation aux familles nécessiteuses pa
 values:
   2020-05-25:
     value: null
-  2012-01-01:
+  2010-01-01:
     value: 10
 metadata:
   label_ar: الزيادة الشهرية في المنحة المسندة للعائلات المعوزة عن كل طفل في سن الدراسة، في إطار البرنامج الوطني لمساعدة العائلات المعوزة
   short_label: Majoration par enfant scolarisé
   unit: currency/mois
   reference:
-    2012-01-01:
+    2010-01-01:
     - title: "Étude INS-BAD-CRES, « Subventions alimentaires et aides sociales directes : vers un meilleur ciblage de la pauvreté monétaire et des privations en Tunisie », version provisoire du 30 mars 2013 (« Draft Final »)"
       href: http://web.archive.org/web/20230904101327id_/https://www.afdb.org/fileadmin/uploads/afdb/Documents/Procurement/Project-related-Procurement/Subventions_alimentaires_et_aides_sociales_directes_-_vers_un_meilleur_ciblage_de_la_pauvret%C3%A9_mon%C3%A9taire_et_des_privations_en_Tunisie.pdf
-      note: "Établi pour 2012 ; date de début « en vigueur au moins depuis » : p. 12 : « Chaque famille acceptée dans ce programme touche une allocation de 100 DT par mois à laquelle s'ajoute une allocation de 10 DT par enfant scolarisé (avec un nombre maximum […]) » ; p. 37 (note 50) : « En 2010, un ménage subventionné recevait 70 dt par mois […]. En plus, il reçoit 10 dt par enfant à hauteur de trois enfants au maximum. » Lu dans une capture Wayback du 4 septembre 2023 (la page de la Banque africaine de développement refuse l'accès direct). La circulaire n° 11 du 28 août 2009 (p. 4) crée le relèvement par enfant d'âge scolaire sans en donner le montant."
+      note: "Établi pour 2010 et 2012 ; date de début « en vigueur au moins depuis 2010 » : p. 12 : « Chaque famille acceptée dans ce programme touche une allocation de 100 DT par mois à laquelle s'ajoute une allocation de 10 DT par enfant scolarisé (avec un nombre maximum […]) » ; p. 37 (note 50) : « En 2010, un ménage subventionné recevait 70 dt par mois […]. En plus, il reçoit 10 dt par enfant à hauteur de trois enfants au maximum. » Lu dans une capture Wayback du 4 septembre 2023 (la page de la Banque africaine de développement refuse l'accès direct). La circulaire n° 11 du 28 août 2009 (p. 4, relue par OCR le 24/12/2026) crée le relèvement par enfant d'âge scolaire et en fixe les conditions (6 à 16 ans, 17 à 25 ans si scolarisé, trois enfants au plus) sans en donner le montant ; aucun montant en dinars dans ses neuf pages."
     - title: "Communiqué de la Présidence du gouvernement, avril 2015, annonce du ministre des affaires sociales : allocation de 120 à 150 dinars et « allocation variant de 150 à 180 dinars » pour les familles ayant des enfants scolarisés"
       href: http://www.sicad.gov.tn/Fr/Actualites_7_11_D229
       note: "Corroboration lue (page ouverte) : l'écart de 30 dinars entre 150 et 180 est cohérent avec trois enfants à 10 dinars."
@@ -21,6 +21,8 @@ documentation: |
 
   Pratique administrative : aucun texte publié au JORT ne fixe ce montant. Recherche négative du 22 décembre 2026 : texte intégral du catalogue JORT (79 790 textes, 1986-2020) et précis socio-fiscal (fiches r-pnafn-montants-historiques et r-aide-rentree-avant-2020 ; notes prestations-assistance, §3.5 et §6). La circulaire du ministère des affaires sociales n° 11 du 28 août 2009, non publiée, cite ces aides sans montant (p. 9).
 
-  Datation : « en vigueur au moins depuis 2012 », première attestation lue (étude INS-BAD-CRES, p. 12). La même étude (p. 37) décrit le complément de 10 dinars par enfant, trois au plus, à propos de l'année 2010 ; la date réelle d'effet du montant est donc inconnue et peut être antérieure à 2012. Aucune valeur n'est portée avant 2012 faute de date attestée.
+  Datation : « en vigueur au moins depuis 2010 ». L'étude INS-BAD-CRES décrit le complément de 10 dinars par enfant, trois au plus, à propos de l'année 2010 (p. 37, note 50) et le confirme pour 2012 (p. 12). Le 1er janvier 2010 est une date de référence : la date réelle d'effet est inconnue, au plus tôt le 28 août 2009 (circulaire n° 11, qui crée le relèvement sans montant). Aucune valeur n'est portée avant 2010 faute de montant attesté. La valeur était datée du 1er janvier 2012 jusqu'à la version 0.200.0.
+
+  Écart signalé, non tranché : la même note 50 de l'étude donne une allocation de base de 70 dinars par mois en 2010, alors que le paramètre `pnafn.allocation` porte 63,333 dinars à compter du 1er juillet 2010 et 70 dinars à compter du 1er juillet 2011.
 
   Valeur jusqu'au 24 mai 2020 ; l'arrêté conjoint du 19 mai 2020 (exécutoire le 25 mai 2020) prend le relais dans amen_social.
