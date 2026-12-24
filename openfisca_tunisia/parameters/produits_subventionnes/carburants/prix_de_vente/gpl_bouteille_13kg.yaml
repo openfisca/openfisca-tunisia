@@ -1,0 +1,24 @@
+description: Prix de vente au public du GPL en bouteille de 13 kg
+values:
+  '2014-05-01':
+    value: 7.400
+  '2017-12-31':
+    value: 7.700
+  '2022-09-18':
+    value: 8.800
+metadata:
+  label_ar: سعر البيع للعموم لقارورة غاز البترول المسيل 13 كغ
+  unit: currency/bouteille
+  reference:
+    '2014-05-01':
+    - title: "Banque mondiale, WPS 7312 (2015), tableau 3, « valid May 2014 » ; INS, Annuaire statistique (moyennes annuelles de 7,4 DT dans les éditions 2010-2014 à 2013-2017)"
+      note: "Statut : source extérieure et moyennes INS ; date d'effet non établie (prix antérieur à mai 2014). Aucun arrêté de prix publié au JORT n'a été trouvé pour cette période (catalogue local, décembre 2026)."
+    '2017-12-31':
+    - title: "Observatoire national de l'énergie, Conjoncture énergétique, déc. 2017, p. 30"
+      note: "Statut : ministère, constat au 31/12/2017 ; date d'effet de la hausse non établie. Aucun arrêté de prix publié au JORT n'a été trouvé pour cette période (catalogue local, décembre 2026)."
+    '2022-09-18':
+    - title: "ministère de l'Industrie, des Mines et de l'Énergie, page « Prix et marges des produits pétroliers » (série prix_carburants de tunisia-data)"
+      note: "Statut : ministère ; le guide socio-fiscal (précis) date la hausse du 14/04/2022 : non tranché. Aucun arrêté de prix publié au JORT n'a été trouvé pour cette période (catalogue local, décembre 2026)."
+documentation: |-
+  Prix de vente au public de la charge de 13 kg de gaz de pétrole liquéfié, en dinars. Aucun arrêté trouvé au JORT
+  entre 1992 et 2024. Série : prix_carburants de tunisia-data.
