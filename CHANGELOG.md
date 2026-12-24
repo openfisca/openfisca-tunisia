@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.198.1 - [#576](https://github.com/openfisca/openfisca-tunisia/pull/576)
+
+* Amélioration technique.
+* Zones impactées : métadonnées `label_ar` de 28 fichiers de `parameters/` (`prestations/non_contributives/pnafn/`, `produits_subventionnes/carburants/`, `energie/`, `fiscalite_indirecte/tva/`, `fiscalite_indirecte/accises/produits_petroliers/`), `scripts/libelles_ar.csv`.
+* Détails :
+  - Libellés arabes des nœuds ajoutés depuis 0.183.0 (aides et majoration du PNAFN, prix de vente des carburants, grilles de l'électricité et du gaz, listes TVA, droits de consommation du gasoil à teneur réduite en soufre et du GNC), au statut `provisoire` (traduction à relire), sur les termes déjà employés dans le CSV (« البرنامج الوطني لمساعدة العائلات المعوزة », « المعلوم على الاستهلاك », « الأداء على القيمة المضافة »). Aucune valeur ne change.
+
 ## 0.198.0 - [#575](https://github.com/openfisca/openfisca-tunisia/pull/575)
 
 * Évolution du système socio-fiscal (non rétrocompatible : paramètres retirés `energie.gaz.prix`, `energie.gaz.reduction_puissance`, `energie.electricite.reduction_puissance`).
