@@ -1,0 +1,59 @@
+# Impôt sur la plus-value immobilière des personnes physiques (art. 27-28 CIRPP).
+# Prix de revient majoré de 10 %/an de détention ; taux 15 % si détention < 5 ans,
+# 10 % si >= 5 ans (LF 2021).
+
+- name: Détention courte (3 ans) - 300000 cédé, 200000 acquis - pv 40000, impôt 15% = 6000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 300000
+    plus_value_immobiliere_prix_acquisition: 200000
+    plus_value_immobiliere_duree_detention: 3
+  output:
+    plus_value_immobiliere_imposable: 40000
+    impot_plus_value_immobiliere: 6000
+
+- name: Détention longue (6 ans) - 400000 cédé, 200000 acquis - pv 80000, impôt 10% = 8000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_acquisition: 200000
+    plus_value_immobiliere_duree_detention: 6
+  output:
+    plus_value_immobiliere_imposable: 80000
+    impot_plus_value_immobiliere: 8000
+
+- name: Avec frais et travaux (2 ans) - revient (210000)x1.2 = 252000, pv 48000, impôt 7200
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 300000
+    plus_value_immobiliere_prix_acquisition: 200000
+    plus_value_immobiliere_frais: 10000
+    plus_value_immobiliere_duree_detention: 2
+  output:
+    plus_value_immobiliere_imposable: 48000
+    impot_plus_value_immobiliere: 7200
+
+- name: Cession exonérée (résidence principale) - impôt nul
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_acquisition: 200000
+    plus_value_immobiliere_duree_detention: 6
+    plus_value_immobiliere_exoneree: true
+  output:
+    impot_plus_value_immobiliere: 0
+
+- name: Prix de cession inférieur au prix de revient majoré - plus-value nulle
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 250000
+    plus_value_immobiliere_prix_acquisition: 200000
+    plus_value_immobiliere_duree_detention: 6
+  output:
+    plus_value_immobiliere_imposable: 0
+    impot_plus_value_immobiliere: 0
