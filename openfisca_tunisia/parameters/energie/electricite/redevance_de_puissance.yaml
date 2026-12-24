@@ -16,4 +16,4 @@ metadata:
       note: "steg_tarifs_bt_2018b.pdf ; 700 mill/kVA/mois, inchangé dans les grilles de 2019 et 2022 (série steg-tarifs-residentiels de tunisia-data)."
 documentation: |-
   Redevance mensuelle par kVA souscrit, due quelle que soit la consommation. Le paramètre `reduction_puissance`
-  (700 millimes en 2024) porte probablement la même grandeur sous un autre libellé (non vérifié).
+  (700 millimes, daté 2024, sans source), retiré en 0.198.0, portait la même grandeur sous un libellé erroné.

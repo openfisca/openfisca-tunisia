@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.198.0 - [#575](https://github.com/openfisca/openfisca-tunisia/pull/575)
+
+* Évolution du système socio-fiscal (non rétrocompatible : paramètres retirés `energie.gaz.prix`, `energie.gaz.reduction_puissance`, `energie.electricite.reduction_puissance`).
+* Périodes concernées : à compter du 01/09/2008.
+* Zones impactées : `parameters/energie/gaz/`, `parameters/energie/electricite/`, `tests/test_grille_gaz_steg.py`.
+* Détails :
+  - Grille résidentielle du gaz (BP1, `tarifs_par_tranche`) étendue aux grilles de la STEG du 01/09/2008 (210/238/250 mill/m3), du 01/06/2010 (213/243/257) et du 01/05/2014 (223/280/342/401), lues à l'image (PDF de la STEG, tunisia-data). Avant 2014 la grille n'a que trois tranches : la quatrième reprend le prix de la troisième. La grille était vide avant 2017.
+  - Nouveau `energie.gaz.redevance_de_debit` (mill/th-h/mois : 5 en 2008, 10 au 01/05/2014, 15 au 01/09/2018).
+  - Retrait de `energie.gaz.prix` (217/271/312/355 DT/m3, daté 2015, sans source) : ces valeurs ne sont celles d'aucune grille de la STEG détenue (2008, 2010, 2014, 2017-2022) ; la grille en vigueur en 2015 est celle du 01/05/2014. Paramètre inutilisé.
+  - Retrait de `energie.electricite.reduction_puissance` (700) et `energie.gaz.reduction_puissance` (15), datés 2024 sans source : ce sont la redevance de puissance (`electricite.redevance_de_puissance`, 700 mill/kVA/mois depuis le 01/09/2018) et la redevance de débit (15 mill/th-h/mois) sous un libellé erroné. Paramètres inutilisés.
+  - Limites : grilles intermédiaires éventuelles (2008-2017) et antérieures à 2008 non recherchées ; aucun arrêté tarifaire au JORT depuis 1992.
+
 ## 0.197.0 - [#574](https://github.com/openfisca/openfisca-tunisia/pull/574)
 
 * Évolution du système socio-fiscal (paramètres ajoutés, valeurs datées ajoutées).

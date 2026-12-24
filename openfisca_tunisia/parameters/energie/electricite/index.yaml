@@ -8,14 +8,11 @@ metadata:
     - seuil_du_prix_unique
     - prix_de_la_tranche_atteinte_sur_toute_la_consommation
     - redevance_de_puissance
-    - reduction_puissance
     - taxe_fte
 documentation: |-
   Tarifs de l'électricité en Tunisie avec structure progressive par tranches de consommation.
 
   Les paramètres incluent :
   - Tarifs par tranche de consommation
-  - Coût fixe mensuel
-  - Coût de revient moyen du kWh (grandeur comptable, non juridique)
-  - Réduction pour faible puissance
+  - Redevance de puissance
   - Taxe FTE (Fonds de Transition Énergétique)
