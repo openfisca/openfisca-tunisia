@@ -228,3 +228,19 @@ def test_pnafn_montants_d_avant_le_arrete_du_19_mai_2020():
     with pytest.raises(ParameterNotFoundError):
         nc("2020-05-25").pnafn.complement_enfant.montant
     assert nc("2020-05-25").amen_social.aides_ponctuelles.fetes_religieuses.ramadan == 60
+
+
+def test_pnafn_majoration_par_enfant_au_moins_depuis_2010():
+    """10 D par enfant, trois au plus, décrits pour 2010 (étude INS-BAD-CRES, p. 37, note 50)."""
+    assert nc("2010-01-01").pnafn.complement_enfant.montant == 10
+    with pytest.raises(ParameterNotFoundError):
+        nc("2009-12-31").pnafn.complement_enfant.montant
+
+
+def test_pnafn_conditions_d_age_de_la_circulaire_de_2009():
+    """Circulaire n° 11 du 28 août 2009, p. 4 : 6 à 16 ans, 17 à 25 ans si scolarisé, trois enfants au plus."""
+    enf = nc("2009-08-28").pnafn.complement_enfant
+    assert (enf.age_min, enf.age_max, enf.age_max_scolarise, enf.nombre_max) == (6, 16, 25, 3)
+    assert nc("2020-05-24").pnafn.complement_enfant.age_max == 16
+    with pytest.raises(ParameterNotFoundError):
+        nc("2020-05-25").pnafn.complement_enfant.age_min

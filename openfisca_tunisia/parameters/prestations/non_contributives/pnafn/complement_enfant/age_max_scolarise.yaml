@@ -1,0 +1,18 @@
+description: Âge maximal de l'enfant scolarisé ouvrant droit à la majoration de l'allocation aux familles nécessiteuses, dans le cadre de PNAFN
+values:
+  2020-05-25:
+    value: null
+  2009-08-28:
+    value: 25
+metadata:
+  label_ar: السن القصوى للطفل المتمدرس المخول للانتفاع بالزيادة في المنحة المسندة للعائلات المعوزة
+  short_label: Âge maximal de l'enfant scolarisé
+  unit: year
+  reference:
+    2009-08-28:
+    - title: "Circulaire du ministère des affaires sociales n° 11 du 28 août 2009 (édition arabe, seule version)"
+      note: "Circulaire non publiée au JORT (corpus PDFs-legislation-tunisie, Circulaires_MAS/circulaire_2009_011_ar.pdf, sha256 0ad7b582…), p. 4, relue sur le texte extrait par OCR (tesseract, arabe) du scan le 24/12/2026 : « تنتفع العائلات المعوزة بالترفيع في مقدار المنحة القارّة المسندة لها بعنوان أبنائها في سن الدّراسة أو في كفالتها القانونيّة وفقا للشروط التالية : الأبناء من 6 سنوات إلى 16 سنة. الأبناء المتمدرسون من 17 سنة إلى 25 سنة. لا يتجاوز العدد الأقصى للأبناء المنتفعين بالتّرفيع في المنحة ثلاثة أبناء بالعائلة الواحدة ولا يؤخذ بالإعتبار في تحديد الأبناء المعنيين ترتيبهم ضمن أفراد العائلة. » Traduction : les familles bénéficient du relèvement au titre de leurs enfants d'âge scolaire ou sous leur tutelle légale aux conditions suivantes : enfants de 6 à 16 ans ; enfants scolarisés de 17 à 25 ans ; trois enfants au plus par famille, sans égard à leur rang."
+documentation: |
+  Borne haute (incluse) de l'âge de l'enfant scolarisé ouvrant droit à la majoration (« الأبناء المتمدرسون من 17 سنة إلى 25 سنة »). Pièces exigées : certificat de présence scolaire ou d'inscription dans l'enseignement supérieur ou la formation professionnelle.
+
+  Pratique administrative : circulaire du ministère des affaires sociales n° 11 du 28 août 2009, non publiée au JORT (p. 4). Datation : 28 août 2009, date de la circulaire, faute de clause d'effet connue. Valeur jusqu'au 24 mai 2020 ; l'arrêté conjoint du 19 mai 2020 (exécutoire le 25 mai 2020) prend le relais dans amen_social (supplements).
