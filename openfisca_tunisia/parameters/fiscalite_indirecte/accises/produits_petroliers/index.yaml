@@ -11,6 +11,7 @@ metadata:
   - white_spirit
   - petrole_lampant
   - gaz_oil
+  - gaz_oil_teneur_reduite_soufre
   - fuel_oil_domestique
   - fuel_oil_leger
   - fuel_oil_lourd
@@ -20,19 +21,24 @@ metadata:
   - propane_butane
   - propane_butane_bouteilles_13kg_ou_moins
   - propane_butane_vrac_ou_bouteilles_plus_13kg
+  - gaz_naturel_carburant
 documentation: |-
   Tarifs spécifiques : exprimés par unité de volume ou de masse, non en
   pourcentage de la valeur. Ils ne sont donc pas de même nature que les taux
   ad valorem des autres branches de `accises`, et ne peuvent pas être appliqués
   à une dépense sans une série de prix.
 
-  Trois états datés sont versés : 1988 (loi n° 88-62), 1991 (décret n° 91-550)
-  et 1999 (décret n° 99-894), chacun lu au Journal officiel. L'état consolidé de
-  2023 n'est pas versé : sa date d'effet n'est pas établie. Les lignes dont la
-  valeur a changé depuis 1999 le signalent dans leur propre documentation.
+  États datés versés, chacun lu au Journal officiel : 1988 (loi n° 88-62),
+  1991 (décret n° 91-550), 9 octobre 1993 et 1er janvier 1994 (décret
+  n° 94-816), 1999 (décret n° 99-894) et 1er janvier 2016 (tableau de
+  l'article 44 de la loi de finances pour 2016, qui remplace tout le tableau).
+  Les lignes inchangées à une date ne portent pas de nouvelle valeur ; leur
+  documentation le signale. Textes intermédiaires éventuels (février 1991 -
+  octobre 1993, avril 1999 - décembre 2015) : non recherchés.
 
-  Écartées faute d'état daté : le gaz-oil à teneur réduite en soufre et le gaz
-  naturel carburant, tous deux nés après 1999.
+  Le gaz-oil à teneur réduite en soufre et le gaz naturel carburant, nés
+  entre 1999 et 2015 par un texte non trouvé, ne sont versés qu'à compter du
+  1er janvier 2016.
 
   Source amont : precis/fr/fiscalite/tarifs/tarifs-releves-droits-consommation.csv
   du précis de la législation socio-fiscale, dont les valeurs sont vérifiées

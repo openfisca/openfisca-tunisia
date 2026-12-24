@@ -4,6 +4,10 @@ values:
     value: 6.235
   1991-02-05:
     value: 27.386
+  1993-10-09:
+    value: 27.386
+  1994-01-01:
+    value: 27.252
 metadata:
   label_ar: المعلوم على الاستهلاك - البروبان والبوتان (البند الاستثنائي 27-11)
   unit: currency/tonne
@@ -14,5 +18,13 @@ metadata:
     1991-02-05:
       title: "Article premier du décret n° 91-550 du 20 avril 1991, portant modification du tableau annexé à la loi n° 88-62, JORT n° 29 du 30 avril 1991, p. 936 ; art. 2, applicable à partir du 5 février 1991"
       href: "https://www.pist.tn/jort/1991/1991F/Jo02991.pdf"
+    1993-10-09:
+      title: "Décret n° 94-816 du 11 avril 1994, fixant les taux du droit de consommation sur les hydrocarbures, JORT n° 30 du 19 avril 1994, p. 628 ; article premier, colonne « à compter du 9 octobre 1993 au 31 décembre 1993 »"
+      href: "https://www.pist.tn/jort/1994/1994F/Jo03094.pdf"
+    1994-01-01:
+      title: "Décret n° 94-816 du 11 avril 1994, fixant les taux du droit de consommation sur les hydrocarbures, JORT n° 30 du 19 avril 1994, p. 628 ; article premier, colonne « à compter du 1er janvier 1994 »"
+      href: "https://www.pist.tn/jort/1994/1994F/Jo03094.pdf"
 documentation: |-
   Tarif spécifique du droit de consommation sur la position Ex 27-11.
+  Le décret n° 94-816 (JORT n° 30 du 19 avril 1994, p. 628, lu) fixe le tarif à compter du 9 octobre 1993 puis du 1er janvier 1994. Entre le décret n° 91-550 et le 9 octobre 1993, un texte intermédiaire éventuel n'a pas été recherché : la valeur de 1991 court jusqu'au 8 octobre 1993.
+  Le décret n° 99-894 scinde la ligne selon le conditionnement (bouteilles de 13 kg ou moins ; vrac ou bouteilles de plus de 13 kg) : voir les deux paramètres correspondants.

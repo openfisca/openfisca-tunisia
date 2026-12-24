@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.197.0 - [#574](https://github.com/openfisca/openfisca-tunisia/pull/574)
+
+* Évolution du système socio-fiscal (paramètres ajoutés, valeurs datées ajoutées).
+* Périodes concernées : du 09/10/1993 au 21/04/1999 ; à compter du 01/01/2016.
+* Zones impactées : `parameters/fiscalite_indirecte/accises/produits_petroliers/`, `tests/test_droit_consommation_hydrocarbures.py`.
+* Détails :
+  - **Décret n° 94-816** du 11 avril 1994 (JORT n° 30 du 19/04/1994, p. 628, lu dans le fascicule) : tarifs du droit de consommation à compter du 09/10/1993 puis du 01/01/1994 (gaz-oil 4,2149 puis 4,1942 D/hl ; essence super sans plomb 22,5141 puis 22,4037 D/hl ; essence super, essence normale, pétrole lampant, fuel-oil domestique et lourd, propane et butane). Le modèle prolongeait les tarifs de 1991 jusqu'en 1999 et ne versait le sans plomb qu'à partir de 1999.
+  - **Tableau de l'article 44 de la loi de finances pour 2016** (JORT n° 104 du 29/12/2015, p. 3150-3151, lu) : valeurs au 01/01/2016 des lignes qu'il modifie (essence super 23,632, essence normale 21,801, pétrole lampant 3,540 D/hl ; fuel-oil domestique 8,190 et lourd 2,074 D/100 kg), qui remplacent les mentions « état consolidé de 2023, date d'effet non établie ». Nouvelles lignes : `gaz_oil_teneur_reduite_soufre` (29,6181 D/hl) et `gaz_naturel_carburant` (0,113 D/m3), versées à compter du 01/01/2016.
+  - Limites : textes intermédiaires éventuels non recherchés (février 1991 - octobre 1993, avril 1999 - décembre 2015) ; le texte qui a créé les deux nouvelles lignes avant 2016 n'a pas été trouvé ; l'unité « D/hl » imprimée pour le fuel-oil domestique dans la colonne 1994 du décret n° 94-816 est lue comme D/100 kg (note dans le paramètre).
+
 ## 0.196.0 - [#573](https://github.com/openfisca/openfisca-tunisia/pull/573)
 
 * Évolution du système socio-fiscal (non rétrocompatible : nœuds `accises.autres.taux_7pct` et `taux_2pct` retirés).
