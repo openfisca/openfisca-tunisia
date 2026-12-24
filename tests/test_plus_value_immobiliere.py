@@ -2,7 +2,7 @@
 retenue à la source sur le prix de cession, et exclusion du local d'habitation.
 
 Les valeurs attendues sont écrites en clair, tirées des textes lus au Journal officiel : loi de
-finances pour 1995 (articles 55 et 100), loi n° 98-73 du 4 août 1998 (articles 1 et 3, exécutoire
+finances pour 1993 (article 107), loi de finances pour 1995 (articles 55 et 100), loi n° 98-73 du 4 août 1998 (articles 1 et 3, exécutoire
 le 17 août 1998), lois de finances pour 2005, 2013 et 2014, décret-loi n° 2022-79 (article 43).
 Sont éprouvés, feuille par feuille :
 
@@ -33,6 +33,7 @@ PLUS_VALUE = (
 
 LF_1995 = ("JORT n° 103 des 30-31 décembre 1994", "/1994/1994F/Jo10394.pdf")
 LOI_98_73 = ("JORT n° 64 du 11 août 1998", "/1998/1998F/Jo06498.pdf")
+LF_1993 = ("JORT n° 88 du 31 décembre 1992", "/1992/1992F/Jo08892.pdf")
 LF_2005 = ("JORT n° 105 du 31 décembre 2004", "/2004/2004F/Jo1052004.pdf")
 LF_2013 = ("JORT n° 1 du 1er janvier 2013", "/2013/2013F/Jo0012013.pdf")
 LF_2014 = ("JORT n° 105 du 31 décembre 2013", "/2013/2013F/Jo1052013.pdf")
@@ -64,6 +65,12 @@ SERIES = {
             ("2013-01-01", 5, LF_2013),
         ],
     ),
+    "majoration_annuelle_prix_de_revient": (
+        "/1",
+        [
+            ("1993-01-02", 0.10, LF_1993),
+        ],
+    ),
     "taux_retenue_source": (
         "/1",
         [
@@ -88,7 +95,12 @@ SERIES = {
 }
 
 # Séries dont des états antérieurs à la première date existent et ne sont pas versés.
-INCOMPLETES = {"taux_avant_seuil", "taux_apres_seuil", "duree_detention_seuil"}
+INCOMPLETES = {
+    "taux_avant_seuil": 1998,
+    "taux_apres_seuil": 1998,
+    "duree_detention_seuil": 1998,
+    "majoration_annuelle_prix_de_revient": 1993,
+}
 
 
 def parametre(chemin):
@@ -154,7 +166,9 @@ def test_note_des_series_incompletes(chemin):
         premiere = SERIES[chemin][1][0][0]
         assert notes == {
             premiere: [
-                {"note": "Série incomplète : états antérieurs à 1998 non versés."}
+                {
+                    "note": f"Série incomplète : états antérieurs à {INCOMPLETES[chemin]} non versés."
+                }
             ]
         }
     else:
@@ -192,6 +206,7 @@ def test_etat_au_1er_janvier_2026():
     assert etat.taux_apres_seuil == pytest.approx(0.10)
     assert etat.duree_detention_seuil == 5
     assert etat.taux_retenue_source == pytest.approx(0.025)
+    assert etat.majoration_annuelle_prix_de_revient == pytest.approx(0.10)
     assert etat.exclusion_logement.superficie_maximum == 1000
     assert etat.exclusion_logement.prix_cession_seuil == 500000
 

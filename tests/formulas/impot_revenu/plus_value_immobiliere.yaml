@@ -1,0 +1,131 @@
+# Impôt sur le revenu au titre de la plus-value immobilière (code de l'IRPP et de l'IS, art. 27 § 2,
+# 28 § IV, 44 § III). Prix de revient majoré de 10 % par année de détention (LF 1993, art. 107) ;
+# taux 10 % / 5 % de part et d'autre de dix ans (loi n° 98-73), 15 % / 10 % de part et d'autre de
+# cinq ans depuis le 1er janvier 2013 (LF 2013, art. 47) ; exclusion du local d'habitation de
+# 1 000 m² au plus, et depuis 2023 vendu moins de 500 000 dinars (décret-loi n° 2022-79, art. 43).
+
+- name: 2024, trois ans - 200 000 x 1,3 = 260 000 ; plus-value 40 000 ; 15 % = 6 000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 300000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 3
+  output:
+    plus_value_immobiliere_imposable: 40000
+    impot_plus_value_immobiliere: 6000
+
+- name: 2024, six ans - 200 000 x 1,6 = 320 000 ; plus-value 80 000 ; 10 % = 8 000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 6
+  output:
+    plus_value_immobiliere_imposable: 80000
+    impot_plus_value_immobiliere: 8000
+
+- name: 2024, cinq ans tout juste (seuil) - 300 000 ; plus-value 100 000 ; taux après, 10 % = 10 000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 5
+  output:
+    impot_plus_value_immobiliere: 10000
+
+- name: 2024, impenses - 200 000 x 1,2 + 10 000 = 250 000 ; plus-value 50 000 ; 15 % = 7 500
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 300000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_impenses: 10000
+    plus_value_immobiliere_duree_detention: 2
+  output:
+    plus_value_immobiliere_imposable: 50000
+    impot_plus_value_immobiliere: 7500
+
+- name: 2010, douze ans - 200 000 x 2,2 = 440 000 ; plus-value 60 000 ; après dix ans, 5 % = 3 000
+  period: 2010
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 500000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 12
+  output:
+    plus_value_immobiliere_imposable: 60000
+    impot_plus_value_immobiliere: 3000
+
+- name: 2010, six ans - plus-value 80 000 ; avant dix ans, 10 % = 8 000
+  period: 2010
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 6
+  output:
+    impot_plus_value_immobiliere: 8000
+
+- name: 2010, moins-value après majoration - impôt nul
+  period: 2010
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 280000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 5
+  output:
+    plus_value_immobiliere_imposable: 0
+    impot_plus_value_immobiliere: 0
+
+- name: 2022, local d'habitation de 500 m² vendu 600 000 - exclu (pas de seuil de prix avant 2023)
+  period: 2022
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 600000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 3
+    plus_value_immobiliere_local_habitation: true
+    plus_value_immobiliere_superficie: 500
+  output:
+    plus_value_immobiliere_exclue: true
+    impot_plus_value_immobiliere: 0
+
+- name: 2024, même local vendu 600 000 (>= 500 000) - exclusion perdue ; 340 000 x 15 % = 51 000
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 600000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 3
+    plus_value_immobiliere_local_habitation: true
+    plus_value_immobiliere_superficie: 500
+  output:
+    plus_value_immobiliere_exclue: false
+    impot_plus_value_immobiliere: 51000
+
+- name: 2024, local d'habitation de 1 200 m² vendu 400 000 - superficie dépassée, imposé
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 3
+    plus_value_immobiliere_local_habitation: true
+    plus_value_immobiliere_superficie: 1200
+  output:
+    plus_value_immobiliere_exclue: false
+    impot_plus_value_immobiliere: 21000
+
+- name: 2024, cession à un descendant - hors champ, impôt nul
+  period: 2024
+  absolute_error_margin: 0.01
+  input:
+    plus_value_immobiliere_prix_cession: 400000
+    plus_value_immobiliere_prix_revient: 200000
+    plus_value_immobiliere_duree_detention: 3
+    plus_value_immobiliere_hors_champ: true
+  output:
+    impot_plus_value_immobiliere: 0

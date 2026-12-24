@@ -1,0 +1,26 @@
+description: "Majoration du prix de revient par année de détention, pour le calcul de la plus-value immobilière imposable"
+values:
+  1993-01-02:
+    value: 0.10
+metadata:
+  label_ar: الترفيع في سعر التكلفة عن كل سنة حوز لاحتساب القيمة الزائدة العقارية الخاضعة للضريبة
+  unit: /1
+  short_label: "Majoration du prix de revient par année de détention"
+  reference:
+    1993-01-02:
+    - title: "Loi n° 92-122 du 29 décembre 1992, portant loi de finances pour la gestion 1993, article 107"
+      href: https://www.pist.tn/jort/1992/1992F/Jo08892.pdf
+      note: "JORT n° 88 du 31 décembre 1992, p. 1677. Rubrique « Détermination de l'assiette et des modalités de paiement de l'impôt sur le revenu dû au titre de la plus-value immobilière ». Article 107 : « Le paragraphe IV de l'article 28 du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés est modifié comme suit : Paragraphe IV (nouveau) : Pour l'application des dispositions des paragraphes 2 et 3 de l'article 27 du présent code, la plus-value imposable est égale à la différence entre d'une part, le prix de cession déclaré des biens visés ou celui revisé suite aux opérations de vérifications fiscales selon les procédures applicables en matière de droits d'enregistrement et d'autre part, le prix de revient d'acquisition, de donation, d'échange ou de construction y compris la valeur des terrains, majoré des montants justifiés des impenses et de 10% par année de détention. » Date d'effet : la loi ne porte pas d'article d'entrée en vigueur (pp. 1677-1679 lues) ; le 2 janvier 1993 est la date retenue par le guide socio-fiscal (fiscalité, patrimoine immobilier, tableau des textes, ligne de 1993). Édition française lue à l'image (OCR relu), p. 1677 ; l'édition arabe n'est pas relue."
+  notes:
+    1993-01-02:
+    - note: "Série incomplète : états antérieurs à 1993 non versés."
+documentation: |-
+  Le prix de revient (acquisition, donation, échange ou construction, terrain compris), majoré des
+  impenses justifiées, est augmenté de 10 % par année de détention ; la plus-value imposable est
+  l'écart entre le prix de cession déclaré, ou révisé, et ce prix de revient majoré (code de
+  l'impôt sur le revenu, article 28, paragraphe IV). La majoration est simple (10 % du prix de
+  revient par année, non composée).
+
+  Les états antérieurs ne sont pas versés : selon le guide socio-fiscal, la même majoration figure
+  dans le code de 1990 (article 28, paragraphe IV) et dans l'impôt de 1977 (loi n° 76-115,
+  articles 27 et 28) ; ces textes ne sont pas relus ici.
