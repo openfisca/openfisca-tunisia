@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.196.0 - [#573](https://github.com/openfisca/openfisca-tunisia/pull/573)
+
+* Évolution du système socio-fiscal (non rétrocompatible : nœuds `accises.autres.taux_7pct` et `taux_2pct` retirés).
+* Périodes concernées : à compter du 05/03/2013.
+* Zones impactées : `parameters/produits_subventionnes/carburants/prix_de_vente/`, `parameters/fiscalite_indirecte/accises/autres/`, `tests/test_prix_carburants.py`.
+* Détails :
+  - **Prix de vente au public administrés** de l'essence sans plomb et du gasoil ordinaire (DT/l, 23 changements du 05/03/2013 au 24/11/2022 : 2,095 et 1,605 depuis le 20/04/2021 ; 2,525 et 1,985 depuis le 24/11/2022) et du GPL en bouteille de 13 kg (7,400, 7,700, 8,800 DT). Sources : ministère chargé de l'énergie (page « Prix et marges des produits pétroliers », Observatoire national de l'énergie) depuis 2017 ; presse reprenant les communiqués du ministère et relevé mensuel de l'INS avant. Aucun arrêté de prix trouvé au JORT pour la période. Série prix_carburants de tunisia-data.
+  - Retrait de `accises.autres.taux_7pct` (0,0788) et `taux_2pct` (0,0292), datés 2024 : ce n'étaient pas des taux de droit mais des équivalents ad valorem calculés par la Banque mondiale (droit de consommation du décret n° 99-894, 199 et 58 millimes par litre, rapporté au prix de vente). Le droit de consommation des carburants est spécifique (`accises.produits_petroliers`, D/hl : 41,382 pour l'essence sans plomb et 12,116 pour le gasoil depuis le 01/01/2016) ; un taux ad valorem se reconstitue en le rapportant au nouveau prix de vente (test).
+  - Limites : dates d'effet de 2016 (14 ou 16 juillet) et des hausses du GPL non établies ; la hausse du GPL à 8,800 est datée du 18/09/2022 par le ministère, du 14/04/2022 par le guide socio-fiscal (non tranché).
+
 ## 0.195.0 - [#572](https://github.com/openfisca/openfisca-tunisia/pull/572)
 
 * Évolution du système socio-fiscal (non rétrocompatible : paramètres retirés).
