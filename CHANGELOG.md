@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.199.0 - [#577](https://github.com/openfisca/openfisca-tunisia/pull/577)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : à compter du 17/08/1998 (paramètre de majoration à compter du 02/01/1993).
+* Zones impactées : `variables/prelevements_obligatoires/impot_revenu/plus_value_immobiliere.py`, `parameters/impot_revenu/foncier/plus_value_immobiliere/majoration_annuelle_prix_de_revient.yaml`, `tests/formulas/impot_revenu/plus_value_immobiliere.yaml`, `tests/test_plus_value_immobiliere.py`.
+* Détails :
+  - Impôt sur le revenu au titre de la plus-value immobilière (`impot_plus_value_immobiliere`, foyer fiscal, libératoire, hors `irpp`) : plus-value imposable = prix de cession − (prix de revient × (1 + 10 % × années de détention) + impenses) ; taux avant / après la durée de détention (10 % / 5 % au-delà de dix ans depuis le 17/08/1998, 15 % / 10 % au-delà de cinq ans depuis 2013) ; exclusion des cessions hors champ et du local d'habitation de 1 000 m² au plus, vendu moins de 500 000 DT depuis 2023. Lit les paramètres versés en #493.
+  - Nouveau paramètre `majoration_annuelle_prix_de_revient` (10 %), LF 1993 art. 107 (JORT n° 88 du 31/12/1992, p. 1677, lu à l'image) ; date du 02/01/1993 reprise du guide socio-fiscal (la loi n'a pas d'article d'entrée en vigueur).
+  - Non modélisés : retenue à la source de 2,5 %, lots de terres domaniales (art. 27 § 3), champ selon la nature du bien. Reprend, rebranché sur les paramètres de master, le brouillon du 13/11 (branche `brouillon/plus-value-immobiliere-2026-11-13`).
+
 ### 0.198.1 - [#576](https://github.com/openfisca/openfisca-tunisia/pull/576)
 
 * Amélioration technique.
