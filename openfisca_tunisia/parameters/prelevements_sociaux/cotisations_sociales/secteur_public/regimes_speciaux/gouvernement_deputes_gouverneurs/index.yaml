@@ -5,13 +5,26 @@ metadata:
   - cotisations_salarie
   - cotisations_employeur
 documentation: |-
-  Le régime spécial des membres du gouvernement, des députés et des gouverneurs est régi par l'article 5 de la loi 83-31 du 17 mars 1983, fixant le régime de retraite des membres du gouvernement.
+  Trois régimes spéciaux, trois lois : membres du gouvernement (loi n° 83-31 du 17 mars 1983),
+  députés (loi n° 85-16 du 8 mars 1985) et gouverneurs (loi n° 88-16 du 17 mars 1988). Leur article 5
+  fixe, dans les trois cas, la retenue à 10 % et la contribution de l'État à 15 %. Les relèvements
+  successifs sont communs : la série salarié (10 → 11 % au 1er juillet 1994, loi n° 94-71, p. 1086,
+  puis 11,5, 11,75, 12 %, puis 12,4, 12,8 et 13,2 % aux 1er juillet 2007, 2008 et 2009) et la série
+  employeur (loi de finances pour 2002, loi n° 2007-43) s'appliquent aux trois lois. Le décret-loi
+  n° 2011-48 (JORT n° 41 du 7 juin 2011, p. 844) relève l'employeur d'un point au 1er juillet 2011 pour
+  les lois n° 83-31 et n° 88-16 seulement.
 
-  Datation. La série commence le 17 mars 1985, date à laquelle la loi n° 85-16 du 8 mars 1985
-  (JORT n° 21 du 15 mars 1985, pp. 375-377, lue à l'image) devient exécutoire : elle ne contient
-  pas de clause d'effet et son article 5 fixe la retenue à 10 % et la contribution de l'État à 15 %.
-  Ce point de départ vaut pour la part des députés. Le régime des membres du gouvernement existe
-  depuis la loi n° 83-31 (JORT n° 23 du 25 mars 1983, p. 808, article 5 : mêmes taux), celui des
-  gouverneurs depuis la loi n° 88-16 (texte non relu) : la série ne porte pas ces états antérieurs.
-  Pour les députés seuls, voir `regimes_speciaux/deputes`.
+  Datation. Aucune des trois lois ne contient de clause d'effet : chacune est exécutoire un jour
+  franc après sa publication (article 3 nouveau du décret du 27 janvier 1883, rédaction du décret du
+  13 septembre 1956). Les séries partent donc du 27 mars 1983 (loi n° 83-31, JORT n° 23 du 25 mars
+  1983, p. 808, article 5), date du régime le plus ancien. Les députés entrent le 17 mars 1985 (loi
+  n° 85-16, JORT n° 21 du 15 mars 1985, p. 376) et les gouverneurs en 1988 (loi n° 88-16, JORT n° 20
+  des 22-25 mars 1988, p. 427, article 5), sans changement de taux : c'est pourquoi la série reste
+  commune. Les paliers employeur de la loi n° 2007-43 (JORT n° 51 du 26 juin 2007, p. 2198) sont aux
+  1er janvier 2007, 2008 et 2009 ; les paliers salarié aux 1er juillet.
 
+  Les députés ont leur propre nœud, `regimes_speciaux/deputes` (retenue et contribution de l'État
+  séparées, avec les relèvements de 2023 de la loi de finances pour 2026, qui ne visent que la loi
+  n° 85-16). Les lois n° 2005-54 et n° 2015-39 étendent le champ de la loi n° 85-16 (chambre des
+  conseillers, Assemblée nationale constituante) sans modifier de taux. Ce nœud n'est lu par aucune
+  formule.
