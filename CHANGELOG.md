@@ -1,6 +1,6 @@
 # Changelog
 
-### 0.200.4 - [#582](https://github.com/openfisca/openfisca-tunisia/pull/582) ([#473](https://github.com/openfisca/openfisca-tunisia/issues/473))
+### 0.200.5 - [#582](https://github.com/openfisca/openfisca-tunisia/pull/582) ([#473](https://github.com/openfisca/openfisca-tunisia/issues/473))
 
 * Correction d'une erreur (paramètres non chargés).
 * Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/cotisations_{employeur,salarie}/retraite.yaml`.
@@ -8,6 +8,13 @@
   - Les deux fichiers `retraite`, sans extension `.yaml`, étaient ignorés par OpenFisca : renommés, ils apparaissent dans l'arbre. Aucune formule ne lit ce nœud : aucun résultat de calcul ne change.
   - Fichier employeur : description corrigée (« patronales » au lieu de « salariales ») ; la référence de 2008 devient une liste comme les autres.
   - Nouveau test `tests/test_fichiers_parametres.py` : échoue si un fichier sans extension `.yaml` apparaît sous `parameters/` ; vérifie le chargement des deux barèmes.
+
+### 0.200.4 - [#583](https://github.com/openfisca/openfisca-tunisia/pull/583)
+
+* Amélioration technique (métadonnées).
+* Zones impactées : `parameters/impot_revenu/{bareme,exoneration/seuil,tspr/max_abat_sal,tspr/abattement_pour_salaire_minimum}.yaml`.
+* Détails :
+  - Pagination corrigée, relue sur le fascicule (couche texte et en-tête de page) : l'article 14 de la loi n° 2016-78 (LF 2017) est en p. 3832 du JORT n° 105 du 27 décembre 2016, et non 3831 (page de l'article 13) ; l'article 73 de la loi n° 2013-54 (LF 2014) est en p. 3692 du JORT n° 105 du 31 décembre 2013, et non 3691. Aucune valeur modifiée.
 
 ### 0.200.3 - [#581](https://github.com/openfisca/openfisca-tunisia/pull/581)
 
