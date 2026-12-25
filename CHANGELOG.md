@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.201.1 - [#585](https://github.com/openfisca/openfisca-tunisia/pull/585)
+
+* Amélioration technique (métadonnées).
+* Zones impactées : `parameters/impot_revenu/tspr/{abat_sal,abat_pen,abat_pen_etr}.yaml`, `parameters/impot_revenu/exoneration/seuil.yaml`.
+* Détails :
+  - Références JORT des valeurs de 1990 de l'abattement sur les salaires (10 %, art. 26 § I du code) et sur les pensions (25 %, art. 26 § II), JORT n° 1/1990 p. 6, lu à l'image ; page de l'art. 37 (p. 7) pour les pensions de source étrangère.
+  - Relèvement de l'abattement sur les pensions (2027-2029) : LF 2026 art. 56, JORT n° 148 du 12 décembre 2025, p. 4244 (édition arabe) ; régime de 80 % des pensions de source étrangère : LF 2007 art. 35, JORT n° 103/2006 p. 4387.
+  - Seuil d'exonération de 5 000 dinars : référence de son abrogation aux revenus de 2017 (LF 2017 art. 14 § 5, JORT n° 105/2016 p. 3832) ; note sur le renvoi au « point 23 » de l'art. 38 alors que la LF 2014 avait ajouté un « numéro 22 ».
+  - Aucune valeur ne change.
+
 ## 0.201.0 - [#584](https://github.com/openfisca/openfisca-tunisia/pull/584)
 
 * Évolution du système socio-fiscal.
