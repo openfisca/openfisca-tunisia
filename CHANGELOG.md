@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.4 - [#588](https://github.com/openfisca/openfisca-tunisia/pull/588)
+
+* Correction de paramètres et amélioration technique (métadonnées).
+* Périodes concernées : à partir du 27/03/1983 ; paliers employeur de 2007 à 2009 ; minimum d'impôt sur les sociétés de l'année 2013.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/**`, `regimes_speciaux/deputes/index.yaml`, `parameters/impot_societes/minimum_impot/{taux_normal,montant_minimum_normal}.yaml`.
+* Détails :
+  - Début des séries daté du 27/03/1983 (loi n° 83-31, JORT n° 23 du 25/03/1983, p. 808, art. 5, sans clause d'effet) ; référence de la loi n° 88-16 (JORT n° 20 de mars 1988, p. 427, art. 5).
+  - Paliers employeur de la loi n° 2007-43 (JORT n° 51 du 26/06/2007, p. 2198) aux 1er janvier 2007 (18,3 %, palier manquant), 2008 (18,9 %) et 2009 (19,5 %), au lieu des 1er juillet 2008 et 2009. Aucune variable ne lit ce nœud.
+  - Lois n° 2005-54 et n° 2015-39 présentées comme extensions de champ, datées de leur publication ; décret-loi n° 2011-48 référencé (JORT n° 41, p. 844). Documentation de `deputes/` complétée (art. 3 et 5 nouveaux de la loi de finances pour 2026).
+  - Minimum d'impôt sur les sociétés, régime normal (0,2 %, 500 dinars) daté du 1/1/2013 et non 2014 : l'art. 48 § 4 de la loi n° 2013-54 (JORT n° 105/2013, p. 3680, où figure aussi le § 2, et non p. 3679) l'applique au chiffre d'affaires de l'année 2013.
+
 ### 0.201.3 - [#587](https://github.com/openfisca/openfisca-tunisia/pull/587)
 
 * Correction d'un paramètre et amélioration technique (métadonnées).
