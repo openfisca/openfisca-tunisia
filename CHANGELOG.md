@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.7 - [#592](https://github.com/openfisca/openfisca-tunisia/pull/592)
+
+* Amélioration technique (métadonnées).
+* Périodes concernées : références seulement, aucune valeur changée.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/{salarie_cnrps/cotisations_salarie,pensionne_cnrps}/deces.yaml`, `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/pensionne_cnrps/prevoyance_sociale.yaml`.
+* Détails :
+  - Capital-décès : la référence au décret n° 93-308 est datée du 1er juillet 1993 (son article 15 : « entre en vigueur à compter du 1er juillet 1993 », JORT n° 13 du 16/02/1993, p. 247), et non du 1er janvier 1993 (pour les pensionnés, elle était rangée sous 1974) ; intitulés normalisés (« Décret n° … »).
+  - Prévoyance des pensionnés : note sur la portée incertaine du taux de 2 % de 1973 (article 15 du décret n° 73-91, régime facultatif).
+
 ### 0.201.6 - [#590](https://github.com/openfisca/openfisca-tunisia/pull/590)
 
 * Amélioration technique (métadonnées).
