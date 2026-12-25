@@ -34,5 +34,6 @@ def test_regime_gouvernement_deputes_gouverneurs_charge():
     instant = datetime.date(2020, 1, 1)
     salarie = regime.cotisations_salarie.retraite(instant)
     employeur = regime.cotisations_employeur.retraite(instant)
-    assert salarie.rates == [0.142]
-    assert employeur.rates == [0.225]
+    # Loi n° 2019-37, art. 4 : régime général (loi 85-12) seulement ; ce régime reste aux taux de 2009/2011.
+    assert salarie.rates == [0.132]
+    assert employeur.rates == [0.205]

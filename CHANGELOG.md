@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.5 - [#589](https://github.com/openfisca/openfisca-tunisia/pull/589)
+
+* Correction de paramètres et amélioration technique (métadonnées).
+* Périodes concernées : à partir du 01/06/2019 (régimes spéciaux) ; TVA, métadonnées seulement.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/cotisations_{salarie,employeur}/retraite.yaml`, `parameters/fiscalite_indirecte/tva/taux_intermediaire/taux.yaml`.
+* Détails :
+  - Retrait des paliers de juin 2019 et janvier 2020 du régime des membres du gouvernement, des députés et des gouverneurs (13,7 % et 14,2 % salarié, 22,5 % employeur) : l'article 4 de la loi n° 2019-37 (JORT n° 35 du 30/04/2019, p. 1313) ne majore que les taux des articles 9 et 13 de la loi n° 85-12 (régime général de la CNRPS), non l'article 5 des lois n° 83-31, 85-16 et 88-16. Aucune variable ne lit ce nœud.
+  - TVA, taux intermédiaire : l'entrée du 1/1/2002 (10 %, inchangé ; loi n° 2001-123, entrée du taux dans le code) passe des valeurs aux notes.
+
 ### 0.201.4 - [#588](https://github.com/openfisca/openfisca-tunisia/pull/588)
 
 * Correction de paramètres et amélioration technique (métadonnées).
