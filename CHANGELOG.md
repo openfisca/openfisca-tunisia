@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.6 - [#590](https://github.com/openfisca/openfisca-tunisia/pull/590)
+
+* Amélioration technique (métadonnées).
+* Périodes concernées : toutes (références seulement, aucune valeur changée).
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/salarie_cnrps/cotisations_employeur/retraite.yaml`, `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/cotisations_{salarie,employeur}/retraite.yaml`.
+* Détails :
+  - Régime général de la CNRPS, part employeur : intitulés des références normalisés (« Loi n° … »), pour que les actes cités soient identifiables (lois 94-71, 2001-123, 2007-43, 2019-37). Tous les paliers salarié et employeur 1959-2020 ont été relus au JORT (accord 100 % avec le dispositif `cnrps` des repères socio-fiscaux de la Tunisie).
+  - Loi n° 2019-37, article 4 : page 1314 du JORT n° 35 du 30/04/2019, et non 1313 (notes des régimes spéciaux ; même erreur dans l'entrée 0.201.5 ci-dessous).
+
 ### 0.201.5 - [#589](https://github.com/openfisca/openfisca-tunisia/pull/589)
 
 * Correction de paramètres et amélioration technique (métadonnées).
