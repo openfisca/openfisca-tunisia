@@ -14,7 +14,8 @@ class nb_enf(Variable):
         age = foyer_fiscal.members("age", period=period.this_year.first_month)
         famille = parameters(period.start).impot_revenu.deductions.famille
 
-        condition = (age >= 0) * (age <= famille.age)
+        # Enfants « âgés de moins de 20 ans » (art. 40 § II du code) : limite exclue.
+        condition = (age >= 0) * (age < famille.age)
         return foyer_fiscal.sum(condition, role=FoyerFiscal.PERSONNE_A_CHARGE)
 
 

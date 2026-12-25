@@ -236,3 +236,25 @@
       chef_de_famille: true
       nb_enf_sup: 0
       deduction_famille: 300
+
+# Art. 40 § II du code : enfants « âgés de moins de 20 ans » ; à 20 ans révolus, l'enfant
+# n'ouvre plus la déduction (paramètre `age`, limite exclue).
+- name: Enfant de 20 ans révolus, hors déduction
+  period: 2024
+  absolute_error_margin: 0.5
+  input:
+    individus:
+      parent1:
+        date_naissance: 1990-01-01
+        marie: true
+        male: true
+      enfant1:
+        date_naissance: 2004-01-01
+    foyer_fiscal:
+      declarants:
+      - parent1
+      personnes_a_charge: [enfant1]
+  output:
+    foyer_fiscal:
+      nb_enf: 0
+      deduction_famille: 300

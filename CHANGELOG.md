@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.200.3 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
+
+* Correction d'un bug ; amélioration technique (métadonnées).
+* Périodes concernées : toutes.
+* Zones impactées : `variables/prelevements_obligatoires/impot_revenu/irpp.py` (`nb_enf`), `parameters/impot_revenu/deductions/famille/{age,age_sup,parent_taux,parent_max,parent_plaf,enf_sup,infirme}.yaml`, `tests/formulas/impot_revenu/deduction_famille.yaml`.
+* Détails :
+  - `nb_enf` : l'enfant à charge doit être « âgé de moins de 20 ans » (art. 40 § II du code, JORT n° 1 de 1990, p. 8, lu à l'image) ; la formule comptait aussi l'enfant de 20 ans (`age <= famille.age`), corrigé en `age < famille.age`. Test ajouté (échoue avant la correction).
+  - Référence de la valeur de 1990 ajoutée à `age`, `age_sup` et `parent_taux` (art. 40 § II, III, IV du code ; JORT n° 1 de 1990, p. 8).
+  - Références des relèvements complétées par le journal et la page, lus sur la couche texte du JORT : LF 2005 art. 50 (JORT n° 105/2004, p. 3440) ; LF 2010 art. 40 (n° 102/2009, p. 3919) ; LF 2014 art. 94 (n° 105/2013, p. 3699) ; LF 2018 art. 55 (n° 101/2017, p. 4290) ; LF 2020 art. 41 (n° 104/2019, p. 4435). Paragraphe corrigé pour `enf_sup` en 2009 et 2013 : § 1 (et non § 2, qui vise l'enfant infirme). Aucune valeur modifiée. Sert à la mesure d'accord loi ↔ modèle du guide tunisien (SOC-10).
+
 ### 0.200.2 - [#580](https://github.com/openfisca/openfisca-tunisia/pull/580)
 
 * Amélioration technique (métadonnées).
