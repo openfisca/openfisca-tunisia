@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.201.0 - [#584](https://github.com/openfisca/openfisca-tunisia/pull/584)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : du 01/01/1993 au 31/12/1998.
+* Zones impactées : `parameters/impot_revenu/minimum_impot/taux.yaml`, `tests/test_pensions_etrangeres.py`.
+* Détails :
+  - Minimum d'impôt des personnes physiques bénéficiaires d'avantages fiscaux (art. 12 bis de la loi n° 89-114) : 30 % à partir de 1993 (LF 1993, art. 112, JORT n° 88/1992 p. 1678 : entreprises individuelles), généralisé en 1994 au même taux (LF 1994, art. 42, JORT n° 100/1993 p. 2198), 45 % à partir du 1er janvier 1997 (LF 1997, art. 23, JORT n° 105/1996 p. 2580), puis 60 % en 1999 (inchangé). Le modèle portait 0 jusqu'en 1998. Textes lus à l'image.
+  - La valeur nulle de 1990 à 1992 est désormais référencée : la loi n° 89-114 n'a pas d'art. 12 bis (art. 12 : minimum des sociétés, JORT n° 88/1989 p. 2143).
+  - Date de 1993 : pas d'article d'application dans la LF 1993 ; 1er janvier retenu (convention annuelle).
+
 ### 0.200.5 - [#582](https://github.com/openfisca/openfisca-tunisia/pull/582) ([#473](https://github.com/openfisca/openfisca-tunisia/issues/473))
 
 * Correction d'une erreur (paramètres non chargés).
