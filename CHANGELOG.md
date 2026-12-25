@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.201.2 - [#586](https://github.com/openfisca/openfisca-tunisia/pull/586)
+
+* Correction d'un paramètre et amélioration technique (métadonnées).
+* Périodes concernées : à partir du 17/03/1985.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/**`, `regimes_speciaux/deputes/index.yaml`.
+* Détails :
+  - Début des séries (retenue 10 %, contribution de l'État 15 %) daté du 17/03/1985 au lieu du 01/04/1985 (non sourcé) : loi n° 85-16 du 8 mars 1985, JORT n° 21 du 15 mars 1985, p. 376 (art. 5), sans clause d'effet, exécutoire un jour franc après la publication. Lu à l'image.
+  - Référence de la loi n° 83-31 (JORT n° 23 du 25 mars 1983, p. 808, art. 5) pour la part « gouvernement » ; le nœud est conservé.
+  - Dispositions de pension de la loi n° 85-16 (art. 1 à 8, pp. 375-376) décrites dans `deputes/index.yaml` ; non versées en paramètres, car l'art. 3 a été remplacé par la LF 2026 (art. 102, contenu non lu).
+
 ### 0.201.1 - [#585](https://github.com/openfisca/openfisca-tunisia/pull/585)
 
 * Amélioration technique (métadonnées).
