@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.200.2 - [#580](https://github.com/openfisca/openfisca-tunisia/pull/580)
+
+* Amélioration technique (métadonnées).
+* Zones impactées : `parameters/impot_revenu/deductions/famille/{chef_de_famille,enf1,enf2,enf3,enf4}.yaml`.
+* Détails :
+  - Référence de la valeur de 1990 : loi n° 89-114 du 30 décembre 1989, article 40 du code (JORT n° 1 des 2-5 janvier 1990, p. 8, lue à l'image) ; remplace l'entrée non datée (0001-01-01) de `chef_de_famille`. Aucune valeur modifiée. Sert à la mesure d'accord loi ↔ modèle du guide tunisien (SOC-10).
+
 ### 0.200.1 - [#578](https://github.com/openfisca/openfisca-tunisia/pull/578)
 
 * Amélioration technique.
