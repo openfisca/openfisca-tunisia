@@ -2,6 +2,12 @@ description: Minimum d'impôt au titre des avantages fiscaux (article 12 bis de 
 values:
   1990-01-01:
     value: 0
+  1993-01-01:
+    value: 0.30
+  1994-01-01:
+    value: 0.30
+  1997-01-01:
+    value: 0.45
   1999-01-01:
     value: 0.60
   2017-04-01:
@@ -10,10 +16,18 @@ metadata:
   label_ar: الضريبة الدنيا بعنوان الامتيازات الجبائية (الفصل 12 مكرر من القانون عدد 114 لسنة 1989)
   unit: /1
   reference:
+    1990-01-01:
+      title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS (JORT n° 88 du 31 décembre 1989, art. 12 p. 2143) — sans article 12 bis ; seul l'article 12 fixe un impôt minimum, pour les sociétés
+    1993-01-01:
+      title: Article 112 de la loi n° 92-122 du 29 décembre 1992 portant loi de finances pour la gestion 1993, JORT n° 88 du 31 décembre 1992, p. 1678 (ajout de l'article 12 bis, entreprises individuelles)
+    1994-01-01:
+      title: Article 42 de la loi n° 93-125 du 27 décembre 1993 portant loi de finances pour la gestion 1994, JORT n° 100 du 31 décembre 1993, p. 2198 (généralisation à toutes les personnes physiques) ; application au 1er janvier 1994 (article 77)
+    1997-01-01:
+      title: Article 23 de la loi n° 96-113 du 30 décembre 1996 portant loi de finances pour la gestion 1997, JORT n° 105 du 31 décembre 1996, p. 2580 ; application au 1er janvier 1997 (article 54)
     1999-01-01:
       title: Article 62 de la loi n° 97-88 du 29 décembre 1997 portant loi de finances pour l'année 1998, JORT n° 104 des 30-31 décembre 1997, p. 2441
     2017-04-01:
-      title: Article 2 § 6 de la loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778 ; l'article 23 fixe l'application « à partir du 1er avril 2017 »
+      title: Article 2 § 6 de la loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778 ; l'article 23 (p. 784) fixe l'application « à partir du 1er avril 2017 »
 documentation: |
   Minimum d'impôt de l'article 12 bis de la loi n° 89-114 du 30 décembre 1989 portant
   promulgation du code — et non d'un article du code, ce qui explique qu'il soit introuvable
@@ -30,5 +44,16 @@ documentation: |
   articles 12 et 12 bis de la loi n° 89-114 […] est relevé à partir du 1er janvier 1999
   respectivement à 20% et 60%. » La date est calendaire, comme celle de 2017.
 
-  Le mot « relevé » implique une valeur antérieure, inférieure à 60 %, qui reste inconnue : la
-  valeur nulle portée à 1990 est un défaut d'encodage, pas un fait établi.
+  Le mot « relevé » renvoie au taux de 45 % fixé par l'article 23 de la loi de finances pour 1997
+  (« un impôt minimum égal à 45% de l'impôt dû sur le revenu global compte non tenu desdites
+  exonérations »), applicable au 1er janvier 1997.
+  Historique antérieur, lu à l'image : l'article 12 bis est ajouté par l'article 112 de la loi
+  de finances pour 1993 (30 %, « entreprises individuelles bénéficiaires d'exonérations
+  fiscales », à l'exclusion des personnes physiques totalement exportatrices et, jusqu'au
+  31 décembre 1996, des revenus d'exportation des autres entreprises) ; l'article 42 de la loi de
+  finances pour 1994 le généralise à toutes les personnes physiques bénéficiaires
+  d'exonérations, au même taux. Le modèle ne distingue pas ces deux champs. De 1990 à 1992,
+  aucun impôt minimum des personnes physiques : la valeur nulle est un fait.
+  Date de 1993 : la loi de finances pour 1993 n'a pas d'article d'application (règle d'avant
+  1993 : exécution un jour franc après la publication du 31 décembre 1992) ; le 1er janvier 1993
+  est retenu pour l'année d'imposition, comme convention annuelle du modèle.

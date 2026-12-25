@@ -38,7 +38,13 @@ def test_abattement_etranger_aligne_sur_le_droit_commun_entre_1997_et_2005():
 
 def test_minimum_impot_avantages_fiscaux():
     """« … est relevé à partir du 1er janvier 1999 respectivement à 20% et 60% » (art. 62 LF 1998)."""
-    assert impot_revenu("1998-12-31").minimum_impot.taux == 0
+    # Art. 12 bis ajouté par la LF 1993 (art. 112, 30 %), généralisé par la LF 1994 (art. 42),
+    # porté à 45 % par la LF 1997 (art. 23) ; aucun impôt minimum des personnes physiques avant.
+    assert impot_revenu("1992-12-31").minimum_impot.taux == 0
+    assert impot_revenu("1993-01-01").minimum_impot.taux == 0.30
+    assert impot_revenu("1996-12-31").minimum_impot.taux == 0.30
+    assert impot_revenu("1997-01-01").minimum_impot.taux == 0.45
+    assert impot_revenu("1998-12-31").minimum_impot.taux == 0.45
     assert impot_revenu("1999-01-01").minimum_impot.taux == 0.60
     assert impot_revenu("2017-03-31").minimum_impot.taux == 0.60
     # Article 2 § 6 de la loi n° 2017-8, applicable « à partir du 1er avril 2017 ».
