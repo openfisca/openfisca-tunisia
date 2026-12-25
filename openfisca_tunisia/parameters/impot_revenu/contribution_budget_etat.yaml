@@ -3,46 +3,92 @@ brackets:
 - threshold:
     2014-01-01:
       value: 0
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 0
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 12000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 1
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 20000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 2
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 25000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 3
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 30000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 4
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 35000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 5
+    2015-01-01:
+      value: null
 - threshold:
     2014-01-01:
       value: 40000
+    2015-01-01:
+      value: null
   amount:
     2014-01-01:
       value: 6
+    2015-01-01:
+      value: null
 metadata:
+  reference:
+    2014-01-01:
+      title: "Loi n° 2014-54 du 19 août 2014, portant loi de finances complémentaire pour l'année 2014, articles 28 et 29 (contribution conjoncturelle exceptionnelle au titre de l'année 2014), JORT n° 68 du 22 août 2014, p. 2102"
+      href: https://www.pist.tn/jort/2014/2014F/Jo0682014.pdf
+      note: "Édition française lue sur la couche texte. Article 29, dernier tiret : pour les salariés et pensionnés, « le salaire ou la pension d'un jour » prélevé à la source jusqu'au 31 décembre 2014 selon le revenu annuel net : 12 000 à 20 000 D, un jour ; 20 000,001 à 25 000, deux ; 25 000,001 à 30 000, trois ; 30 000,001 à 35 000, quatre ; 35 000,001 à 40 000, cinq ; au-delà de 40 000, six jours. Concorde avec la note commune n° 19/2014 de la DGELF (commentaire des articles 28 à 31). Le texte ne fixe pas de date d'effet propre : la valeur est datée du 1er janvier 2014, année au titre de laquelle la contribution est instituée (article 28)."
+    2015-01-01:
+      title: "Loi n° 2014-59 du 26 décembre 2014, portant loi de finances pour l'année 2015, article 26 (poursuite du recouvrement de la contribution pour les personnes non couvertes par la LFC 2014), JORT n° 105 du 30 décembre 2014, p. 3466"
+      href: https://www.pist.tn/jort/2014/2014F/Jo1052014.pdf
+      note: "L'article 26 reprend l'article 29 de la loi n° 2014-54 pour les deuxième et troisième acomptes provisionnels échus en 2015 et pour les sociétés pétrolières ; il ne reprend pas le barème en jours de salaire des salariés et pensionnés, qui n'est donc plus prélevé à partir de 2015."
+  official_journal_date:
+    2014-01-01: "2014-08-22"
+    2015-01-01: "2014-12-30"
   label_ar: المساهمات في ميزانية الدولة (مبلغ المساهمة بأيام من الأجر أو الجراية الخام حسب شريحة الدخل السنوي الصافي)
+  documentation: |-
+    Barème de la contribution conjoncturelle exceptionnelle de 2014 (loi n° 2014-54, art. 28 et 29), au titre de
+    l'année 2014 seulement : de un à six jours de salaire ou de pension, prélevés à la source jusqu'au 31 décembre
+    2014 selon le revenu annuel net (après déduction de 10 % pour les salariés, 25 % pour les pensionnés, et des
+    déductions pour situation et charges de famille). Le barème est borné au 1er janvier 2015 (valeur nulle) : la loi de
+    finances pour 2015 (art. 26) ne le reconduit pas. Datation : année 2014 (article 28 : « au titre de l'année 2014 »).
   amount_unit: day
   threshold_unit: currency

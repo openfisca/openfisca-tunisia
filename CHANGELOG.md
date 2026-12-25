@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.3 - [#587](https://github.com/openfisca/openfisca-tunisia/pull/587)
+
+* Correction d'un paramètre et amélioration technique (métadonnées).
+* Périodes concernées : à partir du 01/01/2015 (borne) ; références de 2002.
+* Zones impactées : `parameters/impot_revenu/contribution_budget_etat.yaml`, `parameters/impot_revenu/capitaux_mobiliers/retenue_source/taux_definitif_organismes_exoneres.yaml`.
+* Détails :
+  - Contribution au budget de l'État (barème de 1 à 6 jours de salaire ou de pension) : c'est la contribution conjoncturelle exceptionnelle de 2014 (loi n° 2014-54 du 19 août 2014, art. 28 et 29, JORT n° 68 du 22 août 2014, p. 2102 ; note commune n° 19/2014). Le barème est borné au 1er janvier 2015 (valeur nulle) : la loi de finances pour 2015 (art. 26, JORT n° 105 du 30 décembre 2014, p. 3466) ne reconduit pas le barème des salariés et pensionnés. Références ajoutées. Aucune variable ne lit ce paramètre.
+  - Retenue définitive sur les organismes exonérés et les fonds : la loi de finances pour 2002, art. 21, est à la p. 4252 du JORT n° 104/2001 (non 4253). La date et le taux (extension aux fonds communs de placement en valeurs mobilières au 1er janvier 2002) étaient déjà versés (#508).
+
 ### 0.201.2 - [#586](https://github.com/openfisca/openfisca-tunisia/pull/586)
 
 * Correction d'un paramètre et amélioration technique (métadonnées).
