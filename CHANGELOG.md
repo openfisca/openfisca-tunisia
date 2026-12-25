@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.200.4 - [#582](https://github.com/openfisca/openfisca-tunisia/pull/582) ([#473](https://github.com/openfisca/openfisca-tunisia/issues/473))
+
+* Correction d'une erreur (paramètres non chargés).
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_public/regimes_speciaux/gouvernement_deputes_gouverneurs/cotisations_{employeur,salarie}/retraite.yaml`.
+* Détails :
+  - Les deux fichiers `retraite`, sans extension `.yaml`, étaient ignorés par OpenFisca : renommés, ils apparaissent dans l'arbre. Aucune formule ne lit ce nœud : aucun résultat de calcul ne change.
+  - Fichier employeur : description corrigée (« patronales » au lieu de « salariales ») ; la référence de 2008 devient une liste comme les autres.
+  - Nouveau test `tests/test_fichiers_parametres.py` : échoue si un fichier sans extension `.yaml` apparaît sous `parameters/` ; vérifie le chargement des deux barèmes.
+
 ### 0.200.3 - [#581](https://github.com/openfisca/openfisca-tunisia/pull/581)
 
 * Correction d'un bug ; amélioration technique (métadonnées).
