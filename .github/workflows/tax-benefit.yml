@@ -17,8 +17,15 @@ jobs:
       # travail du job, jamais de la source. yq (mikefarah, v4) est préinstallé sur ubuntu-latest.
       - name: Strip Arabic labels from the working copy
         run: .github/strip-arabic-labels.sh
+      # Explorateur épinglé sur un commit (l'amont n'a pas de tag de version) : une évolution amont
+      # (ex. PUBLIC_LANGUAGES devenu obligatoire, 12/2026) ne casse plus le déploiement sans prévenir.
+      # Monter : remplacer EXPLORER_REF par le HEAD amont voulu, vérifier le job sur la PR.
       - name: Clone Legislation Parameters Explorer
-        run: git clone https://git.leximpact.dev/leximpact/legislation-parameters-explorer.git
+        env:
+          EXPLORER_REF: e9b0b2de92a49374c727fe075a09ecf9bc0cbe4f  # main du 2026-12-22
+        run: |
+          git clone https://git.leximpact.dev/leximpact/legislation-parameters-explorer.git
+          git -C legislation-parameters-explorer checkout --quiet "$EXPLORER_REF"
       - name: Install Node.js version LTS
         uses: actions/setup-node@v4
         with:
