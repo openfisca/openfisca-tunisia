@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.16 - [#601](https://github.com/openfisca/openfisca-tunisia/pull/601)
+
+* Amélioration technique (métadonnées seulement, aucune valeur modifiée).
+* Zones impactées : `parameters/prelevements_sociaux/` (contribution sociale de solidarité, cotisations maladie RACI, RTNS, RTTE), `parameters/prestations/non_contributives/pnafn/`, `parameters/produits_subventionnes/`, `parameters/retraite/complementaire/`.
+* Détails :
+  - Premier lot du degré C de `ppg-explorer` (paramètres cités par les repères socio-fiscaux) : 58 dates de valeur reçoivent leur texte, après lecture du texte (juriste, 27/12/2026).
+  - Cotisations maladie : décret n° 2007-1406 (JORT n° 49 de 2007, articles 9 à 11, paliers de 2007 à 2010) ; contribution sociale de solidarité : LF 2018 art. 53, LF 2020 art. 39, LF 2023 art. 22, références datées (la référence globale devient l'entrée de 2018).
+  - PNAFN : arrêtés conjoints du 19 mai 2020 (JORT n° 45, p. 1097), qui mettent fin aux valeurs du programme le 25 mai 2020 ; régime complémentaire : arrêté du 18 novembre 1978, annexe I A (valeurs 1962-1976) ; prix subventionnés : tableau du ministère du Commerce déjà cité, aux dates conventionnelles du 1er janvier.
+
 ### 0.201.15 - [#600](https://github.com/openfisca/openfisca-tunisia/pull/600)
 
 * Amélioration technique (métadonnées seulement, aucune valeur modifiée).
