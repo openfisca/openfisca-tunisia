@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.20 - [#605](https://github.com/openfisca/openfisca-tunisia/pull/605)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/retraite/rsa/periode_remplacement_base.yaml`, `parameters/prestations/non_contributives/pnafn/allocation.yaml`.
+* Détails :
+  - RSA : note datée et documentation citant la loi n° 81-6, art. 50 (trois ou cinq dernières années, la plus avantageuse) ; le modèle s'en écarte (dix ans, sans texte). Le paramètre sert en fait de seuil d’annuités et le calcul du salaire de référence est inachevé : code inchangé.
+  - PNAFN : paliers du 1er juillet 2010 (63,333) et du 1er juillet 2011 (70) marqués « Indécidable (D) » (date conventionnelle, montant à reconstituer, aucun texte).
+
 ### 0.201.19 - [#604](https://github.com/openfisca/openfisca-tunisia/pull/604)
 
 * Amélioration technique (métadonnées), aucune valeur changée.
