@@ -2202,7 +2202,7 @@ web-api = [
 
 [[package]]
 name = "openfisca-tunisia"
-version = "0.201.7"
+version = "0.201.10"
 source = { editable = "." }
 dependencies = [
     { name = "openfisca-core", version = "45.0.5", source = { registry = "https://pypi.org/simple" }, extra = ["web-api"], marker = "python_full_version < '3.11'" },

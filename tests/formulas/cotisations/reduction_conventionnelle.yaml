@@ -83,7 +83,7 @@
     couverture_maladie_conventionnelle: true
   output:
     reduction_cotisation_conventionnelle_employeur: .02 * 1000
-    cotisations_employeur: (.005 + .007222 + .025 + 6.25 / 20 * .15 - .02) * 1000
+    cotisations_employeur: (.005 + .0075 + .025 + 6.25 / 20 * .15 - .02) * 1000
 
 
 # La réduction est propre au régime général : l'article 41 est celui de la loi n° 60-30, et le

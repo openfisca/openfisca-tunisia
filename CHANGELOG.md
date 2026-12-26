@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.201.10 - [#595](https://github.com/openfisca/openfisca-tunisia/pull/595)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : à partir du 01/01/1995 (accidents du travail, 1995-1997) ; du 04/02/1997 au 31/12/2002 (prestations familiales).
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_{employeur,salarie}/`.
+* Détails :
+  - Accidents du travail : du 1er janvier 1995 à la loi n° 97-4, le point transféré par le décret n° 95-538 est partagé selon la clé du taux global alors en vigueur (15/20 – 5/20 : 0,75 / 0,25) et non selon la clé 13/18 de la loi n° 97-4 ; la CNSS imprime ces taux (Rétrospective financière 1990-2004).
+  - Prestations familiales : palier 1997-2002 ajouté (2,9611 / 1,1389, soit 4,10 %), imprimé par la CNSS ; le paramètre commençait en 2003.
+  - Documentation : la Rétrospective financière 1990-2004 et les annuaires statistiques 2010 et 2013 de la CNSS sont cités, comme sources secondaires, pour les branches famille, maternité, décès, accidents du travail, protection sociale des travailleurs et pensions.
+
 ### 0.201.9 - [#594](https://github.com/openfisca/openfisca-tunisia/pull/594)
 
 * Amélioration technique (documentation).
