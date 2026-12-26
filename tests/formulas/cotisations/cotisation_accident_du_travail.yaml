@@ -29,8 +29,19 @@
     accident_du_travail_salarie: 0
     accident_du_travail_employeur: 0
 
+# Partage du point selon la clé du taux global alors en vigueur (15/20 – 5/20, puis 13/18 –
+# 5/18 avec la loi n° 97-4), comme l'imprime la CNSS (Rétrospective financière 1990-2004, p. 7-8).
 - name: Point AT/MP transféré - janvier 1995, entrée en vigueur du décret n° 95-538
   period: 1995-01
+  input:
+    regime_securite_sociale_cotisant: rsna
+    salaire_de_base: 1000
+  output:
+    accident_du_travail_salarie: .0025 * 1000
+    accident_du_travail_employeur: .0075 * 1000
+
+- name: Point AT/MP transféré - mars 1997, après la loi n° 97-4 (clé 13/18)
+  period: 1997-03
   input:
     regime_securite_sociale_cotisant: rsna
     salaire_de_base: 1000
@@ -44,8 +55,8 @@
     regime_securite_sociale_cotisant: rsna
     salaire_de_base: 1000
   output:
-    accident_du_travail_salarie: .002778 * 1000
-    accident_du_travail_employeur: .007222 * 1000
+    accident_du_travail_salarie: .0025 * 1000
+    accident_du_travail_employeur: .0075 * 1000
 
 - name: Point AT/MP transféré - avril 1995
   period: 1995-04
@@ -53,5 +64,5 @@
     regime_securite_sociale_cotisant: rsna
     salaire_de_base: 1000
   output:
-    accident_du_travail_salarie: .002778 * 1000
-    accident_du_travail_employeur: .007222 * 1000
+    accident_du_travail_salarie: .0025 * 1000
+    accident_du_travail_employeur: .0075 * 1000
