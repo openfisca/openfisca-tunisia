@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.9 - [#594](https://github.com/openfisca/openfisca-tunisia/pull/594)
+
+* Amélioration technique (documentation).
+* Périodes concernées : aucune valeur changée.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_{employeur,salarie}/{retraite,accident_du_travail}.yaml`.
+* Détails :
+  - Pensions du RSNA : la lecture « en points » de la quote-part de l'article 5 b) du décret n° 74-499 est retenue et motivée (les autres branches prélevées sur le taux global sont fixées en points par leurs textes : décrets n° 2007-1406 et n° 95-538, loi n° 96-101).
+  - Accidents du travail : le partage du point transféré par le décret n° 95-538 entre employeur et travailleur (clé 13/18 – 5/18) est documenté comme convention.
+
 ### 0.201.8 - [#593](https://github.com/openfisca/openfisca-tunisia/pull/593)
 
 * Amélioration technique (métadonnées).
