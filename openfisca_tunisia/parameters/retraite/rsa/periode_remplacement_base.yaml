@@ -5,6 +5,9 @@ values:
 metadata:
   label_ar: فترة التعويض الأساسية
   unit: year
+  notes:
+    '1981-01-01':
+    - note: "Écart au texte : la loi n° 81-6, art. 50 (JORT n° 9 du 13 février 1981, p. 270) retient les trois ou cinq dernières années, la plus avantageuse ; aucune période de dix ans. Valeur de dix ans sans texte, conservée telle quelle."
 documentation: |-
   Aucun texte lu ne fixe cette période à dix ans. L'article 50 de la loi n° 81-6 du
   12 février 1981 (JORT n° 9 du 13 février 1981, pp. 265-273), seul article du régime des
@@ -20,3 +23,22 @@ documentation: |-
   textes retiennent les **dernières** années, et non les **meilleures**. Les deux ne
   coïncident que pour une carrière dont le salaire ne baisse jamais. La fenêtre et la règle
   de sélection relèvent du même remaniement, qui n'est pas fait ici.
+
+  Note du modèle, vérifiée sur le texte. Article 50 de la loi n° 81-6 (JORT n° 9 du 13 février
+  1981, p. 270, entrée en vigueur le 1er janvier 1981, art. 88) : « Le salaire annuel moyen de
+  référence est égal au salaire minimum agricole garanti rapporté à une durée de travail de 300
+  jours par an affecté du coefficient multiplicateur moyen ayant servi de base au calcul des
+  cotisations au cours des trois ou cinq dernières années précédant l'âge d'ouverture du droit à
+  pension ou allocation selon que l'une ou l'autre de ces périodes de référence est plus
+  avantageuse pour lui. » Aucune modification de l'article 50 n'a été trouvée jusqu'en 1997 (les
+  lois n° 89-73, 95-102, 96-66 et 97-61 touchent d'autres articles). Le modèle s'écarte donc du
+  texte : il ne porte ni la fenêtre de trois ans, ni celle de cinq ans, ni le choix de la plus
+  avantageuse.
+
+  Usage : ce paramètre n'est pas lu comme une fenêtre de salaires. Il sert de seuil (en années)
+  entre le taux d'annuité de base et le taux supplémentaire dans le calcul générique de la
+  pension. Le calcul du salaire de référence du régime est inachevé (le nombre d'années n'y
+  est pas défini) et ne peut pas s'exécuter. Le remplacement par deux fenêtres (3 et 5 ans) ne
+  peut donc pas se faire sur ce seul paramètre : il exige de réécrire ce calcul (salaire de
+  référence annuel, moyenne des 3 et des 5 dernières années, maximum des deux) et de dissocier
+  le seuil d'annuités, qui est un autre sujet.
