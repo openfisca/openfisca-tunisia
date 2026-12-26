@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.201.21 - [#606](https://github.com/openfisca/openfisca-tunisia/pull/606)
+
+* Correction de paramètres et amélioration technique (métadonnées).
+* Zones impactées : `parameters/fonction_publique/agents_bibliotheques_documentation/`, `parameters/fonction_publique/cadres_des_metiers_du_sport/`, `parameters/fonction_publique/geologues/`, `parameters/fonction_publique/corps_administratif_commun/administrateur_general_classe_superieure/` (`indemnite_specifique_mensuelle`).
+* Détails :
+  - Agents des bibliothèques et de la documentation : décret gouvernemental n° 2019-436 du 10 mai 2019 (JORT n° 41 du 21 mai 2019, p. 1534, article 3), indemnité de gestion des services bibliothécaires et de documentation. Le montant de 2022 était daté du 21 mai 2019 ; il est remplacé par les quatre paliers du tableau, aux 1er janvier 2019, 2020, 2021 et 2022 (clause d'effet), pour les huit grades (par exemple conservateur général 1048,375 / 1077,25 / 1106,125 / 1135).
+  - Cadres des métiers du sport : décret n° 2009-2972 (JORT n° 82 du 13 octobre 2009, p. 3088, article 3) ; les quinze montants du 5 octobre 2009 sont relus et référencés, aucune valeur changée. Le 0 du 13 mai 2008 et les grades de manager sont inchangés (à rechercher).
+  - Géologues : décret n° 2000-1440 (JORT n° 54 du 7 juillet 2000, p. 1630-1631, articles 2, 3 et 7) ; montants du 27 juin 2000 relus et référencés, aucune valeur changée. Le 0 du 19 novembre 1999 reçoit sa référence : l'indemnité de géologie est instituée par ce décret (article 2).
+  - Administrateur général de classe supérieure du corps administratif commun : décret gouvernemental n° 2021-59 (JORT n° 8 du 22 janvier 2021, p. 166, article 1) confirme 1432 ; la date d'effet du texte est le 25 février 2020, le modèle date la valeur du 28 février 2020 (inchangé, à arbitrer).
+
 ### 0.201.20 - [#605](https://github.com/openfisca/openfisca-tunisia/pull/605)
 
 * Amélioration technique (métadonnées), aucune valeur changée.
