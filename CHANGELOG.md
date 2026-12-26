@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.8 - [#PR](https://github.com/openfisca/openfisca-tunisia/pull/PR)
+
+* Amélioration technique (métadonnées).
+* Périodes concernées : références seulement, aucune valeur changée.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_{employeur,salarie}/assurances_sociales/maladie.yaml`.
+* Détails :
+  - Assurance maladie du RSNA : références au décret n° 2007-1406, article 6 (JORT n° 49/2007, p. 2158-2159) pour les valeurs du 1er juillet 2007 (employeur) et des 1er juillet 2008 et 2009 (salarié), qui n'en avaient pas ; le partage des 4,75 points prélevés sur le taux global (clé 13/18) est signalé comme calcul.
+
 ### 0.201.7 - [#592](https://github.com/openfisca/openfisca-tunisia/pull/592)
 
 * Amélioration technique (métadonnées).
