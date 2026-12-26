@@ -107,14 +107,15 @@
   output:
     retraite_employeur: (.025 + 6.25 / 20 * .15) * 1000
     retraite_salarie: (.0275 + 6.25 / 20 * .05) * 1000
-- name: Branche pensions RSNA, février 1997, taux global encore de 20 % au premier du mois
-  period: 1997-02
+- name: Branche pensions RSNA, octobre 1996, 6,25 points répartis selon la clé 13/18 (loi n° 97-4, date inférée)
+  period: 1996-10
+  absolute_error_margin: 0.001
   input:
     regime_securite_sociale_cotisant: rsna
     salaire_de_base: 1000
   output:
-    retraite_employeur: (.025 + 6.25 / 20 * .15) * 1000
-    retraite_salarie: (.0275 + 6.25 / 20 * .05) * 1000
+    retraite_employeur: (.025 + .0625 * 13 / 18) * 1000
+    retraite_salarie: (.0275 + .0625 * 5 / 18) * 1000
 - name: Branche pensions RSNA, mars 1997, 6,25 points répartis selon la clé 13/18 (loi n° 97-4)
   period: 1997-03
   absolute_error_margin: 0.001

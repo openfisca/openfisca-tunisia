@@ -102,10 +102,11 @@ def test_la_cotisation_des_etudiants_commence_a_deux_dinars():
 
 
 def test_les_dates_retenues_sont_celles_des_textes():
-    # Le taux global de 18 % vient de la loi n° 97-4, publiée le 4 février 1997 ; la
+    # Le taux global de 18 % vient de la loi n° 97-4, publiée le 4 février 1997, retenu au
+    # 1er octobre 1996 (date inférée de son article 2, décision du 26/12/2026) ; la
     # ventilation par branche n'est complète qu'avec le décret n° 2003-1212.
     assert _taux(f"{PRIVE}.rsna.cotisations_salarie.retraite", "2003-01-01") > 0
-    assert _taux(f"{PRIVE}.rsna.cotisations_salarie.assurances_sociales.maladie", "1997-02-04") > 0
+    assert _taux(f"{PRIVE}.rsna.cotisations_salarie.assurances_sociales.maladie", "1996-10-01") > 0
     # Le régime agricole amélioré prend effet au 1er octobre 1989 (loi n° 89-73, art. 4).
     assert _taux(f"{PRIVE}.rsaa.cotisations_salarie.retraite", "1989-10-01") > 0
     # Le fonds spécial de l'État date de la loi de finances 1975.

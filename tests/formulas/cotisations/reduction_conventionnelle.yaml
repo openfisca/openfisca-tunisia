@@ -56,12 +56,11 @@
     cotisations_employeur: .1657 * 1000
 
 
-# Borne basse : rien avant le 1er octobre 1996, puis la réduction s'applique. Sur ces mois-là,
-# la décomposition par branche du régime général n'est pas encore complète : maladie,
-# maternité et décès ne commencent qu'en février 1997, les prestations familiales qu'en 2003.
-# En octobre 1996, la cotisation patronale est la somme des branches renseignées — fonds
-# spécial de l'État (0,5 %), accidents du travail (0,7222 %) et pensions (2,5 % de cotisation
-# propre et 6,25/20e des 15 points patronaux du taux global) —, diminuée des deux points.
+# Borne basse : rien avant le 1er octobre 1996, puis la réduction s'applique. Les taux par
+# branche de la loi n° 97-4 partent eux aussi du 1er octobre 1996 (date inférée de son
+# article 2, décision du 26/12/2026). En octobre 1996, la cotisation patronale est donc celle
+# de 2003 (16 %) moins la part patronale de la protection sociale des travailleurs, qui ne
+# court qu'au 22 novembre 1996 (0,4 point × 13/18), diminuée des deux points.
 
 - name: Le mois précédant l'entrée en vigueur, aucune réduction
   period: 1996-09
@@ -83,7 +82,7 @@
     couverture_maladie_conventionnelle: true
   output:
     reduction_cotisation_conventionnelle_employeur: .02 * 1000
-    cotisations_employeur: (.005 + .0075 + .025 + 6.25 / 20 * .15 - .02) * 1000
+    cotisations_employeur: (.16 - .004 * 13 / 18 - .02) * 1000
 
 
 # La réduction est propre au régime général : l'article 41 est celui de la loi n° 60-30, et le

@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.12 - [#597](https://github.com/openfisca/openfisca-tunisia/pull/597)
+
+* Évolution du système socio-fiscal.
+* Périodes concernées : du 01/10/1996 au 03/02/1997.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/`.
+* Détails :
+  - Loi n° 97-4 : tous les paliers par branche du taux global de 18 % (pensions, maladie, maternité, décès, prestations familiales, accidents du travail) prennent effet au 1er octobre 1996 et non plus au 4 février 1997 (publication). Date inférée : l'article 2 applique à cette date la réduction de deux points du taux prévu à l'article 41 (nouveau), ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette date (Rétrospective financière 1990-2004, p. 8). `official_journal_date` reste le 4 février 1997.
+  - Tests ajustés (pensions et réduction conventionnelle en octobre 1996).
+
 ### 0.201.11 - [#596](https://github.com/openfisca/openfisca-tunisia/pull/596)
 
 * Amélioration technique (documentation).
