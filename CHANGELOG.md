@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.15 - [#600](https://github.com/openfisca/openfisca-tunisia/pull/600)
+
+* Amélioration technique (métadonnées seulement, aucune valeur modifiée).
+* Zones impactées : `parameters/marche_travail/conventions_collectives/assurances/`, `parameters/marche_travail/conventions_collectives/batiment/`.
+* Détails :
+  - 156 paramètres des grilles des assurances (JORT de 1983, 1989 et 1990) et du bâtiment (avenant n° 5, JORT n° 86 de 1996) reçoivent la référence déjà citée par leur fichier, aux seules dates de leurs valeurs (`ppg-explorer fix --tier B` du socle public-policy-guides).
+  - Sondage préalable à l'image des fascicules : 36 cas sur 36 justes, valeurs du modèle retrouvées.
+  - La note de chaque référence garde le fascicule, la page, la date d'effet et les mentions propres à la grille ; les remarques propres à une case (divergence d'éditions, case illisible) ne sont pas recopiées.
+
 ### 0.201.14 - [#599](https://github.com/openfisca/openfisca-tunisia/pull/599)
 
 * Amélioration technique (métadonnées seulement, aucune valeur modifiée).
