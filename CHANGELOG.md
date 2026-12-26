@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.18 - [#603](https://github.com/openfisca/openfisca-tunisia/pull/603)
+
+* Correction de paramètres.
+* Zones impactées : `parameters/prelevements_sociaux/contribution_sociale_solidarite/entreprise/`.
+* Détails :
+  - Minimums de la contribution sociale de solidarité (500, 400 et 200 dinars) : décret-loi n° 2022-79, article 22 §3 à 5 (JORT n° 141 du 23 décembre 2022, p. 3559), qui vise les bénéfices dont le délai de déclaration intervient à partir de 2023, donc les bénéfices de 2022 : date d'effet ramenée du 1er janvier 2023 au 1er janvier 2022, comme les taux du paragraphe 6.
+  - Nouveau barème `taux_is_35_pc/bareme_trois_points` : loi de finances pour 2020, article 39 §2 (JORT n° 104 du 27 décembre 2019, p. 4435), majoration de 3 points (et non 2) pour les entreprises et fonds des premier, deuxième et quatrième tirets du paragraphe 3 du quatrième paragraphe du I de l'article 49 du code ; 4 points pour tous à partir de 2022. Test `tests/test_contribution_sociale_solidarite_entreprises.py`.
+
 ### 0.201.17 - [#602](https://github.com/openfisca/openfisca-tunisia/pull/602)
 
 * Correction de paramètres.
