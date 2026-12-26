@@ -9,7 +9,7 @@ class amen_social_presence_handicap_lourd(Variable):
     # Critères primaires du décret 2020-317 du 19 mai 2020
     # Handicap de niveau 3
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         return menage.sum(menage.members("handicap", period) >= 3)
 
 
@@ -42,7 +42,7 @@ class amen_social_eligible(Variable):
     label = "Ménage éligible au programme Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         # Critères primaires du décret 2020-317 du 19 mai 2020
         pas_de_residence_secondaire = menage(
             "amen_social_pas_de_residence_secondaire", period
@@ -99,7 +99,7 @@ class amen_social_revenu(Variable):
     label = "Revenu du ménage au sens du programme Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         revenu_menage = menage.sum(
             menage.members("salaire_net_a_payer", period)
         ) + menage.sum(menage.members("pension_de_retraite", period))
@@ -112,7 +112,7 @@ class transfert_monetaire_permanent_eligible(Variable):
     label = "Ménage éligible au transfert monétaire permanent du programme Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period):
+    def formula_2020_05_25(menage, period):
         return menage(
             "transfert_monetaire_permanent_eligibilite_score", period
         ) + menage("transfert_monetaire_permanent_eligibilite_supplementaire", period)
@@ -136,7 +136,7 @@ class transfert_monetaire_permanent_eligibilite_score(Variable):
     label = "Ménage éligible au programme Amen social selon le modèle de ciblage"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         # Avant la circulaire n° 12 de 2022 (modèle de ciblage par décile), seuls
         # les critères primaires du décret 2020-317 ouvrent le droit. Sans cette
         # formule, aucun ménage n'est éligible au TMP avant juin 2022, alors que
@@ -163,7 +163,7 @@ class amen_social_enfants_a_charge(Variable):
     label = "Enfant considéré à charge au sens de la prestation Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         age = menage.members("age", period)
         # Les enfants sont considérés comme elève dès 6 ans  (pris quand ?)
         # eleve = menage.members('eleve', period.this_year)
@@ -186,7 +186,7 @@ class amen_social_enfants_handicapes_a_charge(Variable):
     label = "Enfant considéré à charge au sens de la prestation Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         age = menage.members("age", period)
         handicap = menage.members("handicap", period.this_year) == 3
         amen_social = parameters(
@@ -206,7 +206,7 @@ class transfert_monetaire_permanent(Variable):
     label = "Transfert monétaire permanent mensuel du programme Amen social"
     definition_period = MONTH
 
-    def formula_2020(menage, period, parameters):
+    def formula_2020_05_25(menage, period, parameters):
         amen_social = parameters(period).prestations.non_contributives.amen_social
         supplements = amen_social.supplements
         eligible = menage("transfert_monetaire_permanent_eligible", period)

@@ -392,7 +392,8 @@ class contribution_frais_creche(Variable):
     label = "Contribution aux frais de crêche"
     definition_period = YEAR
 
-    def formula(menage, period, parameters):
+    # Les paramètres de la prise en charge commencent au 1er octobre 1994.
+    def formula_1994_10_01(menage, period, parameters):
         month = period.last_month
         smig48 = parameters(
             period.start

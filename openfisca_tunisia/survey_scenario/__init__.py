@@ -1,7 +1,7 @@
 import os
 from openfisca_tunisia import CountryTaxBenefitSystem as TunisiaTaxBenefitSystem
 
-from openfisca_survey_manager.scenarios import AbstractSurveyScenario
+from openfisca_policy.scenarios import AbstractSurveyScenario
 
 survey_variables_filepath = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "data.py"

@@ -87,7 +87,7 @@ class revenu_assimile_salaire_apres_abattements(Variable):
         )
         return revenu_assimile_salaire_apres_abattements
 
-    def formula(foyer_fiscal, period, parameters):
+    def formula_2004(foyer_fiscal, period, parameters):
         revenu_assimile_salaire = foyer_fiscal("revenu_assimile_salaire", period=period)
         smig = foyer_fiscal("smig", period=period)
         tspr = parameters(period.start).impot_revenu.tspr
@@ -101,6 +101,16 @@ class revenu_assimile_salaire_apres_abattements(Variable):
             0,
         )
         return revenu_assimile_salaire_apres_abattements
+
+    def formula(foyer_fiscal, period, parameters):
+        # Avant les revenus de 2004, pas de déduction supplémentaire pour les salariés payés au
+        # salaire minimum (loi n° 2004-90, article 49).
+        revenu_assimile_salaire = foyer_fiscal("revenu_assimile_salaire", period=period)
+        tspr = parameters(period.start).impot_revenu.tspr
+        abattement_frais_professionnels = min_(
+            revenu_assimile_salaire * tspr.abat_sal, tspr.max_abat_sal
+        )
+        return max_(revenu_assimile_salaire - abattement_frais_professionnels, 0)
 
 
 class revenu_assimile_pension_apres_abattements(Variable):
