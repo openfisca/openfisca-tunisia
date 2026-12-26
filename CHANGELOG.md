@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.11 - [#596](https://github.com/openfisca/openfisca-tunisia/pull/596)
+
+* Amélioration technique (documentation).
+* Périodes concernées : aucune valeur changée.
+* Zones impactées : `parameters/impot_societes/taux/{droit_commun,banques_assurances,secteurs_35}.yaml`.
+* Détails :
+  - Loi n° 2024-48, article 37 : pages corrigées (3430 à 3432 et non 3429-3431) ; taux de 40 % des banques et assurances désormais lu au Journal officiel (p. 3431, effet p. 3432).
+  - Loi n° 2018-56 : pages des articles 14 (p. 4528-4529) et 18 (p. 4531) ajoutées.
+
 ### 0.201.10 - [#595](https://github.com/openfisca/openfisca-tunisia/pull/595)
 
 * Évolution du système socio-fiscal.
