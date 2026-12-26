@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.201.19 - [#604](https://github.com/openfisca/openfisca-tunisia/pull/604)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/fonction_publique/**/indemnite_specifique_mensuelle.yaml` (220 fichiers).
+* Détails :
+  - Les 220 indemnités spécifiques mensuelles à 0 « nominal » (aucune indemnité définie dans le régime indiciaire du corps) sont marquées indécidables : note datée à la racine de chaque fichier, sans référence inventée. Une indemnité propre au corps peut relever d'un décret séparé, non recherché. Aucune formule du modèle ne lit ces paramètres.
+
 ### 0.201.18 - [#603](https://github.com/openfisca/openfisca-tunisia/pull/603)
 
 * Correction de paramètres.
