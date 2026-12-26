@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.13 - [#598](https://github.com/openfisca/openfisca-tunisia/pull/598)
+
+* Correction d'un crash.
+* Périodes concernées : avant 2004 (IRPP), 1990-1994 (frais de crèche), du 01/01 au 24/05/2020 (Amen social).
+* Zones impactées : `variables/prelevements_obligatoires/impot_revenu/`, `variables/prestations/`, `survey_scenario/`, `tests/test_years.py`.
+* Détails :
+  - Nouveau test `tests/test_years.py` (gabarit du socle public-policy-guides, `docs/conventions/tests-modeles.md`) : chaque variable à formule calcule pour chaque année d'enquête et de cas type (1997, 2010, 2015, 2021, 2024, 2026) et chaque régime de sécurité sociale.
+  - IRPP : la chaîne de l'impôt plantait pour toute année antérieure à 2004 (paramètre `abattement_pour_salaire_minimum`, institué par la loi n° 2004-90, absent) ; avant 2004, la déduction supplémentaire au salaire minimum n'est plus appliquée.
+  - Frais de crèche : formule datée du 1er octobre 1994, date de ses paramètres (plantait de 1990 à 1994).
+  - Amen social : formules datées du 25 mai 2020, date de leurs paramètres (plantaient de janvier à mai 2020).
+  - `survey_scenario` : `AbstractSurveyScenario` importé d'openfisca-policy (openfisca-survey-manager est abandonné ; ni l'un ni l'autre n'est une dépendance déclarée).
+
 ### 0.201.12 - [#597](https://github.com/openfisca/openfisca-tunisia/pull/597)
 
 * Évolution du système socio-fiscal.

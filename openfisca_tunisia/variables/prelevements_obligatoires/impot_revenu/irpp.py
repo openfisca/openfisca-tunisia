@@ -921,6 +921,8 @@ def calcule_base_imposable(
         tspr.abat_sal * revenu_assimile_salaire, tspr.max_abat_sal / 12
     )
 
+    # Déduction supplémentaire au salaire minimum : à partir des revenus de 2004 (loi n° 2004-90, article 49).
+    abattement_smig = tspr.abattement_pour_salaire_minimum if period.start.year >= 2004 else 0
     if period.start.year >= 2011:
         revenu_assimile_salaire_apres_abattement = max_(
             revenu_assimile_salaire
@@ -936,7 +938,7 @@ def calcule_base_imposable(
         revenu_assimile_salaire_apres_abattement = max_(
             revenu_assimile_salaire
             - abattement_frais_professionnels
-            - smig * tspr.abattement_pour_salaire_minimum,
+            - smig * abattement_smig,
             0,
         )
 
