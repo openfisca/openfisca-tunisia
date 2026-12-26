@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.17 - [#602](https://github.com/openfisca/openfisca-tunisia/pull/602)
+
+* Correction de paramètres.
+* Zones impactées : `parameters/fonction_publique/agents_affaires_culturelles/`, `parameters/fonction_publique/animateurs_culturels/`, `parameters/fonction_publique/surveillants_generaux_education/` (`indemnite_specifique_mensuelle`).
+* Détails :
+  - Corps des agents du ministère des affaires culturelles : décret gouvernemental n° 2019-433 du 10 mai 2019 (JORT n° 41 du 21 mai 2019, p. 1518, article 3), indemnité de gestion des affaires culturelles ; les montants de 2019, 2020 et 2021 remplacent le 0,0 du 21 mai 2019 et prennent effet aux 1er janvier 2019, 2020 et 2021 (clause d'effet du tableau). Les montants de 2022 étaient déjà justes.
+  - Animateurs culturels : décret n° 2012-3084 du 3 décembre 2012 (JORT n° 98 du 11 décembre 2012, p. 3216, article 3), indemnité de sujétions pédagogiques : 682, 607, 588, 538 et 424,5 DT remplacent le 0,0 du 11 décembre 2012 (date de publication, le texte n'a pas de clause d'effet).
+  - Surveillants généraux de l'éducation : décret n° 2013-2524 du 10 juin 2013 (JORT n° 51 du 25 juin 2013, p. 1983, article 3), indemnité de sujétions pédagogiques : 717, 642, 633, 623 et 573 DT à compter du 25 juin 2013 (date de publication) ; remplace le 0,0 (grades en chef) ou l'absence de valeur (autres grades) avant le 6 mai 2014.
+
 ### 0.201.16 - [#601](https://github.com/openfisca/openfisca-tunisia/pull/601)
 
 * Amélioration technique (métadonnées seulement, aucune valeur modifiée).
