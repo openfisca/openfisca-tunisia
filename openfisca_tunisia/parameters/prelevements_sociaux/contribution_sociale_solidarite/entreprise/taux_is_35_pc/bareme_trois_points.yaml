@@ -1,0 +1,23 @@
+description: Barème de la contribution sociale de solidarité des entreprises et fonds visés aux premier, deuxième et quatrième tirets du paragraphe 3 du quatrième paragraphe du paragraphe I de l'article 49 du code de l'IRPP et de l'IS, soumis à l'impôt sur les sociétés au taux de 35% (majoration de trois points au lieu de deux)
+brackets:
+- rate:
+    2019-01-01:
+      value: 0.03
+    2022-01-01:
+      value: 0.04
+  threshold:
+    2019-01-01:
+      value: 0
+metadata:
+  label_ar: جدول المساهمة الاجتماعية التضامنية لبعض المؤسسات والصناديق الخاضعة للضريبة على الشركات بنسبة 35%
+  rate_unit: /1
+  threshold_unit: currency
+  reference:
+    2019-01-01:
+    - title: "Loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020, article 39 §2 (paragraphe 5 ajouté à l'article 53 de la loi n° 2017-66)"
+      href: https://www.pist.tn/jort/2019/2019F/Jo1042019.pdf
+      note: "JORT n° 104 du 27 décembre 2019, p. 4435 : « l'impôt sur les sociétés dû au taux de 35% majoré de 3 points » pour les entreprises et fonds des premier, deuxième et quatrième tirets (minimum 300 dinars) ; les autres sociétés au taux de 35% restent à deux points (voir `bareme`). Le paragraphe s'applique aux bénéfices dont le délai de déclaration intervient en 2020, 2021 et 2022, soit les bénéfices de 2019, 2020 et 2021 ; date retenue : 1er janvier 2019, comme `bareme`."
+    2022-01-01:
+    - title: "Décret-loi n° 2022-79 du 22 décembre 2022 portant loi de finances pour l'année 2023, article 22 §1 (paragraphe 6 ajouté à l'article 53 de la loi n° 2017-66)"
+      href: https://www.pist.tn/jort/2022/2022F/Jo1412022.pdf
+      note: "JORT n° 141 du 23 décembre 2022, p. 3559 : pour toutes les sociétés au taux de 35%, majoration de 4 points, sans distinction (minimum 500 dinars) ; bénéfices dont le délai de déclaration intervient en 2023, 2024 et 2025."
