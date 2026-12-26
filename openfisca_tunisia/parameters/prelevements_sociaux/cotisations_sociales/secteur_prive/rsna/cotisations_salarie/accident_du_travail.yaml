@@ -6,7 +6,7 @@ brackets:
   rate:
     1995-01-01:
       value: 0.0025
-    1997-02-04:
+    1996-10-01:
       value: 0.002778
 metadata:
   label_ar: حوادث الشغل والأمراض المهنية
@@ -17,10 +17,10 @@ metadata:
     - title: "Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles, article 2"
       href: "https://www.pist.tn/jort/1995/1995F/Jo03095.pdf"
       note: "JORT n° 30 du 14 avril 1995, p. 690-693. Le décret entre en vigueur « à compter du 1er janvier 1995 » (article 28 ; édition arabe, p. 693 : « بداية من أول جانفي 1995 »), et non à sa date de signature. Opère le transfert d'un point des cotisations du régime général vers le régime de réparation des accidents du travail. Attention : ce point transféré n'est pas la cotisation d'accidents du travail elle-même, qui est patronale et varie de 0,50 % à 5 % selon dix-huit classes d'activité. Ce paramètre décrit le transfert, non le tarif. Édition arabe : https://www.pist.tn/jort/1995/1995A/Ja03095.pdf"
-    1997-02-04:
+    1996-10-01:
     - title: "Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)"
       href: "https://www.pist.tn/jort/1997/1997F/Jo01097.pdf"
-      note: "JORT n° 10, p. 155. L'article 41 (nouveau) porte le taux global des régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l'employeur et 5 % à la charge du travailleur. La loi n'énonce pas de date d'effet pour ce taux : la seule date qu'elle fixe, le 1er octobre 1996, porte sur la réduction conventionnelle de deux points du paragraphe 2. La date retenue ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf"
+      note: "JORT n° 10, p. 155. L'article 41 (nouveau) porte le taux global des régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l'employeur et 5 % à la charge du travailleur. La loi n'énonce pas de date d'effet pour ce taux : la seule date qu'elle fixe, le 1er octobre 1996, porte sur la réduction conventionnelle de deux points du paragraphe 2. La date retenue ici est le 1er octobre 1996, date inférée : l'article 2 de la loi applique à cette date la réduction de deux points du taux prévu à l'article 41 (nouveau), ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette date (Rétrospective financière 1990-2004, p. 8). Décision du 26/12/2026. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf"
 documentation: |
   Le décret n° 95-538 (article 2) transfère « un point » des cotisations du régime général
   (taux global de la loi n° 60-30) au régime de réparation des accidents du travail, sans le
@@ -36,5 +36,4 @@ documentation: |
   numérisé, sans version en ligne connue). La caisse y imprime pour la branche accidents du
   travail 0,75 / 0,25 du 1er janvier 1995 au 30 septembre 1996, puis 0,7222 / 0,2778 à partir
   du 1er octobre 1996 : elle partage elle aussi le point selon la clé du taux global en
-  vigueur. Le palier de 1997 suit la convention de date du modèle (publication de la loi n°
-  97-4).
+  vigueur. Le modèle retient la même date (date inférée, décision du 26/12/2026).
