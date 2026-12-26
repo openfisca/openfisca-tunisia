@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.14 - [#599](https://github.com/openfisca/openfisca-tunisia/pull/599)
+
+* Amélioration technique (métadonnées seulement, aucune valeur modifiée).
+* Zones impactées : `parameters/marche_travail/conventions_collectives/textile/salaire_base/agents_payes_au_mois/`.
+* Détails :
+  - 260 paramètres de la grille textile (agents payés au mois) reçoivent la référence déjà citée par leur fichier : avenant n° 8 à la convention collective nationale du textile (JORT n° 97 du 29 novembre 2002, grilles des 1er mai 2002, 2003 et 2004), proposée par `ppg-explorer fix --tier B` du socle public-policy-guides.
+  - Sondage préalable contre le texte : 54 cas sur 54 justes. Les notes propres à une case (échelon 18 illisible) ne sont pas recopiées.
+
 ### 0.201.13 - [#598](https://github.com/openfisca/openfisca-tunisia/pull/598)
 
 * Correction d'un crash.
