@@ -1,12 +1,15 @@
 description: Indemnité spécifique mensuelle du grade « agent technique » du corps « Corps technique commun des administrations publiques »
 metadata:
+  notes:
+    '1999-04-23':
+    - note: "Indécidable (D) : série 1999-2019 non reconstituée. Le montant lu (193,750 D, décret n° 99-823, JORT n° 33 du 23 avril 1999, p. 620) est celui de l'indemnité d'étude de projets et de contrôle d'exécution de projets ; il tient ici jusqu'à la valeur suivante, celle du 2020-01-10 (décret n° 2019-1241, JORT n° 3 du 10 janvier 2020, p. 193). Les majorations intermédiaires 2000-2012 (décrets n° 2000-1206, 2001-1558, 2003-1566, 2004-1537, 2005-3136, 2006-2180, 2007-1674, 2008-4052, 2009-2093, 2010-1979 et 2012-2958) sont globales par catégorie et n'ont pas été converties en montants par grade : le montant réel entre 2000 et 2019 est donc sous-estimé. Le 0 précédent était faux ; le décret n° 99-823 (art. 2-3) fixe bien cette indemnité dès 1999 (tier C lot 8, 27/12/2026)."
   label_ar: المنحة الخصوصية الشهرية لرتبة عون تقني (السلك الفني المشترك للإدارات العمومية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -18,6 +21,10 @@ echelon_1:
     short_label: Échelon 1
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -28,7 +35,7 @@ echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -40,6 +47,10 @@ echelon_2:
     short_label: Échelon 2
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -50,7 +61,7 @@ echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -62,6 +73,10 @@ echelon_3:
     short_label: Échelon 3
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -72,7 +87,7 @@ echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -84,6 +99,10 @@ echelon_4:
     short_label: Échelon 4
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -94,7 +113,7 @@ echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -106,6 +125,10 @@ echelon_5:
     short_label: Échelon 5
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -116,7 +139,7 @@ echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -128,6 +151,10 @@ echelon_6:
     short_label: Échelon 6
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -138,7 +165,7 @@ echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -150,6 +177,10 @@ echelon_7:
     short_label: Échelon 7
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -160,7 +191,7 @@ echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -172,6 +203,10 @@ echelon_8:
     short_label: Échelon 8
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -182,7 +217,7 @@ echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -194,6 +229,10 @@ echelon_9:
     short_label: Échelon 9
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -204,7 +243,7 @@ echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -216,6 +255,10 @@ echelon_10:
     short_label: Échelon 10
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -226,7 +269,7 @@ echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -238,6 +281,10 @@ echelon_11:
     short_label: Échelon 11
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -248,7 +295,7 @@ echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -260,6 +307,10 @@ echelon_12:
     short_label: Échelon 12
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -270,7 +321,7 @@ echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -282,6 +333,10 @@ echelon_13:
     short_label: Échelon 13
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -292,7 +347,7 @@ echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -304,6 +359,10 @@ echelon_14:
     short_label: Échelon 14
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -314,7 +373,7 @@ echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -326,6 +385,10 @@ echelon_15:
     short_label: Échelon 15
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -336,7 +399,7 @@ echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -348,6 +411,10 @@ echelon_16:
     short_label: Échelon 16
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -358,7 +425,7 @@ echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -370,6 +437,10 @@ echelon_17:
     short_label: Échelon 17
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -380,7 +451,7 @@ echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -392,6 +463,10 @@ echelon_18:
     short_label: Échelon 18
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -402,7 +477,7 @@ echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -414,6 +489,10 @@ echelon_19:
     short_label: Échelon 19
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -424,7 +503,7 @@ echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -436,6 +515,10 @@ echelon_20:
     short_label: Échelon 20
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -446,7 +529,7 @@ echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -458,6 +541,10 @@ echelon_21:
     short_label: Échelon 21
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -468,7 +555,7 @@ echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -480,6 +567,10 @@ echelon_22:
     short_label: Échelon 22
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -490,7 +581,7 @@ echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -502,6 +593,10 @@ echelon_23:
     short_label: Échelon 23
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -512,7 +607,7 @@ echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -524,6 +619,10 @@ echelon_24:
     short_label: Échelon 24
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
@@ -534,7 +633,7 @@ echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 du grade « agent technique » du corps « Corps technique commun des administrations publiques »
   values:
     '1999-04-23':
-      value: 0.0
+      value: 193.75
     '2020-01-10':
       value: 649.5
     '2020-08-01':
@@ -546,6 +645,10 @@ echelon_25:
     short_label: Échelon 25
     unit: currency
     reference:
+      '1999-04-23':
+      - title: "Décret n° 99-823 du 12 avril 1999 fixant le régime de rémunération du personnel du corps technique commun des administrations publiques, article 3"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo03399.pdf"
+        note: "JORT n° 33 du 23 avril 1999, p. 620 (article 3, tableau) : indemnité d'étude de projets et de contrôle d'exécution de projets, 193,750 D par mois pour le grade de agent technique, lu le 27/12/2026 (texte de la page décodé, vérifié sur le pied de page). Date retenue : publication au JORT (23 avril 1999) ; clause d'effet non relevée. Le montant est celui du décret n° 99-823, après la majoration du décret n° 98-1294 du 15 juin 1998."
       '2020-01-10':
         title: Décret 2019-1241
       '2020-08-01':
