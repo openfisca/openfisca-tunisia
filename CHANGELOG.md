@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.28 - [#613](https://github.com/openfisca/openfisca-tunisia/pull/613)
+
+* Correction de paramètres.
+* Zones impactées : `parameters/fiscalite_indirecte/accises/{alcool,cosmetiques,autres,tabac,cafe_the,boissons}/**`, `parameters/impot_revenu/bic/forf/bareme.yaml`.
+* Détails :
+  - Accises (listes de produits et taux, loi n° 2017-66, art. 45 et 67 § 1 ; loi n° 2020-46, art. 22 et 42 § 1) : `vape_recharge` quitte la liste à 135 % et entre à 10 % au 1er janvier 2021 (Ex 38.24) ; `maassel_chicha` quitte la liste à 10 % pour 2018-2020, passe à 135 % du 1er janvier 2018 au 31 décembre 2020, puis à 10 % au 1er janvier 2021 (Ex 24.03) ; `confiture_et_compote_de_fruits` retirée de la liste à 10 % (absente du tableau, donc sans taux d'accise) ; alcool, cosmétiques, taux à 25 % et à 135 % : date du 1er janvier 2024 ramenée au 1er janvier 2018. Notes corrigées (JORT n° 128 du 25 et non du 28 décembre 2020 ; la loi de finances 2021 touche aussi Ex 24.03 et Ex 38.24).
+  - Forfait BIC (`bareme`) : barème de la loi n° 92-122, art. 101 (JORT n° 88 du 31 décembre 1992, p. 1676) à partir du 1er janvier 1993 (dix tranches, 15 à 700 D, doublon à 18 000 supprimé) ; première tranche à 25 D au 1er janvier 2006 (loi n° 2005-106, art. 44, p. 3601, et art. 62), seule tranche modifiée. Valeurs de 1990-1992 inchangées, annexe II d'origine non lue (note D). Aucune variable ne lit ce barème : test Python sur les paramètres.
+
 ### 0.201.27 - [#612](https://github.com/openfisca/openfisca-tunisia/pull/612)
 
 * Amélioration technique (métadonnées), aucune valeur changée.

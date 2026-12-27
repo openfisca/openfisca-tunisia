@@ -6,19 +6,37 @@ values:
     - autres_produits_sucres_non_indiques_ailleurs
     - bonbon
     - chocolat
-    - confiture_et_compote_de_fruits
+    - halkoum
+    - halwa_chamia
+    - shwing_gum
+  '2021-01-01':
+    value:
+    - autres_produits_sucres
+    - autres_produits_sucres_non_indiques_ailleurs
+    - bonbon
+    - chocolat
     - halkoum
     - halwa_chamia
     - maassel_chicha
     - shwing_gum
+    - vape_recharge
 metadata:
   notes:
     2018-01-01:
-    - note: "Écart au texte : confiture_et_compote_de_fruits et maassel_chicha ne figurent pas au taux de 10 % du tableau de la loi de finances pour 2018, art. 45 (p. 4282-4283) ; maassel_chicha relève de 24.03 à 135 %. Valeurs conservées, correction non faite car elle change la liste de produits taxés (tier C, 27/12/2026)."
+    - note: "Correction du 28/12/2026 : confiture_et_compote_de_fruits (20.07) retirée de la liste. Elle ne figure pas au tableau de la loi de finances pour 2018 (lu en entier, pp. 4282-4284), ni dans les lois de finances 2019 à 2024 : elle n'est plus un produit à accise. Elle ne figure dans aucune autre liste du modèle, donc elle est sans taux d'accise (voulu). maassel_chicha (tabac à narguilé) retiré de cette liste pour 2018-2020 : il relevait de 24.03 à 135 % (liste taux_135pct)."
+    2021-01-01:
+    - note: "Datation : application au 1er janvier 2021 (article 42 § 1). Ex 24.03 « Maassil et jirak » passe de 135 % à 10 % (article 22 § 1) ; les recharges de cigarettes électroniques (Ex 38.24) sont ajoutées à 10 % (article 22 § 2), alors qu'aucune liste ne les taxait avant 2021 (position absente du tableau de 2018, lu en entier). La date de publication au JORT (n° 128 du 25 décembre 2020) est une date de référence, non la date d'effet. Aucune modification des LF 2022 à 2024 pour ces positions (lecture du 28/12/2026)."
   reference:
     2018-01-01:
-    - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour 2018, article 45 (tableau annexé à la loi n° 88-62 du 2 juin 1988 sur le droit de consommation, remplacé)"
+    - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour 2018, article 45 (tableau annexé à la loi n° 88-62 du 2 juin 1988 sur le droit de consommation, remplacé) ; article 67 § 1 (application au 1er janvier 2018)"
       href: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
-      note: "JORT n° 101 du 19 décembre 2017, p. 4282. Page lue le 27/12/2026 (tier C) : 10 % pour 17.04 (sucreries), Ex 18.06 (chocolat), 19.05 (biscuiterie, pâtisserie), 21.05 (glaces). Écart : confiture_et_compote_de_fruits (20.07) n'est pas au tableau à 10 % ; maassel_chicha (tabac à narguilé) relève de 24.03 à 135 %, non de 10 %. Valeurs inchangées : correction à arbitrer (retirer ces deux produits de la liste, ou les sourcer autrement). Les sept autres produits (sucreries, chocolat, bonbons, halkoum, halwa) sont cohérents avec 17.04 et Ex 18.06."
+      note: "JORT n° 101 du 19 décembre 2017, p. 4282 (application : p. 4292). Page lue le 27/12/2026 (tier C) : 10 % pour 17.04 (sucreries), Ex 18.06 (chocolat, hors 180610 et 180620), 19.05 (biscuiterie, pâtisserie ; supprimée par la loi n° 2018-56, art. 69 § 2, non modélisée), 21.05 (glaces ; liste cafe_the). Les sept produits de la liste se rattachent à 17.04 et Ex 18.06 ; l'attribution produit-position est une lecture du libellé (« probable » pour la plupart). Aucune modification de ces positions en 2019-2024 (lecture du 28/12/2026)."
+    2021-01-01:
+    - title: "Loi n° 2020-46 du 23 décembre 2020, portant loi de finances pour 2021, article 22 (tableau annexé à la loi n° 88-62) ; article 42 § 1 (application au 1er janvier 2021)"
+      href: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
+      note: "JORT n° 128 du 25 décembre 2020, p. 3131 (article 22 : § 1 « Maassil et jirak », Ex 24.03, 10 % ; tabac chauffé, 50 % ; § 2 recharges de cigarettes électroniques, Ex 38.24, 10 %) ; p. 3138 (article 42 § 1 : application au 1er janvier 2021). Lu le 28/12/2026."
+  official_journal_date:
+    2018-01-01: "2017-12-19"
+    2021-01-01: "2020-12-25"
   label_ar: منتجات أخرى خاضعة للمعلوم على الاستهلاك بنسبة 10%
   unit: list
