@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.27 - [#612](https://github.com/openfisca/openfisca-tunisia/pull/612)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/fonction_publique/{enseignants_ecoles_primaires,surveillance_etablissements_socio_educatifs,cadres_des_metiers_du_sport,agents_bibliotheques_documentation}/*/indemnite_specifique_mensuelle.yaml`.
+* Détails :
+  - Notes « Indécidable (D) » datées sur les 0 de début de série que les textes contredisent, sans référence inventée ni valeur changée (31 fichiers) :
+    - instituteurs (6 août 1999) : l'indemnité de sujétions pédagogiques est servie depuis 1982 ;
+    - surveillants socio-éducatifs (26 mai 2000) : indemnité de sujétions pédagogiques depuis le décret n° 85-707, régime étendu par le décret n° 2002-329 ;
+    - cadres des métiers du sport (13 mai 2008, hors grades « manager » déjà notés) : indemnité des corps d'origine servie avant le décret n° 2009-2972 ;
+    - agents des bibliothèques (17 décembre 1999) : le décret gouvernemental n° 2019-436 vise l'indemnité de gestion et d'exécution et dit l'indemnité « majorée » (article 5, p. 1534).
+  - Les montants de ces périodes restent à reconstituer à partir du JORT.
+
 ### 0.201.26 - [#611](https://github.com/openfisca/openfisca-tunisia/pull/611)
 
 * Correction de paramètres et amélioration technique (métadonnées).
