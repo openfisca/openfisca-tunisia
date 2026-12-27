@@ -1,11 +1,27 @@
 description: Autres produits soumis aux accises soumis au taux d'accise de 135%
 values:
-  '2024-01-01':
+  '2018-01-01':
     value:
-    - vape_recharge
+    - maassel_chicha
+  '2021-01-01':
+    value: []
 metadata:
   notes:
-    2024-01-01:
-    - note: "Indécidable (D) : aucun texte trouvé pour le liquide de vapotage à 135 % en 2024. Recherches du 27/12/2026 : catalogue JORT (fr/ar, « droit de consommation cigarette électronique ») ; LF 2024 (Jo1442023, fr : « 135 », « cigarette », « droit de consommation » : rien) ; LF 2023 (Jo1412022 : rien) ; tableau de 2018 : 135 % seulement pour 24.02 et 24.03. Pistes : loi 2019-78 (LF 2020), loi 2021-53 (LF 2022), classement douanier (tier C)."
+    2018-01-01:
+    - note: "Correction du 28/12/2026 : maassel_chicha (tabac à narguilé) relève de 24.03 à 135 % du 1er janvier 2018 au 31 décembre 2020. vape_recharge, listée ici depuis 2024 sans texte, en est retirée : les recharges de cigarettes électroniques (Ex 38.24) ne sont taxées qu'à 10 % à partir du 1er janvier 2021 (liste taux_10pct) et ne l'étaient par aucune liste avant. Les cigarettes et autres tabacs (24.02, 24.03) sont à 135 % dans la liste tabac."
+    2021-01-01:
+    - note: "La liste est vide : maassel_chicha passe à 10 % (loi n° 2020-46, art. 22 § 1) ; le tabac chauffé à 50 % n'est pas modélisé."
+  reference:
+    2018-01-01:
+    - title: "Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour 2018, article 45 (tableau annexé à la loi n° 88-62 du 2 juin 1988 sur le droit de consommation, remplacé) ; article 67 § 1 (application au 1er janvier 2018)"
+      href: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+      note: "JORT n° 101 du 19 décembre 2017, p. 4283 (application : p. 4292). Ex 24.03 (autres tabacs et succédanés de tabac fabriqués) à 135 % ; rattachement du maassel à 24.03 par lecture du libellé (probable). Lu le 28/12/2026."
+    2021-01-01:
+    - title: "Loi n° 2020-46 du 23 décembre 2020, portant loi de finances pour 2021, article 22 (tableau annexé à la loi n° 88-62) ; article 42 § 1 (application au 1er janvier 2021)"
+      href: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
+      note: "JORT n° 128 du 25 décembre 2020, p. 3131 (article 22 § 1) : « Maassil et jirak » (Ex 24.03) à 10 % ; p. 3138 (article 42 § 1). Lu le 28/12/2026."
+  official_journal_date:
+    2018-01-01: "2017-12-19"
+    2021-01-01: "2020-12-25"
   label_ar: منتجات أخرى خاضعة للمعلوم على الاستهلاك بنسبة 135%
   unit: list

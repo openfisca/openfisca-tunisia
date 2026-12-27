@@ -3,112 +3,170 @@ brackets:
 - threshold:
     1990-01-01:
       value: 0
+    1993-01-01:
+      value: 0
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 25
+    1993-01-01:
+      value: 15
+    2006-01-01:
       value: 25
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 3000
+    1993-01-01:
+      value: 3000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 45
+    1993-01-01:
       value: 45
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 6000
+    1993-01-01:
+      value: 6000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 75
+    1993-01-01:
       value: 75
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 9000
+    1993-01-01:
+      value: 9000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 120
+    1993-01-01:
       value: 120
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 12000
+    1993-01-01:
+      value: 12000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 180
+    1993-01-01:
       value: 180
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 18000
+    1993-01-01:
+      value: 15000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
+      value: 260
+    1993-01-01:
       value: 260
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
       value: 18000
+    1993-01-01:
+      value: 18000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
       value: 260
+    1993-01-01:
+      value: 360
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
+      value: 21000
+    1993-01-01:
       value: 21000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
       value: 360
+    1993-01-01:
+      value: 460
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
+      value: 24000
+    1993-01-01:
       value: 24000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
       value: 360
+    1993-01-01:
+      value: 580
     2011-01-01:
       value: null
 - threshold:
     1990-01-01:
+      value: 27000
+    1993-01-01:
       value: 27000
     2011-01-01:
       value: null
   amount:
     1990-01-01:
       value: 360
+    1993-01-01:
+      value: 700
     2011-01-01:
       value: null
 metadata:
   reference:
+    1993-01-01:
+    - title: "Loi n° 92-122 du 29 décembre 1992, portant loi de finances pour 1993, article 101 (annexe II du code de l'IRPP et de l'IS : tarif de l'impôt forfaitaire)"
+      href: https://www.pist.tn/jort/1992/1992F/Jo08892.pdf
+      note: "JORT n° 88 du 31 décembre 1992, p. 1676 (fascicule scanné, lu à l'OCR 300 dpi). Chiffre d'affaires de 0 à 3 000 D : 15 D ; 3 000 à 6 000 : 45 ; 6 000 à 9 000 : 75 ; 9 000 à 12 000 : 120 ; 12 000 à 15 000 : 180 ; 15 000 à 18 000 : 260 ; 18 000 à 21 000 : 360 ; 21 000 à 24 000 : 460 ; 24 000 à 27 000 : 580 ; 27 000 à 30 000 : 700. Aucune clause d'effet propre trouvée : application au 1er janvier 1993 (règle des lois de finances), non lue dans le texte. Les plafonds du régime (art. 102, rectificatif JORT n° 33 du 4 mai 1993, p. 579 : 20 000 D pour les services, 30 000 D pour la production et l'achat-revente) ne sont pas portés par un paramètre."
+    2006-01-01:
+    - title: "Loi n° 2005-106 du 19 décembre 2005, portant loi de finances pour 2006, article 44 (relève l'impôt de la tranche 0 à 3 000 D de l'annexe II) ; article 62 (application au 1er janvier 2006)"
+      href: https://www.pist.tn/jort/2005/2005F/Jo1012005.pdf
+      note: "JORT n° 101 du 20 décembre 2005, p. 3601 (article 44) et p. 3603 (article 62, application à compter du 1er janvier 2006). Seule la tranche du chiffre d'affaires de 0 à 3 000 D change : 15 D devient 25 D ; les neuf autres montants sont inchangés (page relue le 28/12/2026). La page 3602 citée auparavant porte d'autres articles : l'article 44 est à la page 3601."
     2011-01-01:
     - title: "Loi n° 2010-58 du 17 décembre 2010, portant loi de finances pour 2011, article 37-2 (abroge l'annexe II)"
       href: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
       note: "JORT n° 102 du 17 décembre 2010, p. 3473. Page lue le 27/12/2026 : annexe II abrogée au 1er janvier 2011 ; tarif remplacé par 2 % ou 2,5 % du chiffre d'affaires. Valeur null."
+  official_journal_date:
+    1993-01-01: "1992-12-31"
+    2006-01-01: "2005-12-20"
+    2011-01-01: "2010-12-17"
   notes:
     1990-01-01:
-    - note: "Écart au texte, non corrigé (D) : aucune référence ne couvre 1990 ; la première tranche passe à 25 dinars (tranche de 0 à 3 000 D) à partir de 2006 (loi n° 2005-106 du 19/12/2005, art. 44, JORT n° 101 du 20/12/2005, p. 3602, lue le 27/12/2026) ; avant, 15 dinars selon le guide (art. 101 de la loi de finances pour 1993, fascicule scanné non relu). La valeur de 25 D est donc fausse de 1990 à 2005, mais le barème antérieur n'a pas été relu : ni les autres tranches ni leurs dates ne sont reconstruites au-delà de 360 D. Seuils dupliqués : 18 000 D figure deux fois (260 D) ; le guide donne 360 D à 21 000 D puis 460, 580 et 700 D de 24 000 à 30 000 D, que le modèle plafonne à 360 D jusqu'à 27 000 D. L'annexe II est abrogée au 1er janvier 2011 (valeur null). Tier C, 27/12/2026."
+    - note: "Indécidable (D), 28/12/2026 : 1990-1992 : annexe II d'origine non lue. Les valeurs de 1990 sont celles du modèle avant correction, sans référence ; elles sont contredites par l'annexe II de 1993 (première tranche 15 D et non 25 D ; seuil 18 000 D dupliqué), et la date de début 1990 n'est pas justifiée. À reconstituer d'après le texte d'origine (JORT à rechercher)."
+    1993-01-01:
+    - note: "Datation : revenus de l'année (impôt forfaitaire annuel) ; date d'effet 1er janvier 1993 par la règle des lois de finances, sans clause d'effet lue."
+    2006-01-01:
+    - note: "Datation : revenus de 2006 ; article 62 de la loi n° 2005-106 (application au 1er janvier 2006)."
   label_ar: شرائح الضريبة على الدخل
   amount_unit: currency
   threshold_unit: currency
