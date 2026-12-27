@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.30 - [#615](https://github.com/openfisca/openfisca-tunisia/pull/615)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de corps de la fonction publique, lectures du JORT du 27/12/2026).
+* Zones impactées : `parameters/fonction_publique/{enseignants_technologues,personnels_de_l_inspection_pedagogique,professeur_hors_classe_jeunesse_sports,greffes_juridictions_ordre_judiciaire,medical_hospitalo_sanitaire,controleurs_reglements_municipaux,pharmaciens_hospitalo_universitaires,medecins_veterinaires_hospitalo_universitaires,surveillance_etablissements_socio_educatifs,corps_administratif_commun}/**/indemnite_specifique_mensuelle.yaml`.
+* Détails :
+  - Enseignants technologues (décret n° 93-316, JORT n° 11 du 9 février 1993, p. 214) : 150 / 305 / 415 D (technologue, maître, professeur) ajoutés au 9 février 1993 ; le 0 du 29 février 2000 est gardé (décret n° 2000-251 non lu), note D mise à jour.
+  - Inspection pédagogique (décret n° 2001-2352, JORT n° 81 du 9 octobre 2001, p. 3524, effet 1er octobre 2001) : le 0 du 9 octobre 2001 est remplacé par 969 (inspecteur général), 795 (trois inspecteurs principaux), 670 D (deux inspecteurs) au 1er octobre 2001. L'indemnité de sujétions spéciales (décret n° 2001-2351) est une autre indemnité, non modélisée.
+  - Professeurs hors classe de la jeunesse et des sports (décret n° 2000-2491, JORT n° 90 du 10 novembre 2000, p. 2840) : le 0 du 10 novembre 2000 est remplacé par 570 (principal) / 451 D au 15 septembre 2000 (effet du décret n° 2000-2490, art. 14 ; le décret n° 2000-2491 n'a pas de clause d'effet).
+  - Greffes des juridictions judiciaires (décret n° 2000-2452, JORT n° 86 du 27 octobre 2000, p. 2582) : le 0 du 6 août 1999 est remplacé par 444,5 (administrateur général) / 424,5 D (administrateur en chef) au 26 juillet 1999.
+  - Médecin spécialiste major (décret n° 2011-1093, JORT n° 59 du 9 août 2011, p. 1452) : 2 503 D redaté du 3 août au 1er janvier 2011 (art. 3) ; référence posée sur le 0 de 1999 (décret n° 99-2266, grade inexistant).
+  - Surveillants des établissements socio-éducatifs : majoration du décret n° 2019-209 (JORT n° 20 du 8 mars 2019, p. 733) redatée du 1er avril au 1er mars 2019.
+  - Notes D mises à jour sans changement de valeur : pharmaciens et vétérinaires hospitalo-universitaires (décrets n° 81-979, 83-1217 : indemnité de non-clientèle, montant non établi), inspecteur des règlements municipaux (décret n° 2004-1327, 0 probablement juste), corps administratif commun (décret n° 2019-209 lu, sans total), surveillants (décret n° 2016-44).
+
 ### 0.201.29 - [#614](https://github.com/openfisca/openfisca-tunisia/pull/614)
 
 * Correction de paramètres et de formule (régime des salariés agricoles, RSA).

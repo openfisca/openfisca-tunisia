@@ -2,12 +2,14 @@ description: Indemnité spécifique mensuelle des technologues du corps des ense
 metadata:
   notes:
     '2000-02-29':
-    - note: "Indécidable (D) : Probablement faux : les indemnités du corps des enseignants technologues sont fixées par le décret n° 93-316 du 8 février 1993 (JORT n° 11 du 9 février 1993, p. 214, non lu), modifié par le décret n° 2000-251 (JORT n° 12 du 11 février 2000, p. 399) ; montant non lu. Aucune référence n'est inventée ; valeur inchangée (tier C lot 6, 27/12/2026)."
+    - note: "Indécidable (D) : 0 contredit : une indemnité spécifique d'affectation de 150 D par mois est due au grade de technologue dès le 9 février 1993 (décret n° 93-316, JORT n° 11 du 9 février 1993, p. 214, lu le 27/12/2026 (OCR)). Le 0 du 29 février 2000 date du décret n° 2000-251 (JORT n° 12 du 11 février 2000, p. 399), modifiant le décret n° 93-316 : ce texte n'a pas été lu, donc le montant au 29 février 2000 (et jusqu'au 1er novembre 2001) n'est pas établi ; le 0 est gardé faute de texte lu qui le remplace. Aucune référence n'est inventée pour 2000-251 (tier C, 27/12/2026)."
   label_ar: المنحة الخصوصية الشهرية لرتبة تكنولوجي (سلك المدرسين التكنولوجيين)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -27,6 +29,10 @@ echelon_1:
     short_label: Échelon 1
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -42,6 +48,8 @@ echelon_1:
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -61,6 +69,10 @@ echelon_2:
     short_label: Échelon 2
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -76,6 +88,8 @@ echelon_2:
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -95,6 +109,10 @@ echelon_3:
     short_label: Échelon 3
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -110,6 +128,8 @@ echelon_3:
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -129,6 +149,10 @@ echelon_4:
     short_label: Échelon 4
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -144,6 +168,8 @@ echelon_4:
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -163,6 +189,10 @@ echelon_5:
     short_label: Échelon 5
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -178,6 +208,8 @@ echelon_5:
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -197,6 +229,10 @@ echelon_6:
     short_label: Échelon 6
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -212,6 +248,8 @@ echelon_6:
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -231,6 +269,10 @@ echelon_7:
     short_label: Échelon 7
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -246,6 +288,8 @@ echelon_7:
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -265,6 +309,10 @@ echelon_8:
     short_label: Échelon 8
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -280,6 +328,8 @@ echelon_8:
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -299,6 +349,10 @@ echelon_9:
     short_label: Échelon 9
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -314,6 +368,8 @@ echelon_9:
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -333,6 +389,10 @@ echelon_10:
     short_label: Échelon 10
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -348,6 +408,8 @@ echelon_10:
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -367,6 +429,10 @@ echelon_11:
     short_label: Échelon 11
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -382,6 +448,8 @@ echelon_11:
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -401,6 +469,10 @@ echelon_12:
     short_label: Échelon 12
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -416,6 +488,8 @@ echelon_12:
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -435,6 +509,10 @@ echelon_13:
     short_label: Échelon 13
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -450,6 +528,8 @@ echelon_13:
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -469,6 +549,10 @@ echelon_14:
     short_label: Échelon 14
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -484,6 +568,8 @@ echelon_14:
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -503,6 +589,10 @@ echelon_15:
     short_label: Échelon 15
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -518,6 +608,8 @@ echelon_15:
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -537,6 +629,10 @@ echelon_16:
     short_label: Échelon 16
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -552,6 +648,8 @@ echelon_16:
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -571,6 +669,10 @@ echelon_17:
     short_label: Échelon 17
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -586,6 +688,8 @@ echelon_17:
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -605,6 +709,10 @@ echelon_18:
     short_label: Échelon 18
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -620,6 +728,8 @@ echelon_18:
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -639,6 +749,10 @@ echelon_19:
     short_label: Échelon 19
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -654,6 +768,8 @@ echelon_19:
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -673,6 +789,10 @@ echelon_20:
     short_label: Échelon 20
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -688,6 +808,8 @@ echelon_20:
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -707,6 +829,10 @@ echelon_21:
     short_label: Échelon 21
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -722,6 +848,8 @@ echelon_21:
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -741,6 +869,10 @@ echelon_22:
     short_label: Échelon 22
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -756,6 +888,8 @@ echelon_22:
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -775,6 +909,10 @@ echelon_23:
     short_label: Échelon 23
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -790,6 +928,8 @@ echelon_23:
 echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -809,6 +949,10 @@ echelon_24:
     short_label: Échelon 24
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':
@@ -824,6 +968,8 @@ echelon_24:
 echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des technologues du corps des enseignants technologues
   values:
+    '1993-02-09':
+      value: 150.0
     '2000-02-29':
       value: 0.0
     '2001-11-01':
@@ -843,6 +989,10 @@ echelon_25:
     short_label: Échelon 25
     unit: currency
     reference:
+      '1993-02-09':
+      - title: "Décret n° 93-316 du 8 février 1993 fixant les indemnités allouées au corps des enseignants technologues, article 1er"
+        href: "https://www.pist.tn/jort/1993/1993F/Jo01193.pdf"
+        note: "JORT n° 11 du 9 février 1993, p. 214, tableau de l'article 1er : indemnité spécifique d'affectation servie mensuellement, 150 D pour le grade de technologue, lu le 27/12/2026 (OCR). Le décret n'a pas de clause d'effet (décret du 8 février 1993, publié le 9 février 1993) : date retenue = publication au JORT. Valeur lue seule : l'indemnité est ensuite remplacée dans le modèle par le 0 du 29 février 2000 (voir la note à cette date)."
       '2001-11-01':
         title: Décret 2001-2591
       '2004-01-01':

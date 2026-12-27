@@ -7,7 +7,7 @@ echelon_1:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -20,9 +20,14 @@ echelon_1:
     short_label: Échelon 1
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -34,7 +39,7 @@ echelon_2:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -47,9 +52,14 @@ echelon_2:
     short_label: Échelon 2
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -61,7 +71,7 @@ echelon_3:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -74,9 +84,14 @@ echelon_3:
     short_label: Échelon 3
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -88,7 +103,7 @@ echelon_4:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -101,9 +116,14 @@ echelon_4:
     short_label: Échelon 4
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -115,7 +135,7 @@ echelon_5:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -128,9 +148,14 @@ echelon_5:
     short_label: Échelon 5
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -142,7 +167,7 @@ echelon_6:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -155,9 +180,14 @@ echelon_6:
     short_label: Échelon 6
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -169,7 +199,7 @@ echelon_7:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -182,9 +212,14 @@ echelon_7:
     short_label: Échelon 7
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -196,7 +231,7 @@ echelon_8:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -209,9 +244,14 @@ echelon_8:
     short_label: Échelon 8
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -223,7 +263,7 @@ echelon_9:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -236,9 +276,14 @@ echelon_9:
     short_label: Échelon 9
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -250,7 +295,7 @@ echelon_10:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -263,9 +308,14 @@ echelon_10:
     short_label: Échelon 10
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -277,7 +327,7 @@ echelon_11:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -290,9 +340,14 @@ echelon_11:
     short_label: Échelon 11
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -304,7 +359,7 @@ echelon_12:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -317,9 +372,14 @@ echelon_12:
     short_label: Échelon 12
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -331,7 +391,7 @@ echelon_13:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -344,9 +404,14 @@ echelon_13:
     short_label: Échelon 13
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -358,7 +423,7 @@ echelon_14:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -371,9 +436,14 @@ echelon_14:
     short_label: Échelon 14
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -385,7 +455,7 @@ echelon_15:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -398,9 +468,14 @@ echelon_15:
     short_label: Échelon 15
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -412,7 +487,7 @@ echelon_16:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -425,9 +500,14 @@ echelon_16:
     short_label: Échelon 16
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -439,7 +519,7 @@ echelon_17:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -452,9 +532,14 @@ echelon_17:
     short_label: Échelon 17
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -466,7 +551,7 @@ echelon_18:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -479,9 +564,14 @@ echelon_18:
     short_label: Échelon 18
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
@@ -493,7 +583,7 @@ echelon_19:
   values:
     '1999-10-22':
       value: 0.0
-    '2011-08-03':
+    '2011-01-01':
       value: 2503.0
     '2015-01-01':
       value: 3143.0
@@ -506,9 +596,14 @@ echelon_19:
     short_label: Échelon 19
     unit: currency
     reference:
-      '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+      '1999-10-22':
+      - title: "Décret n° 99-2266 du 11 octobre 1999 fixant la concordance entre l'échelonnement des grades du corps médical hospitalo-sanitaire et les niveaux de rémunération, article 1er (tableau)"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08599.pdf"
+        note: "JORT n° 85 du 22 octobre 1999, p. 2031-2034, lu le 27/12/2026 (OCR) : le tableau de concordance liste cinq grades (médecin de la santé publique, spécialiste, principal, spécialiste principal, major) ; il n'y a pas de « médecin spécialiste major », grade ajouté en 2011 : 0 juste (grade inexistant, pas d'indemnité). Date de création du grade non lue."
+      '2011-01-01':
+      - title: "Décret n° 2011-1093 du 3 août 2011 modifiant le décret n° 91-233 du 4 février 1991 (indemnités particulières du personnel médical hospitalo-sanitaire), articles 2 et 3"
+        href: "https://www.pist.tn/jort/2011/2011F/Jo0592011.pdf"
+        note: "JORT n° 59 du 9 août 2011, p. 1452, lu le 27/12/2026 (OCR) (couche texte) : l'art. 2 complète le tableau de l'art. 1 du décret n° 91-233 (indemnité de non-clientèle, mensuelle) : médecin spécialiste major de la santé publique, 2 503 D. L'art. 3 fixe l'entrée en vigueur « à compter du premier janvier 2011 » : date d'effet 1er janvier 2011 (le modèle datait ce montant du 3 août 2011, date du décret)."
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
       '2021-07-01':
