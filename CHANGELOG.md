@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.201.22 - [#607](https://github.com/openfisca/openfisca-tunisia/pull/607)
+
+* Correction de paramètres et amélioration technique (métadonnées).
+* Zones impactées : `parameters/fonction_publique/corps_administratif_commun/*/indemnite_specifique_mensuelle.yaml`.
+* Détails :
+  - Administrateur général de classe supérieure : la valeur de 1432 est datée du 25 février 2020, date d'effet du décret gouvernemental n° 2021-59 (JORT n° 8 du 22 janvier 2021, p. 166, article 1), au lieu du 28 février 2020 (décision de l'auteur).
+  - Huit autres grades du corps (de l'agent d'accueil à l'administrateur général) : le 0 du 28 février 2020 n'est pas une valeur légale (indemnité de gestion et d'exécution servie à tous les grades depuis le décret n° 82-505). Il est marqué « Indécidable (D) » par une note datée, sans référence inventée. Le total n'est pas reconstitué. Pour les trois grades supérieurs, la note cite l'ancrage du 1er août 2006 (689,5, 650 et 611 dinars, décret n° 2006-2183, JORT n° 66, p. 2396) et les majorations lues. Valeurs inchangées.
 ### 0.201.21 - [#606](https://github.com/openfisca/openfisca-tunisia/pull/606)
 
 * Correction de paramètres et amélioration technique (métadonnées).
