@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.24 - [#609](https://github.com/openfisca/openfisca-tunisia/pull/609)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/fonction_publique/{conseillers_services_publics,enseignants_technologues,pharmaciens_hospitalo_universitaires,enseignement_secondaire_technique_professionnel,maitres_principaux_eps,personnels_de_l_inspection_pedagogique}/*/indemnite_specifique_mensuelle.yaml` (18 fichiers).
+* Détails :
+  - Six corps commencent leur série par un 0 daté de 1998 à 2001. Ce 0 est contredit par des textes antérieurs :
+    - pour les conseillers des services publics, décret n° 96-1991 lu (JORT n° 88/1996, p. 2195) ;
+    - pour les cinq autres corps, décrets d'indemnités identifiés au catalogue (n° 93-316, 81-979, 90-1752 et 93-2358, 91-1875, 91-396, 92-1907 et 93-2561), dont les pages n'ont pas été lues.
+  - Chaque 0 reçoit une note datée « Indécidable (D) ». Aucune référence n'est inventée.
 ### 0.201.23 - [#608](https://github.com/openfisca/openfisca-tunisia/pull/608)
 
 * Amélioration technique (métadonnées), aucune valeur changée.
