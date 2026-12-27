@@ -1,12 +1,15 @@
 description: Indemnité spécifique mensuelle des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
 metadata:
+  notes:
+    '1999-07-26':
+    - note: "Valeur lue au 26 juillet 1999 (décret n° 2000-2452, art. 1) ; la première tranche de +32 D du 1er juillet 2000 (art. 2) n'est pas modélisée : 424.5 D est maintenu jusqu'au 1er janvier 2001 (424.5+64 = 488.5 D), ce qui sous-estime de 32 D la période du 1er juillet au 31 décembre 2000 (tier C, 27/12/2026)."
   label_ar: المنحة الخصوصية الشهرية لرتبة متصرف رئيس لكتابة المحاكم (سلك كتابة المحاكم العدلية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -24,6 +27,10 @@ echelon_1:
     short_label: Échelon 1
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -45,8 +52,8 @@ echelon_1:
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -64,6 +71,10 @@ echelon_2:
     short_label: Échelon 2
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -85,8 +96,8 @@ echelon_2:
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -104,6 +115,10 @@ echelon_3:
     short_label: Échelon 3
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -125,8 +140,8 @@ echelon_3:
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -144,6 +159,10 @@ echelon_4:
     short_label: Échelon 4
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -165,8 +184,8 @@ echelon_4:
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -184,6 +203,10 @@ echelon_5:
     short_label: Échelon 5
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -205,8 +228,8 @@ echelon_5:
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -224,6 +247,10 @@ echelon_6:
     short_label: Échelon 6
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -245,8 +272,8 @@ echelon_6:
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -264,6 +291,10 @@ echelon_7:
     short_label: Échelon 7
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -285,8 +316,8 @@ echelon_7:
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -304,6 +335,10 @@ echelon_8:
     short_label: Échelon 8
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -325,8 +360,8 @@ echelon_8:
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -344,6 +379,10 @@ echelon_9:
     short_label: Échelon 9
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -365,8 +404,8 @@ echelon_9:
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -384,6 +423,10 @@ echelon_10:
     short_label: Échelon 10
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -405,8 +448,8 @@ echelon_10:
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -424,6 +467,10 @@ echelon_11:
     short_label: Échelon 11
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -445,8 +492,8 @@ echelon_11:
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -464,6 +511,10 @@ echelon_12:
     short_label: Échelon 12
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -485,8 +536,8 @@ echelon_12:
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -504,6 +555,10 @@ echelon_13:
     short_label: Échelon 13
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -525,8 +580,8 @@ echelon_13:
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -544,6 +599,10 @@ echelon_14:
     short_label: Échelon 14
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -565,8 +624,8 @@ echelon_14:
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -584,6 +643,10 @@ echelon_15:
     short_label: Échelon 15
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -605,8 +668,8 @@ echelon_15:
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -624,6 +687,10 @@ echelon_16:
     short_label: Échelon 16
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -645,8 +712,8 @@ echelon_16:
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -664,6 +731,10 @@ echelon_17:
     short_label: Échelon 17
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -685,8 +756,8 @@ echelon_17:
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -704,6 +775,10 @@ echelon_18:
     short_label: Échelon 18
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -725,8 +800,8 @@ echelon_18:
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -744,6 +819,10 @@ echelon_19:
     short_label: Échelon 19
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
@@ -765,8 +844,8 @@ echelon_19:
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des administrateurs en chefs greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
-    '1999-08-06':
-      value: 0.0
+    '1999-07-26':
+      value: 424.5
     '2001-01-01':
       value: 488.5
     '2004-01-01':
@@ -784,6 +863,10 @@ echelon_20:
     short_label: Échelon 20
     unit: currency
     reference:
+      '1999-07-26':
+      - title: "Décret n° 2000-2452 du 17 octobre 2000 complétant le décret n° 92-850 du 11 mai 1992 (indemnité de procédure), article 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0862000.pdf"
+        note: "JORT n° 86 du 27 octobre 2000, p. 2582 (art. 1, complétant l'art. 3 du décret n° 92-850), lu le 27/12/2026 (OCR) : montant mensuel de l'indemnité de procédure à compter du 26 juillet 1999, 424.5 D pour le grade d'administrateur en chef de greffe de juridiction. Le décret, publié le 27 octobre 2000, fixe lui-même l'effet rétroactif au 26 juillet 1999. L'art. 2 ajoute une première tranche de 32 D au 1er juillet 2000 (augmentation globale de 64 D), non reprise ici : le modèle porte le total 2001."
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
