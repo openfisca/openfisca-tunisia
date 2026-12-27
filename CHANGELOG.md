@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.201.23 - [#608](https://github.com/openfisca/openfisca-tunisia/pull/608)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/fonction_publique/{comite_general_inspection_travail,inspection_pedagogique_jeunesse_sports,medecins_dentistes_hospitalo_sanitaires,medecins_hospitalo_universitaires,medecins_dentistes_hospitalo_universitaires,delegues_protection_enfance}/*/indemnite_specifique_mensuelle.yaml` (23 fichiers).
+* Détails :
+  - Six corps commencent leur série par un 0 daté d'un décret de concordance ou de statut. Ce 0 est contredit par des textes lus : sujétions pédagogiques (décret n° 2002-107), plein-temps des médecins dentistes (n° 2010-1983, 2014-45), services hospitaliers (n° 2008-4071, 2013-1403), inspection et conciliation (n° 2010-2770, 2014-1779), délégués à la protection de l'enfance (n° 2005-3192).
+  - Chaque 0 reçoit une note datée « Indécidable (D) » qui cite les textes et les montants lus. Le total à la date n'est pas reconstitué. Aucune référence n'est inventée.
 ### 0.201.22 - [#607](https://github.com/openfisca/openfisca-tunisia/pull/607)
 
 * Correction de paramètres et amélioration technique (métadonnées).
