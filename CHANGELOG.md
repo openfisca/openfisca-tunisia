@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.25 - [#610](https://github.com/openfisca/openfisca-tunisia/pull/610)
+
+* Amélioration technique (métadonnées), aucune valeur changée.
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/{rsa,rsaa}/*/assurances_sociales/maladie.yaml`, `parameters/impot_revenu/tspr/{abat_pen,smig_ext}.yaml`.
+* Détails :
+  - Cotisations maladie des salariés agricoles et du régime agricole amélioré : les paliers du 1er juillet de 2007 à 2011 reçoivent leur référence. Il s'agit du décret n° 2007-1406 (JORT n° 49 du 19 juin 2007), article 7 (p. 2159) et article 8 (p. 2160), lus par OCR. Les valeurs du modèle concordent, soit 13 dates.
+  - Abattement sur les pensions : les valeurs de 40 % (2028) et de 50 % (2029) sont référencées à l'article 56 de la loi de finances pour 2026.
+  - `smig_ext` : note « Indécidable (D) ». Aucun texte n'institue ce seuil, qui vaut 0 et reste sans effet.
 ### 0.201.24 - [#609](https://github.com/openfisca/openfisca-tunisia/pull/609)
 
 * Amélioration technique (métadonnées), aucune valeur changée.
