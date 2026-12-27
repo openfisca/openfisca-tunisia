@@ -3,64 +3,112 @@ brackets:
 - threshold:
     1990-01-01:
       value: 0
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 25
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 3000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 45
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 6000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 75
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 9000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 120
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 12000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 180
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 18000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 260
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 18000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 260
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 21000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 360
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 24000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 360
+    2011-01-01:
+      value: null
 - threshold:
     1990-01-01:
       value: 27000
+    2011-01-01:
+      value: null
   amount:
     1990-01-01:
       value: 360
+    2011-01-01:
+      value: null
 metadata:
+  reference:
+    2011-01-01:
+    - title: "Loi n° 2010-58 du 17 décembre 2010, portant loi de finances pour 2011, article 37-2 (abroge l'annexe II)"
+      href: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+      note: "JORT n° 102 du 17 décembre 2010, p. 3473. Page lue le 27/12/2026 : annexe II abrogée au 1er janvier 2011 ; tarif remplacé par 2 % ou 2,5 % du chiffre d'affaires. Valeur null."
+  notes:
+    1990-01-01:
+    - note: "Écart au texte, non corrigé (D) : aucune référence ne couvre 1990 ; la première tranche passe à 25 dinars (tranche de 0 à 3 000 D) à partir de 2006 (loi n° 2005-106 du 19/12/2005, art. 44, JORT n° 101 du 20/12/2005, p. 3602, lue le 27/12/2026) ; avant, 15 dinars selon le guide (art. 101 de la loi de finances pour 1993, fascicule scanné non relu). La valeur de 25 D est donc fausse de 1990 à 2005, mais le barème antérieur n'a pas été relu : ni les autres tranches ni leurs dates ne sont reconstruites au-delà de 360 D. Seuils dupliqués : 18 000 D figure deux fois (260 D) ; le guide donne 360 D à 21 000 D puis 460, 580 et 700 D de 24 000 à 30 000 D, que le modèle plafonne à 360 D jusqu'à 27 000 D. L'annexe II est abrogée au 1er janvier 2011 (valeur null). Tier C, 27/12/2026."
   label_ar: شرائح الضريبة على الدخل
   amount_unit: currency
   threshold_unit: currency

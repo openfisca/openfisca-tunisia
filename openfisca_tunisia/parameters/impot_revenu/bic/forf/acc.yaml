@@ -1,7 +1,18 @@
 description: Accomptes (en % de l'impôt forfaitaire dû)
 values:
-  2007-01-01:
+  1997-01-01:
     value: 0.3
+  2011-01-01:
+    value: null
 metadata:
+  reference:
+    1997-01-01:
+    - title: "Loi n° 96-113 du 30 décembre 1996, portant loi de finances pour 1997, article 29 (ajout au § II de l'article 51 du code de l'IRPP et de l'IS)"
+      href: https://www.pist.tn/jort/1996/1996F/Jo10596.pdf
+      note: "JORT n° 105 du 31 décembre 1996, p. 2580. Page lue le 27/12/2026 (pdftotext) : trois acomptes provisionnels forfaitaires de 30 % chacun de l'impôt forfaitaire (art. 44 IV). Datation : revenus de 1997, 1er janvier 1997 ; la clause d'effet de la loi n'a pas été relue (loi sans clause d'application ; exécutoire le 2 janvier 1997 selon le guide). Le modèle datait cette valeur du 1er janvier 2007 : date corrigée, valeur inchangée."
+    2011-01-01:
+    - title: "Loi n° 2010-58 du 17 décembre 2010, portant loi de finances pour 2011, article 35"
+      href: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+      note: "JORT n° 102 du 17 décembre 2010, p. 3473. Page lue le 27/12/2026 : dispense des acomptes pour les forfaitaires (art. 44 bis) ; avance semestrielle facultative (art. 51 § I et 51 quinquies). Fin des acomptes pour les revenus de 2011 : valeur null."
   label_ar: الأقساط الاحتياطية (بنسبة مائوية من الضريبة التقديرية المستوجبة)
   unit: /1

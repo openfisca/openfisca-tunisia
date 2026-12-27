@@ -2,9 +2,17 @@ description: Coût d'acquisition maximum (hors TVA) pour bénéficier de la déd
 unit: currency
 metadata:
   label_ar: كلفة الاقتناء القصوى (دون اعتبار الأداء على القيمة المضافة) للانتفاع بطرح فوائد القروض السكنية (الفصل 39 I-4)
+  notes:
+    1990-01-01:
+    - note: "Indécidable (D) : la valeur 0 antérieure à 2016 n'a pas été relue ; les références de la loi de finances pour 1999 (art. 46) et de la loi de finances pour 2010 (art. 39-1) citées par le modèle n'ont pas été relues, et le plafond antérieur peut ne pas être nul. Aucune référence inventée (tier C, 27/12/2026)."
   reference:
+    1990-01-01:
     - title: Article 46 de la Loi de Finances pour l'année 1999 (n° 98-111 du 28/12/1998)
     - title: Article 39-1 de la Loi de Finances pour l'année 2010 (n° 2009-71 du 21/12/2009)
+    2016-01-01:
+    - title: "Loi n° 2015-30 du 25 août 2015, portant loi de finances complémentaire pour 2015, article 26-1 (nouveau n° 4 du § I de l'article 39 du code de l'IRPP et de l'IS)"
+      href: https://www.pist.tn/jort/2015/2015F/Jo0672015.pdf
+      note: "JORT n° 67 du 18 août 2015, p. 1893. Page lue le 27/12/2026 (pdftotext) : « coût d'acquisition ou de construction ne dépasse pas 200.000 dinars » ; s'applique aux montants échus à partir du 1er janvier 2016. Référence à citer : la loi de finances complémentaire pour 2015, non la loi de finances pour 2016."
 values:
   1990-01-01:
     value: 0

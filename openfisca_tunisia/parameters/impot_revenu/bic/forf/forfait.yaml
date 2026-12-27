@@ -1,7 +1,18 @@
 description: Montant de l'impot forfaitaire dispensant du paiement des accomptes provisionnels
 values:
-  2007-01-01:
+  1999-01-01:
     value: 1500
+  2011-01-01:
+    value: null
 metadata:
+  reference:
+    1999-01-01:
+    - title: "Loi n° 98-111 du 28 décembre 1998, portant loi de finances pour 1999, article 61 (ajoute le § IV-1 bis à l'article 44 du code de l'IRPP et de l'IS)"
+      href: https://www.pist.tn/jort/1998/1998F/Jo10498.pdf
+      note: "JORT n° 104 du 29 décembre 1998, p. 2508 ; article 76, p. 2509. Page lue le 27/12/2026 : option pour un impôt forfaitaire annuel de 1 500 dinars, définitif, relevable au-delà de 100 000 dinars de chiffre d'affaires ; applicable à partir du 1er janvier 1999. Le modèle datait cette valeur du 1er janvier 2007 : date corrigée, valeur inchangée. Le paramètre suppose un plafond d'accès que le texte ne fixe pas (l'option vise 100 000 D de chiffre d'affaires)."
+    2011-01-01:
+    - title: "Loi n° 2010-58 du 17 décembre 2010, portant loi de finances pour 2011, article 37-1 (abroge le § IV de l'article 44)"
+      href: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+      note: "JORT n° 102 du 17 décembre 2010, p. 3473. Page lue le 27/12/2026 : option abrogée avec le § IV de l'article 44 (revenus de 2011) : valeur null."
   label_ar: مبلغ الضريبة التقديرية المعفي من دفع الأقساط الاحتياطية
   unit: currency

@@ -3,6 +3,11 @@ values:
   2024-01-01:
     value: 11.875
 metadata:
+  reference:
+    2024-01-01:
+    - title: "Loi n° 2023-13 du 11 décembre 2023, portant loi de finances pour 2024, article 51 §1 (modifie l'article 13, 4e tiret, de la loi n° 2005-106 du 19 décembre 2005)"
+      href: https://partage.tunisie.tricoteuses.fr/jort-842b4fbefa018c72/2023/fr/Jo1442023.pdf
+      note: "JORT n° 144 du 12 décembre 2023, p. 3481 (éd. fr.). Page lue le 27/12/2026 : « gaz naturel : 1,25 millime par unité thermique (thermie) ». Le texte fixe 1,25 millime par thermie ; la valeur du modèle, 11,875 millimes/m³, suppose un pouvoir calorifique de 9,5 thermies par m³ (1,25 × 9,5), conversion non donnée par le texte et non vérifiée. Le seuil de 30 m³ par mois n'a pas été lu."
   label_ar: الأداء لفائدة صندوق الانتقال الطاقي على الغاز
   unit: millimes/m3
 documentation: |-
