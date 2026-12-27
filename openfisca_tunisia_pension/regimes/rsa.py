@@ -1,16 +1,11 @@
 """Régime des salariés agricoles."""
 
 # Third Party
-from numpy import apply_along_axis
-from numpy import maximum as max_
-from numpy import vstack
-from openfisca_core import periods
-from openfisca_core.model_api import YEAR, Variable, max_
+from openfisca_core.model_api import ADD, YEAR, Variable, max_
 
 # First Party
 from openfisca_tunisia_pension.entities import Individu
 from openfisca_tunisia_pension.regimes.regime import AbstractRegimeEnAnnuites
-from openfisca_tunisia_pension.tools import make_mean_over_largest
 from openfisca_tunisia_pension.variables.helpers import pension_generique
 
 
@@ -19,32 +14,43 @@ class RegimeRSA(AbstractRegimeEnAnnuites):
     variable_prefix = "rsa"
     parameters_prefix = "rsa"
 
-    class salaire_reference(Variable):
+    class salaire_de_reference(Variable):
         value_type = float
         entity = Individu
         label = "Salaires de référence du régime des salariés agricoles"
         definition_period = YEAR
 
-        def formula(individu, period):
-            # TODO: gérer le nombre d'année
-            # TODO: plafonner les salaires à 2 fois le smag de l'année d'encaissement
-            base_declaration_rsa = 180
-            base_liquidation_rsa = 300
+        def formula_1981_01_01(individu, period, parameters):
+            """Article 50 de la loi n° 81-6 du 12 février 1981 (JORT n° 9, p. 270).
 
-            k = 3
-            mean_over_largest = make_mean_over_largest(k)
-            salaire = apply_along_axis(
-                mean_over_largest,
-                axis=0,
-                arr=vstack(
-                    [
-                        individu("salaire", period=periods.period("year", year))
-                        for year in range(period.start.year, period.start.year - n, -1)
-                    ]
-                ),
+            Moyenne des salaires des trois ou des cinq dernières années précédant
+            l'ouverture du droit, la période la plus avantageuse étant retenue. Ces
+            années précèdent l'année d'ouverture du droit, laquelle n'est donc pas
+            comptée : ses salaires peuvent être renseignés sans jouer. Le texte exprime
+            le salaire de référence en SMAG (base de 300 jours) multiplié par le
+            coefficient moyen des cotisations ; le modèle ne porte pas ce coefficient et
+            moyenne les salaires de base annuels. TODO : plafonner les salaires.
+            """
+            salaire_reference = parameters(
+                period
+            ).retraite.regime_name.salaire_reference
+
+            def moyenne_annuelle(nombre_annees):
+                nombre_annees = int(nombre_annees)
+                total = sum(
+                    individu(
+                        "regime_name_salaire_de_base",
+                        period=period.offset(-rang, "year"),
+                        options=[ADD],
+                    )
+                    for rang in range(1, nombre_annees + 1)
+                )
+                return total / nombre_annees
+
+            return max_(
+                moyenne_annuelle(salaire_reference.periode_courte_annees),
+                moyenne_annuelle(salaire_reference.periode_longue_annees),
             )
-            salaire_refererence = salaire * base_liquidation_rsa / base_declaration_rsa
-            return salaire_refererence
 
     class pension(Variable):
         value_type = float
@@ -61,9 +67,11 @@ class RegimeRSA(AbstractRegimeEnAnnuites):
             periode_remplacement_base = rsa.periode_remplacement_base
             plaf_taux_pension = rsa.plaf_taux_pension
             smag = parameters(period).marche_travail.smag * 25
-            duree_stage_validee = duree_assurance >= 4 * duree_stage  # stage atteint : >= (120 mois ouvrent le droit)
+            duree_stage_validee = (
+                duree_assurance >= 4 * duree_stage
+            )  # stage atteint : >= (120 mois ouvrent le droit)
             pension_min = rsa.pension_min
-            salaire_reference = individu("regime_name_salaire_reference", period)
+            salaire_reference = individu("regime_name_salaire_de_reference", period)
 
             montant = pension_generique(
                 duree_assurance,

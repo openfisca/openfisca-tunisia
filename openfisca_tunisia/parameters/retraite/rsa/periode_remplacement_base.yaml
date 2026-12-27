@@ -1,50 +1,23 @@
-description: Période de remplacement de base
+description: Durée d'assurance rémunérée au taux d'annuité de base
 values:
   1981-01-01:
     value: 10.0
 metadata:
   reference:
     1981-01-01:
-    - title: "Loi n° 81-6 du 12 février 1981, organisant les régimes de sécurité sociale dans le secteur agricole, article 50"
-      href: https://www.pist.tn/jort/1981/1981F/Jo00981.pdf
-      note: "JORT n° 9 du 13 février 1981, p. 270 (fascicule scanné ; page lue par OCR, tesseract fra, 200 dpi, le 27/12/2026) : salaire annuel moyen de référence calculé sur « les trois ou cinq dernières années précédant l'âge d'ouverture du droit à pension ou allocation selon que l'une ou l'autre de ces périodes de référence est plus avantageuse ». Aucune modification de l'article 50 trouvée (lois 89-73, 95-102, 96-66, 97-61 lues ou survolées ; catalogue non exhaustif). Cette référence établit l'écart ; elle ne fonde pas la valeur de 10 ans."
-  label_ar: فترة التعويض الأساسية
+    - title: "Loi n° 81-6 du 12 février 1981, organisant les régimes de sécurité sociale dans le secteur agricole, article 49"
+      href: "https://www.pist.tn/jort/1981/1981F/Jo00981.pdf"
+      note: "JORT n° 9 du 13 février 1981, p. 270 : la pension est de 40 % du salaire moyen de référence pour 40 trimestres de cotisation (10 ans), puis majorée de 0,5 % par trimestre au-delà, soit 2 % par an. L'article 88 énonce : « La présente loi entrera en vigueur le 1er janvier 1981. »"
+  label_ar: مدة التأمين المحتسبة بالنسبة الأساسية
   unit: year
-  notes:
-    '1981-01-01':
-    - note: "Écart au texte, non corrigé (D) : le texte lit trois ou cinq ans, la plus avantageuse ; corriger demande de changer la formule (fenêtres de 3 et 5 ans, maximum des deux, dissociées du seuil d'annuités), pas seulement la valeur (tier C, 27/12/2026)."
-    - note: "Écart au texte : la loi n° 81-6, art. 50 (JORT n° 9 du 13 février 1981, p. 270) retient les trois ou cinq dernières années, la plus avantageuse ; aucune période de dix ans. Valeur de dix ans sans texte, conservée telle quelle."
 documentation: |-
-  Aucun texte lu ne fixe cette période à dix ans. L'article 50 de la loi n° 81-6 du
-  12 février 1981 (JORT n° 9 du 13 février 1981, pp. 265-273), seul article du régime des
-  salariés agricoles qui fixe l'assiette de la pension, retient la moyenne des salaires des
-  **trois ou cinq dernières années**, la plus avantageuse des deux étant retenue — et non
-  une fenêtre de dix ans.
+  Durée d'assurance, en années, rémunérée au taux d'annuité de base (4 % par an,
+  `taux_annuite_base`) ; au-delà, chaque année l'est au taux supplémentaire (2 % par an,
+  `taux_annuite_supplementaire`). C'est le seuil du barème d'annuités de l'article 49 de la
+  loi n° 81-6 : 40 % pour 40 trimestres, soit 10 ans, puis 0,5 % par trimestre.
 
-  La valeur est conservée pour la continuité des calculs ; son origine reste à établir. La
-  date du 1er janvier 1981 est celle d'entrée en vigueur de la loi n° 81-6, énoncée par son
-  article 88 : c'est la date du bloc RSA, non celle d'un texte qui fixerait cette valeur.
+  Le nom du paramètre est historique : ce n'est pas la fenêtre du salaire de référence,
+  qui est fixée par l'article 50 (trois ou cinq dernières années) et portée par
+  `salaire_reference/periode_courte_annees` et `periode_longue_annees`.
 
-  Le sujet rejoint celui de la fenêtre du salaire de référence, ouvert par l'issue #24 : les
-  textes retiennent les **dernières** années, et non les **meilleures**. Les deux ne
-  coïncident que pour une carrière dont le salaire ne baisse jamais. La fenêtre et la règle
-  de sélection relèvent du même remaniement, qui n'est pas fait ici.
-
-  Note du modèle, vérifiée sur le texte. Article 50 de la loi n° 81-6 (JORT n° 9 du 13 février
-  1981, p. 270, entrée en vigueur le 1er janvier 1981, art. 88) : « Le salaire annuel moyen de
-  référence est égal au salaire minimum agricole garanti rapporté à une durée de travail de 300
-  jours par an affecté du coefficient multiplicateur moyen ayant servi de base au calcul des
-  cotisations au cours des trois ou cinq dernières années précédant l'âge d'ouverture du droit à
-  pension ou allocation selon que l'une ou l'autre de ces périodes de référence est plus
-  avantageuse pour lui. » Aucune modification de l'article 50 n'a été trouvée jusqu'en 1997 (les
-  lois n° 89-73, 95-102, 96-66 et 97-61 touchent d'autres articles). Le modèle s'écarte donc du
-  texte : il ne porte ni la fenêtre de trois ans, ni celle de cinq ans, ni le choix de la plus
-  avantageuse.
-
-  Usage : ce paramètre n'est pas lu comme une fenêtre de salaires. Il sert de seuil (en années)
-  entre le taux d'annuité de base et le taux supplémentaire dans le calcul générique de la
-  pension. Le calcul du salaire de référence du régime est inachevé (le nombre d'années n'y
-  est pas défini) et ne peut pas s'exécuter. Le remplacement par deux fenêtres (3 et 5 ans) ne
-  peut donc pas se faire sur ce seul paramètre : il exige de réécrire ce calcul (salaire de
-  référence annuel, moyenne des 3 et des 5 dernières années, maximum des deux) et de dissocier
-  le seuil d'annuités, qui est un autre sujet.
+  Datation : 1er janvier 1981, entrée en vigueur de la loi (art. 88).
