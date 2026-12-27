@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.29 - [#614](https://github.com/openfisca/openfisca-tunisia/pull/614)
+
+* Correction de paramètres et de formule (régime des salariés agricoles, RSA).
+* Zones impactées : `parameters/retraite/rsa/{periode_remplacement_base,salaire_reference/**}`, `openfisca_tunisia_pension/regimes/rsa.py`, `openfisca_tunisia_pension/variables/rsa.py` (généré), `tests_pension/formulas/rsa/salaire_de_reference.yaml`.
+* Détails :
+  - `periode_remplacement_base` (10 ans) : documentation corrigée. Ce n'est pas la fenêtre du salaire de référence mais le seuil du barème d'annuités (loi n° 81-6, art. 49, JORT n° 9 du 13 février 1981, p. 270 : 40 % pour 40 trimestres, puis 0,5 % par trimestre). Valeur et nom inchangés.
+  - Salaire de référence RSA (loi n° 81-6, art. 50, p. 270) : nouvelle variable `rsa_salaire_de_reference` (moyenne des trois ou cinq années précédant l'année d'ouverture du droit, la plus avantageuse) et paramètres `salaire_reference/{periode_courte_annees,periode_longue_annees}` au 1er janvier 1981. Remplace `rsa_salaire_reference`, inexécutable. Le coefficient multiplicateur, la base de 300 jours et le rapport 300/180 de l'ancien code ne sont pas modélisés.
+
 ### 0.201.28 - [#613](https://github.com/openfisca/openfisca-tunisia/pull/613)
 
 * Correction de paramètres.
