@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.26 - [#611](https://github.com/openfisca/openfisca-tunisia/pull/611)
+
+* Correction de paramètres et amélioration technique (métadonnées).
+* Zones impactées : `parameters/impot_revenu/bic/{forf/{acc,forfait,bareme},reel/forfait,simpl/forfait}.yaml`, `parameters/impot_revenu/deductions/logement/prix_max.yaml`, `parameters/produits_subventionnes/{farine.yaml,prix_administres_1974_1991/pain/{gros_pain_700g,petit_pain_300g}.yaml}`, `parameters/energie/{electricite,gaz}/taxe_fte.yaml`, `parameters/energie/electricite/prix_de_la_tranche_atteinte_sur_toute_la_consommation.yaml`, `parameters/fiscalite_indirecte/accises/**`, `parameters/prestations/non_contributives/pnafn/**`, `parameters/prelevements_sociaux/plafond_securite_sociale.yaml`, `parameters/retraite/{rsa,cnrps}/**`.
+* Détails :
+  - Forfait BIC (revenus) : `acc` (30 %) passe de 2007 à 1997 (loi n° 96-113, art. 29, p. 2580) ; `forfait` (1 500 D) de 2007 à 1999 (loi n° 98-111, art. 61, p. 2508). Les deux, comme le barème `bareme`, se terminent au 1er janvier 2011 (valeur null ; loi n° 2010-58, art. 35 et 37, p. 3473). Aucune variable ne lit ces paramètres et aucun test ne les couvre. Barème : la première tranche de 25 D vaut dès 2006 (loi n° 2005-106, art. 44, p. 3602) ; avant, 15 D selon le guide, texte non relu : valeurs non reconstruites, note d'écart (seuils dupliqués signalés).
+  - Pain de 700 g et de 300 g : la période « non établie » de 1980 à 1983 est maintenue ; note « Indécidable (D) » : aucun texte au catalogue JORT pour 1980-1983, le décret n° 79-413 (70 et 45 millimes, sans terme) n'est abrogé qu'en février 1984, mais l'absence au catalogue ne prouve pas l'absence de texte (la Banque centrale donne 80 millimes en 1980).
+  - Références ajoutées, valeurs inchangées : plafonds du PNAFN supprimés par l'arrêté du 19 mai 2020 (JORT n° 45, p. 1096-1097), taxe FTE de l'électricité et du gaz (LF 2024, art. 51 ; le gaz est donné en thermies, la conversion en m³ n'est pas dans le texte), accises (LF 2018, art. 45), plafond du logement de 200 000 D (loi n° 2015-30, art. 26), période de remplacement du régime agricole (loi n° 81-6, art. 50).
+  - Écarts signalés, non corrigés : période de remplacement de 10 ans (le texte lit 3 ou 5 ans : demande un changement de formule) ; confiture et compote, maassel chicha à 10 % de la liste des accises (absents du texte ; maassel à 135 %).
+  - Notes « Indécidable (D) » ou « Convention » : montants du PNAFN de 1987 à 2014, plafond de la sécurité sociale, farine, tarif électricité de 2014, vapotage, œufs, pension minimale agricole, bonification des militaires, âge des mères de trois enfants, forfait BIC réel et simplifié, valeur 0 du plafond du logement avant 2016.
+
 ### 0.201.25 - [#610](https://github.com/openfisca/openfisca-tunisia/pull/610)
 
 * Amélioration technique (métadonnées), aucune valeur changée.

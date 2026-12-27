@@ -3,10 +3,16 @@ values:
   1981-01-01:
     value: 10.0
 metadata:
+  reference:
+    1981-01-01:
+    - title: "Loi n° 81-6 du 12 février 1981, organisant les régimes de sécurité sociale dans le secteur agricole, article 50"
+      href: https://www.pist.tn/jort/1981/1981F/Jo00981.pdf
+      note: "JORT n° 9 du 13 février 1981, p. 270 (fascicule scanné ; page lue par OCR, tesseract fra, 200 dpi, le 27/12/2026) : salaire annuel moyen de référence calculé sur « les trois ou cinq dernières années précédant l'âge d'ouverture du droit à pension ou allocation selon que l'une ou l'autre de ces périodes de référence est plus avantageuse ». Aucune modification de l'article 50 trouvée (lois 89-73, 95-102, 96-66, 97-61 lues ou survolées ; catalogue non exhaustif). Cette référence établit l'écart ; elle ne fonde pas la valeur de 10 ans."
   label_ar: فترة التعويض الأساسية
   unit: year
   notes:
     '1981-01-01':
+    - note: "Écart au texte, non corrigé (D) : le texte lit trois ou cinq ans, la plus avantageuse ; corriger demande de changer la formule (fenêtres de 3 et 5 ans, maximum des deux, dissociées du seuil d'annuités), pas seulement la valeur (tier C, 27/12/2026)."
     - note: "Écart au texte : la loi n° 81-6, art. 50 (JORT n° 9 du 13 février 1981, p. 270) retient les trois ou cinq dernières années, la plus avantageuse ; aucune période de dix ans. Valeur de dix ans sans texte, conservée telle quelle."
 documentation: |-
   Aucun texte lu ne fixe cette période à dix ans. L'article 50 de la loi n° 81-6 du
