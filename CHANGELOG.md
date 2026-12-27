@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.31 - [#616](https://github.com/openfisca/openfisca-tunisia/pull/616)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de corps de la fonction publique, lectures du JORT du 27/12/2026, lot 8).
+* Zones impactées : `parameters/fonction_publique/{enseignants_ecoles_primaires,maitres_auxiliaires_education,enseignants_lycees,surveillants_generaux_education,cadres_techniques_administration,greffes_cour_des_comptes,medecins_dentistes_sante_publique,infirmiers_de_la_sante_publique,enseignants_de_langue_anglaise_et_d_informatique,chercheurs_agricoles_et_de_peche,personnel_institutions_formation_sante}/**/indemnite_specifique_mensuelle.yaml`.
+* Détails :
+  - Écoles primaires (décret n° 2013-2227, JORT n° 46 du 7 juin 2013, p. 1782) : référence posée au 7 juin 2013 pour les quatre grades de maître ; maître d'application et maître d'application de l'éducation manuelle et technique : 471 → 471,5 D (tous les échelons). Maître d'application principal (541 contre 541,5 D lu) non modifié : hors du lot lu.
+  - Maîtres auxiliaires (décret n° 2012-2973, JORT n° 97 du 7 décembre 2012, p. 3136) : référence posée au 1er janvier 2013 (2e tranche d'une majoration de 35 D).
+  - Lycées (décret gouvernemental n° 2015-1164, JORT n° 71 du 4 septembre 2015, p. 2115) et surveillants généraux (décret n° 2014-1463, JORT n° 36 du 6 mai 2014, p. 1085) : références posées sans changement de valeur.
+  - Corps technique commun (décret n° 99-823, JORT n° 33 du 23 avril 1999, p. 620) : le 0 du 23 avril 1999 est remplacé par 385 / 338,5 / 292 / 231 / 193,75 D (technicien en chef, principal, technicien, adjoint technique, agent technique) ; le montant tient jusqu'à 2020, la série 1999-2019 reste à reconstituer.
+  - Greffes de la Cour des comptes : la référence du décret n° 2000-2452 (greffes judiciaires) est retirée de la valeur du 1er janvier 2001 (note D) ; 0 de 2000 probablement juste.
+  - Notes D (valeur inchangée) : médecins dentistes de la santé publique (décret n° 99-2139, majorations seules), infirmier principal, enseignants de langue anglaise, chercheurs agricoles (corps supprimé en 2015, décret n° 2015-709), institutions de formation de la santé.
+
 ### 0.201.30 - [#615](https://github.com/openfisca/openfisca-tunisia/pull/615)
 
 * Correction de paramètres (indemnités spécifiques mensuelles de corps de la fonction publique, lectures du JORT du 27/12/2026).
