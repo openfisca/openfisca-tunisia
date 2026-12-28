@@ -17,12 +17,18 @@ echelon_1:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 1
@@ -46,18 +52,30 @@ echelon_1:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -73,12 +91,18 @@ echelon_2:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 2
@@ -102,18 +126,30 @@ echelon_2:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -129,12 +165,18 @@ echelon_3:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 3
@@ -158,18 +200,30 @@ echelon_3:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -185,12 +239,18 @@ echelon_4:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 4
@@ -214,18 +274,30 @@ echelon_4:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -241,12 +313,18 @@ echelon_5:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 5
@@ -270,18 +348,30 @@ echelon_5:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -297,12 +387,18 @@ echelon_6:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 6
@@ -326,18 +422,30 @@ echelon_6:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -353,12 +461,18 @@ echelon_7:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 7
@@ -382,18 +496,30 @@ echelon_7:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -409,12 +535,18 @@ echelon_8:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 8
@@ -438,18 +570,30 @@ echelon_8:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -465,12 +609,18 @@ echelon_9:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 9
@@ -494,18 +644,30 @@ echelon_9:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -521,12 +683,18 @@ echelon_10:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 10
@@ -550,18 +718,30 @@ echelon_10:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -577,12 +757,18 @@ echelon_11:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 11
@@ -606,18 +792,30 @@ echelon_11:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -633,12 +831,18 @@ echelon_12:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 12
@@ -662,18 +866,30 @@ echelon_12:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -689,12 +905,18 @@ echelon_13:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 13
@@ -718,18 +940,30 @@ echelon_13:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -745,12 +979,18 @@ echelon_14:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 14
@@ -774,18 +1014,30 @@ echelon_14:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -801,12 +1053,18 @@ echelon_15:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 15
@@ -830,18 +1088,30 @@ echelon_15:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -857,12 +1127,18 @@ echelon_16:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 16
@@ -886,18 +1162,30 @@ echelon_16:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -913,12 +1201,18 @@ echelon_17:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 17
@@ -942,18 +1236,30 @@ echelon_17:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -969,12 +1275,18 @@ echelon_18:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 18
@@ -998,18 +1310,30 @@ echelon_18:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1025,12 +1349,18 @@ echelon_19:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 19
@@ -1054,18 +1384,30 @@ echelon_19:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1081,12 +1423,18 @@ echelon_20:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 20
@@ -1110,18 +1458,30 @@ echelon_20:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1137,12 +1497,18 @@ echelon_21:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 21
@@ -1166,18 +1532,30 @@ echelon_21:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1193,12 +1571,18 @@ echelon_22:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 22
@@ -1222,18 +1606,30 @@ echelon_22:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1249,12 +1645,18 @@ echelon_23:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 23
@@ -1278,18 +1680,30 @@ echelon_23:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1305,12 +1719,18 @@ echelon_24:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 24
@@ -1334,18 +1754,30 @@ echelon_24:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
 echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des greffiers principaux juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
@@ -1361,12 +1793,18 @@ echelon_25:
       value: 538.5
     '2016-01-01':
       value: 558.5
+    '2019-03-01':
+      value: 638.5
+    '2020-01-01':
+      value: 728.5
+    '2020-08-01':
+      value: 803.5
     '2022-10-01':
-      value: 631.5
+      value: 876.5
     '2024-01-01':
-      value: 704.5
+      value: 949.5
     '2025-01-01':
-      value: 778.5
+      value: 1023.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 25
@@ -1390,15 +1828,27 @@ echelon_25:
       '2016-01-01':
         title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
           ; augmentation specifique, flat)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A3 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A3 +75 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de procédure (liste de l'art. 1, p. 2078-2079). Catégorie A3 déduite du cran 1 du décret n° 2022-797 (+73 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
