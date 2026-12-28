@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.43 - [#628](https://github.com/openfisca/openfisca-tunisia/pull/628)
+
+* Correction de paramètres (conciliation et règlements municipaux : arrêts et tranches ; greffes des juridictions judiciaires 1999-2001 ; lot 18).
+* Zones impactées : `parameters/fonction_publique/{agents_de_conciliation,controleurs_reglements_municipaux}/*/{indemnite_specifique_mensuelle,traitement_de_base}.yaml`, `parameters/fonction_publique/greffes_juridictions_ordre_judiciaire/*/indemnite_specifique_mensuelle.yaml` (23 fichiers).
+* Détails :
+  - Agents de conciliation : le décret n° 2010-2768 (art. 24, JORT n° 87 du 29 octobre 2010, p. 2986) prend effet au 1er juillet 2010 (établi) : l'arrêt de l'indemnité spécifique passe du 29 octobre au 1er juillet 2010 ; la valeur 683 / 693 du 1er juillet 2010 (augmentation 2008-2010 ajoutée en bloc) est retirée ; tranches +46 D ajoutées aux 1er juillet 2008 (décret n° 2008-4069) et 2009 (décret n° 2009-2377) : 590 / 636 D (général : 600 / 646 D). `traitement_de_base` des trois grades arrêté au 1er juillet 2010.
+  - Règlements municipaux : `traitement_de_base` des quatre grades arrêté au 8 juin 2012 (décret n° 2012-518, publication, aucune clause d'effet : probable).
+  - Greffes judiciaires (indemnité de procédure) : niveau du 6 août 1999 relevé au niveau de loi du 1er juillet 1999 (404,5 / 335,5 / 293,5 / 236 / 166,75 / 150,75 D, décret n° 99-2311), tranche du 1er juillet 2000 ajoutée (décrets n° 2000-1452 et 2000-2452), tranche du 1er janvier 2001 déplacée au 1er juillet 2001 (décret n° 2001-1149) avec les niveaux de loi 468,5 à 180,75 D ; administrateurs général et en chef datés du 1er juillet 2001 (508,5 / 488,5 D).
+  - Règlements municipaux, indemnité de contrôle : inspecteur, tranches 2004-2010 posées aux 1er juillet (+29 omis en 2004, décrets n° 2004-1934 à 2010-1824) et cran de 2011 recalé à 762,5 D ; valeur de 451 D datée de la publication du décret n° 2004-1327 (15 juin 2004, probable). Attaché, contrôleur, surveillant : tranche de 2007 au 1er juillet 2007 (décret n° 2007-1942) au lieu du 1er janvier, tranche du 1er juillet 2008 (décret n° 2008-4066) ajoutée.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.42 - [#627](https://github.com/openfisca/openfisca-tunisia/pull/627)
 
 * Correction de paramètres (indemnités spécifiques mensuelles de deux corps éteints : agents de conciliation, contrôleurs des règlements municipaux ; lot 17).

@@ -1,8 +1,8 @@
 description: Indemnité spécifique mensuelle des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
 metadata:
   notes:
-    '2010-10-29':
-    - note: "Arrêt de la série au 2010-10-29 (valeur nulle, convention du dépôt). Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée. Tier C lot 17."
+    '2010-07-01':
+    - note: "Arrêt de la série au 2010-07-01 (valeur nulle, convention du dépôt). Corps éteint : le décret n° 2010-2768 (art. 24 : effet au 1er juillet 2010 ; art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986) intègre les conciliateurs dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 : voir le dossier `inspection_du_travail_et_de_conciliation`. Valeurs 2008-07-01 et 2009-07-01 : tranches +46 des décrets n° 2008-4069 et 2009-2377 ; la valeur du 1er juillet 2010 (683 / 693) est retirée. Établi (texte lu). Tier C lot 18 ; remplace l'arrêt au 2010-10-29 du lot 17."
   label_ar: المنحة الخصوصية الشهرية لرتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -16,9 +16,11 @@ echelon_1:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -33,12 +35,16 @@ echelon_1:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -50,9 +56,11 @@ echelon_2:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -67,12 +75,16 @@ echelon_2:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -84,9 +96,11 @@ echelon_3:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -101,12 +115,16 @@ echelon_3:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -118,9 +136,11 @@ echelon_4:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -135,12 +155,16 @@ echelon_4:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -152,9 +176,11 @@ echelon_5:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -169,12 +195,16 @@ echelon_5:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -186,9 +216,11 @@ echelon_6:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -203,12 +235,16 @@ echelon_6:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -220,9 +256,11 @@ echelon_7:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -237,12 +275,16 @@ echelon_7:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -254,9 +296,11 @@ echelon_8:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -271,12 +315,16 @@ echelon_8:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -288,9 +336,11 @@ echelon_9:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -305,12 +355,16 @@ echelon_9:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -322,9 +376,11 @@ echelon_10:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -339,12 +395,16 @@ echelon_10:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -356,9 +416,11 @@ echelon_11:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -373,12 +435,16 @@ echelon_11:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -390,9 +456,11 @@ echelon_12:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -407,12 +475,16 @@ echelon_12:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -424,9 +496,11 @@ echelon_13:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -441,12 +515,16 @@ echelon_13:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -458,9 +536,11 @@ echelon_14:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -475,12 +555,16 @@ echelon_14:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -492,9 +576,11 @@ echelon_15:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -509,12 +595,16 @@ echelon_15:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -526,9 +616,11 @@ echelon_16:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -543,12 +635,16 @@ echelon_16:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -560,9 +656,11 @@ echelon_17:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -577,12 +675,16 @@ echelon_17:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -594,9 +696,11 @@ echelon_18:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -611,12 +715,16 @@ echelon_18:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -628,9 +736,11 @@ echelon_19:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -645,12 +755,16 @@ echelon_19:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des conciliateurs en chefs du corps des agents de conciliation du ministère des affaires sociales
   values:
@@ -662,9 +776,11 @@ echelon_20:
       value: 452.0
     '2007-07-01':
       value: 544.0
+    '2008-07-01':
+      value: 590.0
+    '2009-07-01':
+      value: 636.0
     '2010-07-01':
-      value: 683.0
-    '2010-10-29':
       value: null
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة مصالح رئيس (سلك أعوان المصالحة بوزارة الشؤون الاجتماعية)
@@ -679,9 +795,13 @@ echelon_20:
         title: Décret décret 2002-2941 (global période 2002-2004 = +92 ; tranches 2003-1214, 2005-126)
       '2007-07-01':
         title: Décret décret 2005-3210 (global période 2005-2007 = +92 ; tranches 2006-2136, 2007-1509)
+      '2008-07-01':
+        title: "Décret n° 2008-4069, art. 2, JORT n° 3 du 9 janvier 2009, p. 101-102"
+        note: "1re tranche (+46 D au 1er juillet 2008) de l'augmentation 2008-2010. Tableau lu au texte (lot 18) ; page de l'art. 2 : p. 102 probable. 544.0 + 46 = 590."
+      '2009-07-01':
+        title: "Décret n° 2009-2377, art. 1, JORT n° 69 du 28 août 2009, p. 2539-2540"
+        note: "2e tranche (+46 D au 1er juillet 2009). Tableau lu au texte (lot 18). 590 + 46 = 636."
       '2010-07-01':
-        title: Décret décret 2008-4069 (global période 2008-2010 = +139, JORT 2009 n°3 p.102 ; tranche 2009-2377)
-      '2010-10-29':
-        title: "Décret n° 2010-2768, art. 20-21, JORT n° 87 du 29 octobre 2010, p. 2986"
+        title: "Décret n° 2010-2768, art. 20, 21 et 24, JORT n° 87 du 29 octobre 2010, p. 2986"
         href: "https://www.pist.tn/jort/2010/2010F/Jo0872010.pdf"
-        note: "Corps éteint : les articles 20 et 21 du décret n° 2010-2768 intègrent les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, dont l'indemnité relève du décret n° 2010-2770 (art. 2, p. 2989) puis du décret n° 2012-2968 (JORT n° 97, p. 3134) : voir le dossier `inspection_du_travail_et_de_conciliation`. La série s'arrête à la date de publication au JORT (29 octobre 2010), faute d'avoir lu l'article 3 (entrée en vigueur) : date probable. La valeur du 1er juillet 2010 n'est pas prolongée."
+        note: "Corps éteint : l'art. 24 fixe l'effet au 1er juillet 2010 ; l'art. 20 intègre les conciliateurs (général, en chef, simple) dans les grades de l'inspection du travail et de conciliation, avec conservation de l'ancienneté, de l'échelon et du niveau (art. 21). Leur indemnité relève dès cette date du décret n° 2010-2770 (art. 2, p. 2989 : 502 / 463 / 424 / 357 D), dossier `inspection_du_travail_et_de_conciliation`. La 3e tranche 2010 de la conciliation ne joue pas (intégration le même jour) ; la valeur 683 / 693 du 1er juillet 2010, qui ajoutait en bloc l'augmentation 2008-2010, est retirée. Établi (texte lu, lot 18)."

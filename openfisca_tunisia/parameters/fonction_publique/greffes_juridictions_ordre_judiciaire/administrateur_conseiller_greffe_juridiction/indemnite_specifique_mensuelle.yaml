@@ -6,9 +6,11 @@ echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -53,11 +55,14 @@ echelon_1:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -125,9 +130,11 @@ echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -172,11 +179,14 @@ echelon_2:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -244,9 +254,11 @@ echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -291,11 +303,14 @@ echelon_3:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -363,9 +378,11 @@ echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -410,11 +427,14 @@ echelon_4:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -482,9 +502,11 @@ echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -529,11 +551,14 @@ echelon_5:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -601,9 +626,11 @@ echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -648,11 +675,14 @@ echelon_6:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -720,9 +750,11 @@ echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -767,11 +799,14 @@ echelon_7:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -839,9 +874,11 @@ echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -886,11 +923,14 @@ echelon_8:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -958,9 +998,11 @@ echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1005,11 +1047,14 @@ echelon_9:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1077,9 +1122,11 @@ echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1124,11 +1171,14 @@ echelon_10:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1196,9 +1246,11 @@ echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1243,11 +1295,14 @@ echelon_11:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1315,9 +1370,11 @@ echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1362,11 +1419,14 @@ echelon_12:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1434,9 +1494,11 @@ echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1481,11 +1543,14 @@ echelon_13:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1553,9 +1618,11 @@ echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1600,11 +1667,14 @@ echelon_14:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1672,9 +1742,11 @@ echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1719,11 +1791,14 @@ echelon_15:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1791,9 +1866,11 @@ echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1838,11 +1915,14 @@ echelon_16:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -1910,9 +1990,11 @@ echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -1957,11 +2039,14 @@ echelon_17:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2029,9 +2114,11 @@ echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2076,11 +2163,14 @@ echelon_18:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2148,9 +2238,11 @@ echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2195,11 +2287,14 @@ echelon_19:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2267,9 +2362,11 @@ echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2314,11 +2411,14 @@ echelon_20:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2386,9 +2486,11 @@ echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2433,11 +2535,14 @@ echelon_21:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2505,9 +2610,11 @@ echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2552,11 +2659,14 @@ echelon_22:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2624,9 +2734,11 @@ echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2671,11 +2783,14 @@ echelon_23:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2743,9 +2858,11 @@ echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2790,11 +2907,14 @@ echelon_24:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
@@ -2862,9 +2982,11 @@ echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des administrateurs conseillers greffes juridictions du corps des greffes des juridictions de l'ordre judiciaire
   values:
     '1999-08-06':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2002-07-01':
       value: 496.5
     '2003-07-01':
@@ -2909,11 +3031,14 @@ echelon_25:
     unit: currency
     reference:
       '1999-08-06':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+        title: "Décret n° 99-2311, art. 1-2, JORT n° 87 du 29 octobre 1999, p. 2122 (titre p. 2121)"
+        note: "Niveau au 1er juillet 1999, valable au 6 août 1999 (date du statut, décret n° 99-1623) : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994, art. 3 nouveau, p. 190) + majorations de 1996, 1997 et 1998 (décrets n° 96-1912, JORT n° 85 du 22 octobre 1996, p. 2102 ; n° 97-900, JORT n° 42 du 27 mai 1997, p. 942 ; n° 98-1425, JORT n° 59 du 24 juillet 1998, p. 1620) + 1re tranche 1999 du décret n° 99-2311. Établi (lot 18). Remplace 278,5, construction du modèle sans texte."
+      '2000-07-01':
+        title: "Décret n° 2000-1452, art. 1, JORT n° 54 du 7 juillet 2000, p. 1639-1640 (tableau p. 1640)"
+        note: "2e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2000. Établi (lot 18)."
+      '2001-07-01':
+        title: "Décret n° 2001-1149, art. 1, JORT n° 43 du 29 mai 2001, p. 1244"
+        note: "3e tranche de l'augmentation 1999-2001 : +32 D au 1er juillet 2001 (la date du 1er janvier 2001 posée jusqu'ici était fausse, sans base). Établi (lot 18)."
       '2002-07-01':
       - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
         note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
