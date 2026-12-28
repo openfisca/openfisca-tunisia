@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.34 - [#619](https://github.com/openfisca/openfisca-tunisia/pull/619)
+
+* Correction de paramètres (traitements de base de corps de la fonction publique, lectures du JORT du 28/12/2026, lot 10).
+* Zones impactées : `parameters/fonction_publique/enseignants_ecoles_primaires/**/traitement_de_base.yaml`, `infirmiers_de_la_sante_publique/infirmier_principal_de_la_sante_publique/traitement_de_base.yaml`, notes dans `greffes_cour_des_comptes/**` et `controleurs_reglements_municipaux/**`.
+* Détails :
+  - Écoles primaires (concordance du décret n° 2013-2226 du 3 juin 2013, art. 1er, JORT n° 46 du 7 juin 2013, p. 1777-1780 ; grille du décret n° 2007-268, JORT n° 14 du 16 février 2007, p. 500-501) : la colonne A2 était portée au 7 juin 2013 pour tous les grades. Exacte pour le maître d'application principal, le maître d'application principal hors classe et le professeur des écoles (inchangés), elle est corrigée pour les autres. Maître, maître de l'éducation manuelle et technique, maître d'application et maître d'application de l'éducation manuelle et technique : l'entrée du 7 juin 2013 est supprimée, les valeurs de 2007 restent (catégorie B, ou A3 aux niveaux 2 à 25). Maître principal : colonne A3 (443 à 641 D) ; professeur principal : colonne A1 (611 à 887 D) ; professeur principal hors classe et professeur émérite : colonne A1 aux niveaux 6 à 25 (668,5 à 887 D). Notes D devenues fausses retirées.
+  - Infirmier principal (décret n° 2011-920, JORT n° 51 du 12 juillet 2011, p. 1234) : valeurs inchangées ; la note de la baisse de 451,25 à 443 D est corrigée : elle vaut pour les échelons 1 à 24 (-8,25 D chacun, décret n° 2000-1691, JORT n° 59 du 25 juillet 2000, p. 1781), l'échelon 25 (641 D) est nouveau.
+  - Cour des comptes (décrets n° 2000-506 et 2000-507, JORT n° 21 du 14 mars 2000, p. 623-629) et règlements municipaux (décrets n° 2000-1121, 2000-1122, 2000-1032, JORT n° 44 du 2 juin 2000 et n° 42 du 26 mai 2000) : notes « probable » sur le 0 de l'indemnité et sur le classement du traitement de base, sans changement de valeur. Rien n'est posé pour 488,5 / 508,5 D.
+
 ### 0.201.33 - [#618](https://github.com/openfisca/openfisca-tunisia/pull/618)
 
 * Changement mineur (titres de dossiers de paramètres ; retrait de deux paramètres fictifs).
