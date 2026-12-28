@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.32 - [#617](https://github.com/openfisca/openfisca-tunisia/pull/617)
+
+* Correction de paramètres (traitements de base de corps de la fonction publique, lectures du JORT du 28/12/2026, lot 9).
+* Zones impactées : `parameters/fonction_publique/{enseignants_lycees,surveillants_generaux_education,infirmiers_de_la_sante_publique}/**/traitement_de_base.yaml`, notes dans `enseignants_ecoles_primaires/**/traitement_de_base.yaml`, `greffes_cour_des_comptes/**` et `controleurs_reglements_municipaux/**`.
+* Détails :
+  - Références posées sans changement de valeur, sur tous les échelons, avec le décret de concordance et la grille du décret n° 2007-268 (JORT n° 14 de 2007, p. 500-501) : lycées (décret gouvernemental n° 2015-1165, JORT n° 71 du 4 septembre 2015, p. 2117), surveillants généraux en chef et hors classe (décret n° 2014-1462, JORT n° 36 du 6 mai 2014, p. 1084), infirmier principal (décret n° 2011-920, JORT n° 51 du 12 juillet 2011, p. 1234). Valeurs des échelons 1 et 2 comparées à la grille.
+  - Notes D (valeur inchangée) : maîtres du primaire au 7 juin 2013 (concordance du décret n° 2013-2226 : catégorie B ou A3, contre la colonne A2 portée) ; greffes de la Cour des comptes (décrets n° 2000-506 et 2000-507) ; contrôleurs des règlements municipaux (décrets n° 2000-1121, 2000-1122, 2000-1032).
+
 ### 0.201.31 - [#616](https://github.com/openfisca/openfisca-tunisia/pull/616)
 
 * Correction de paramètres (indemnités spécifiques mensuelles de corps de la fonction publique, lectures du JORT du 27/12/2026, lot 8).
