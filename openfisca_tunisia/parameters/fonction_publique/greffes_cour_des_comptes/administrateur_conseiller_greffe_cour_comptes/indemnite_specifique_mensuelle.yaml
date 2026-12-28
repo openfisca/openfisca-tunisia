@@ -1,37 +1,48 @@
 description: Indemnité spécifique mensuelle des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
 metadata:
+  notes:
+    '2004-01-01':
+    - note: "Probable : niveau déduit du décret n° 93-2582 (écart constant de 95 D par rapport aux valeurs précédemment portées, qui partaient des taux de 1992), les décrets postérieurs ajoutant des montants absolus ; non relu décret par décret. Les dates des tranches postérieures à 2001 restent à contrôler."
   label_ar: المنحة الخصوصية الشهرية لرتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 1
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -49,32 +60,40 @@ echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 2
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -92,32 +111,40 @@ echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 3
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -135,32 +162,40 @@ echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 4
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -178,32 +213,40 @@ echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 5
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -221,32 +264,40 @@ echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 6
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -264,32 +315,40 @@ echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 7
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -307,32 +366,40 @@ echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 8
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -350,32 +417,40 @@ echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 9
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -393,32 +468,40 @@ echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 10
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -436,32 +519,40 @@ echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 11
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -479,32 +570,40 @@ echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 12
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -522,32 +621,40 @@ echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 13
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -565,32 +672,40 @@ echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 14
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -608,32 +723,40 @@ echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 15
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -651,32 +774,40 @@ echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 16
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -694,32 +825,40 @@ echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 17
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -737,32 +876,40 @@ echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 18
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -780,32 +927,40 @@ echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 19
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -823,32 +978,40 @@ echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 20
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -866,32 +1029,40 @@ echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 21
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -909,32 +1080,40 @@ echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 22
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -952,32 +1131,40 @@ echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 23
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -995,32 +1182,40 @@ echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 24
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
@@ -1038,32 +1233,40 @@ echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des administrateurs conseillers greffes cours comptes du corps des greffes de la cour des comptes
   values:
     '2000-03-14':
-      value: 278.5
-    '2001-01-01':
-      value: 373.5
+      value: 404.5
+    '2000-07-01':
+      value: 436.5
+    '2001-07-01':
+      value: 468.5
     '2004-01-01':
-      value: 465.5
+      value: 560.5
     '2007-01-01':
-      value: 570.5
+      value: 665.5
     '2010-01-01':
-      value: 738.5
+      value: 833.5
     '2016-01-01':
-      value: 758.5
+      value: 853.5
     '2025-01-01':
-      value: 1058.5
+      value: 1153.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة متصرف مستشار لكتابة محكمة المحاسبات (سلك كتابة محكمة المحاسبات)
     short_label: Échelon 25
     unit: currency
     reference:
       '2000-03-14':
-        title: Décret 96-1912/1908/1909 Art.2 (augmentation globale 1996-1998 ; Art.1=1re
-          tranche, NON sommee)
-      '2001-01-01':
-        title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
-          + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
+      - title: "Décret n° 93-2582 du 20 décembre 1993 (taux de l'indemnité de procédure des greffes de la Cour des comptes au 1er juillet 1995, remplaçant l'art. 3 du décret n° 92-2125), décret n° 96-1909 et décret n° 99-2427, art. 1 et 2"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo09199.pdf"
+        note: "Valeur = taux de 1995 (283,5 D, JORT n° 3 du 11 janvier 1994, p. 28) + augmentation globale 1996-1998 du décret n° 96-1909 (90 D, JORT n° 85 du 22 octobre 1996, p. 2099-2100) + première tranche 1999-2001 du décret n° 99-2427 (+31 D au 1er juillet 1999, JORT n° 91 du 12 novembre 1999, p. 2304-2305). Lus à l'image le 28/12/2026. Fondement : décret n° 92-2125 du 7 décembre 1992, art. 3 (JORT n° 83 du 15 décembre 1992, p. 1580). Posée à la date du statut (14 mars 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1207 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0472000.pdf"
+        note: "JORT n° 47 du 13 juin 2000, p. 1438 : +32 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-854 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0332001.pdf"
+        note: "JORT n° 33 du 24 avril 2001, p. 921 (lu à l'image le 28/12/2026) : +32 D par mois à compter du 1er juillet 2001, non au 1er janvier 2001."
       '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
+        title: Décret 2002-2824 (augmentation globale 2002-2004)
       '2007-01-01':
         title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
           specifique)
