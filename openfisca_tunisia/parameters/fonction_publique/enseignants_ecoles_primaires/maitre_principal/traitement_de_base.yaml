@@ -1,18 +1,24 @@
 description: Traitement de base mensuel des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
 metadata:
+  notes:
+    '2007-04-01':
+    - note: "Probable : avant le 1er avril 2007 aucune valeur n'est portée. Le grade existait (décret n° 99-1634 du 26 juillet 1999 ; décret n° 2003-2432, art. 1er, JORT n° 97 du 5 décembre 2003, p. 3564-3566, en catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), mais la grille antérieure (décret n° 97-1832) n'a pas été relue, et la date d'effet du décret n° 2003-2432 n'est pas écrite dans le texte (publication le 5 décembre 2003). Les valeurs de la grille du décret n° 2007-268 (colonne A3) valent donc aussi pour le 7 juin 2013 : la concordance de 2013 n'est pas une rupture pour ce grade (lu le 28/12/2026)."
   label_ar: المرتب الأساسي الشهري لرتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
   short_label: Traitement de base
 echelon_1:
   description: Traitement de base mensuel de l'échelon 1 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 443.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 1 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 1
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 1). Page selon la convention du pied de page."
@@ -22,14 +28,17 @@ echelon_1:
 echelon_2:
   description: Traitement de base mensuel de l'échelon 2 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 451.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 2 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 2
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 2). Page selon la convention du pied de page."
@@ -39,14 +48,17 @@ echelon_2:
 echelon_3:
   description: Traitement de base mensuel de l'échelon 3 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 459.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 3 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 3
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 3). Page selon la convention du pied de page."
@@ -56,14 +68,17 @@ echelon_3:
 echelon_4:
   description: Traitement de base mensuel de l'échelon 4 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 467.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 4 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 4
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 4). Page selon la convention du pied de page."
@@ -73,14 +88,17 @@ echelon_4:
 echelon_5:
   description: Traitement de base mensuel de l'échelon 5 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 476.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 5 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 5
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 5). Page selon la convention du pied de page."
@@ -90,14 +108,17 @@ echelon_5:
 echelon_6:
   description: Traitement de base mensuel de l'échelon 6 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 484.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 6 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 6
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 6). Page selon la convention du pied de page."
@@ -107,14 +128,17 @@ echelon_6:
 echelon_7:
   description: Traitement de base mensuel de l'échelon 7 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 492.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 7 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 7
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 7). Page selon la convention du pied de page."
@@ -124,14 +148,17 @@ echelon_7:
 echelon_8:
   description: Traitement de base mensuel de l'échelon 8 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 500.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 8 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 8
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 8). Page selon la convention du pied de page."
@@ -141,14 +168,17 @@ echelon_8:
 echelon_9:
   description: Traitement de base mensuel de l'échelon 9 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 509.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 9 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 9
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 9). Page selon la convention du pied de page."
@@ -158,14 +188,17 @@ echelon_9:
 echelon_10:
   description: Traitement de base mensuel de l'échelon 10 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 517.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 10 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 10
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 10). Page selon la convention du pied de page."
@@ -175,14 +208,17 @@ echelon_10:
 echelon_11:
   description: Traitement de base mensuel de l'échelon 11 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 525.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 11 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 11
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 11). Page selon la convention du pied de page."
@@ -192,14 +228,17 @@ echelon_11:
 echelon_12:
   description: Traitement de base mensuel de l'échelon 12 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 533.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 12 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 12
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 12). Page selon la convention du pied de page."
@@ -209,14 +248,17 @@ echelon_12:
 echelon_13:
   description: Traitement de base mensuel de l'échelon 13 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 542.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 13 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 13
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 13). Page selon la convention du pied de page."
@@ -226,14 +268,17 @@ echelon_13:
 echelon_14:
   description: Traitement de base mensuel de l'échelon 14 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 550.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 14 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 14
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 14). Page selon la convention du pied de page."
@@ -243,14 +288,17 @@ echelon_14:
 echelon_15:
   description: Traitement de base mensuel de l'échelon 15 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 558.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 15 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 15
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 15). Page selon la convention du pied de page."
@@ -260,14 +308,17 @@ echelon_15:
 echelon_16:
   description: Traitement de base mensuel de l'échelon 16 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 566.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 16 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 16
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 16). Page selon la convention du pied de page."
@@ -277,14 +328,17 @@ echelon_16:
 echelon_17:
   description: Traitement de base mensuel de l'échelon 17 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 575.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 17 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 17
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 17). Page selon la convention du pied de page."
@@ -294,14 +348,17 @@ echelon_17:
 echelon_18:
   description: Traitement de base mensuel de l'échelon 18 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 583.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 18 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 18
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 18). Page selon la convention du pied de page."
@@ -311,14 +368,17 @@ echelon_18:
 echelon_19:
   description: Traitement de base mensuel de l'échelon 19 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 591.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 19 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 19
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 19). Page selon la convention du pied de page."
@@ -328,14 +388,17 @@ echelon_19:
 echelon_20:
   description: Traitement de base mensuel de l'échelon 20 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 599.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 20 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 20
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 20). Page selon la convention du pied de page."
@@ -345,14 +408,17 @@ echelon_20:
 echelon_21:
   description: Traitement de base mensuel de l'échelon 21 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 608.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 21 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 21
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 21). Page selon la convention du pied de page."
@@ -362,14 +428,17 @@ echelon_21:
 echelon_22:
   description: Traitement de base mensuel de l'échelon 22 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 616.25
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 22 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 22
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 22). Page selon la convention du pied de page."
@@ -379,14 +448,17 @@ echelon_22:
 echelon_23:
   description: Traitement de base mensuel de l'échelon 23 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 624.5
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 23 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 23
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 23). Page selon la convention du pied de page."
@@ -396,14 +468,17 @@ echelon_23:
 echelon_24:
   description: Traitement de base mensuel de l'échelon 24 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 632.75
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 24 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 24
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 24). Page selon la convention du pied de page."
@@ -413,14 +488,17 @@ echelon_24:
 echelon_25:
   description: Traitement de base mensuel de l'échelon 25 des maitres principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
-    '2013-06-07':
+    '2007-04-01':
       value: 641.0
   metadata:
     label_ar: المرتب الأساسي الشهري للدرجة 25 من رتبة معلم أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 25
     unit: currency
     reference:
-      '2013-06-07':
+      '2007-04-01':
+      - title: "Décret n° 2003-2432 du 24 novembre 2003 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
+        href: "https://www.pist.tn/jort/2003/2003F/Jo0972003.pdf"
+        note: "JORT n° 97 du 5 décembre 2003, p. 3564-3566 (maître principal : catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu à l'image le 28/12/2026. Le grade existait donc avant 2013 (décret n° 99-1634 du 26 juillet 1999, JORT n° 63, p. 1297-1298, titre seul vu). Le montant vient de la grille du décret n° 2007-268 (colonne A3, même niveau)."
       - title: "Décret n° 2013-2226 du 3 juin 2013 (concordance des échelons et des niveaux de la grille, enseignants des écoles primaires), article 1er"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1780 (catégorie A3, échelons 1 à 25 correspondant aux niveaux 1 à 25), lu le 28/12/2026. Le texte place le grade ; le montant vient de la grille du décret n° 2007-268 (colonne A3, niveau 25). Page selon la convention du pied de page."

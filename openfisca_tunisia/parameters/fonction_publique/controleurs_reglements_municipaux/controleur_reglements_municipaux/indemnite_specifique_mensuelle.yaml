@@ -1,16 +1,15 @@
 description: Indemnité spécifique mensuelle des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
 metadata:
-  notes:
-    '2000-06-02':
-    - note: "Indécidable (D) : le décret n° 2000-1032 du 15 mai 2000, art. 1er (JORT n° 42 du 26 mai 2000, p. 1172, lu à l'image le 28/12/2026) majore l'indemnité de contrôle des règlements municipaux de 20 D par mois à compter du 1er juillet 2000 (au titre de l'année 2000). Aucune date n'est portée entre le 2 juin 2000 et le 1er janvier 2001 : soit le montant du 1er janvier 2001 intègre cette majoration, soit elle manque ; la structure de l'indemnité (décrets n° 96-1913 et 99-2186) n'a pas été lue. Valeur inchangée."
   label_ar: المنحة الخصوصية الشهرية لرتبة مراقب التراتيب البلدية (سلك مراقبي التراتيب البلدية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
   description: Indemnité spécifique mensuelle de l'échelon 1 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -26,9 +25,17 @@ echelon_1:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -41,8 +48,10 @@ echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -58,9 +67,17 @@ echelon_2:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -73,8 +90,10 @@ echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -90,9 +109,17 @@ echelon_3:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -105,8 +132,10 @@ echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -122,9 +151,17 @@ echelon_4:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -137,8 +174,10 @@ echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -154,9 +193,17 @@ echelon_5:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -169,8 +216,10 @@ echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -186,9 +235,17 @@ echelon_6:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -201,8 +258,10 @@ echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -218,9 +277,17 @@ echelon_7:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -233,8 +300,10 @@ echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -250,9 +319,17 @@ echelon_8:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -265,8 +342,10 @@ echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -282,9 +361,17 @@ echelon_9:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -297,8 +384,10 @@ echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -314,9 +403,17 @@ echelon_10:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -329,8 +426,10 @@ echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -346,9 +445,17 @@ echelon_11:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -361,8 +468,10 @@ echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -378,9 +487,17 @@ echelon_12:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -393,8 +510,10 @@ echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -410,9 +529,17 @@ echelon_13:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -425,8 +552,10 @@ echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -442,9 +571,17 @@ echelon_14:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -457,8 +594,10 @@ echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -474,9 +613,17 @@ echelon_15:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -489,8 +636,10 @@ echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -506,9 +655,17 @@ echelon_16:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -521,8 +678,10 @@ echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -538,9 +697,17 @@ echelon_17:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -553,8 +720,10 @@ echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -570,9 +739,17 @@ echelon_18:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -585,8 +762,10 @@ echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -602,9 +781,17 @@ echelon_19:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -617,8 +804,10 @@ echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -634,9 +823,17 @@ echelon_20:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -649,8 +846,10 @@ echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -666,9 +865,17 @@ echelon_21:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -681,8 +888,10 @@ echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -698,9 +907,17 @@ echelon_22:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -713,8 +930,10 @@ echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -730,9 +949,17 @@ echelon_23:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -745,8 +972,10 @@ echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -762,9 +991,17 @@ echelon_24:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
@@ -777,8 +1014,10 @@ echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des contrôleurs règlements municipaux du corps des contrôleurs des règlements municipaux
   values:
     '2000-06-02':
-      value: 211.0
-    '2001-01-01':
+      value: 231.0
+    '2000-07-01':
+      value: 251.0
+    '2001-07-01':
       value: 271.0
     '2004-06-07':
       value: 329.0
@@ -794,9 +1033,17 @@ echelon_25:
     unit: currency
     reference:
       '2000-06-02':
-        title: Décret 96-1913 (global 1996-1998)
-      '2001-01-01':
-        title: Décret 99-2186 (global 1999-2001)
+      - title: "Décret n° 99-2186 du 4 octobre 1999 (indemnité de contrôle des règlements municipaux ; augmentation globale 1999-2001, première tranche au 1er juillet 1999), art. 1 et 2, sur la base du décret n° 93-2064 du 11 octobre 1993 et du décret n° 96-1913"
+        href: "https://www.pist.tn/jort/1999/1999F/Jo08299.pdf"
+        note: "JORT n° 82 du 12 octobre 1999, p. 1934 (lu à l'image le 28/12/2026). Valeur du 1er juillet 1999 : taux de 1995 du décret n° 93-2064 (JORT n° 79 du 19 octobre 1993, p. 1757-1758) + augmentation globale 1996-1998 du décret n° 96-1913 (JORT n° 85 du 22 octobre 1996, p. 2102) + première tranche de 1999 (+20). Posée à la date de création du grade (2 juin 2000)."
+      '2000-07-01':
+      - title: "Décret n° 2000-1032 du 15 mai 2000 (deuxième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2000/2000F/Jo0422000.pdf"
+        note: "JORT n° 42 du 26 mai 2000, p. 1171-1172 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2000."
+      '2001-07-01':
+      - title: "Décret n° 2001-819 du 10 avril 2001 (troisième tranche de l'augmentation 1999-2001), art. 1er"
+        href: "https://www.pist.tn/jort/2001/2001F/Jo0312001.pdf"
+        note: "JORT n° 31 du 17 avril 2001, p. 843 (lu à l'image le 28/12/2026) : +20 D par mois à compter du 1er juillet 2001. Le total des trois tranches (75 / 60 / 50 D) du décret n° 99-2186 n'est atteint qu'à cette date, non au 1er janvier 2001."
       '2004-06-07':
         title: Décret 2002-2837 (global 2002-2004) + 2004-1327 (inspecteur 451 absolu)
       '2007-01-01':
