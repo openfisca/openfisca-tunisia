@@ -1,5 +1,8 @@
 description: Indemnité spécifique mensuelle des inspecteurs en chefs controles économiques du corps des corps du contrôle économique
 metadata:
+  notes:
+    '2013-07-30':
+    - note: "Indemnité de recherches économiques (D. 2013-3114 : « enquêtes économiques » dans la traduction française ; « منحة الأبحاث الاقتصادية » dans le texte arabe, même indemnité que celle des décrets généraux). Valeur de base du 30 juillet 2013 : établie, date de publication (probable). Crans cumulatifs ajoutés : décret gouvernemental n° 2016-1 (cinq tranches, 2016-2018), puis n° 2019-209, 2019-1133 et 2020-767, et valeurs du décret n° 2022-797 relevées du cumul (lecture cumulative : probable). Catégories (D. 2013-3112, art. 15) : inspecteur général, en chef, central A1 ; inspecteur A2 ; attaché A3 ; agent B. Tier C lot 19."
   label_ar: المنحة الخصوصية الشهرية لرتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -7,20 +10,63 @@ echelon_1:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 1
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -38,20 +84,63 @@ echelon_2:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 2
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -69,20 +158,63 @@ echelon_3:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 3
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -100,20 +232,63 @@ echelon_4:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 4
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -131,20 +306,63 @@ echelon_5:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 5
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -162,20 +380,63 @@ echelon_6:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 6
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -193,20 +454,63 @@ echelon_7:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 7
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -224,20 +528,63 @@ echelon_8:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 8
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -255,20 +602,63 @@ echelon_9:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 9
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -286,20 +676,63 @@ echelon_10:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 10
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -317,20 +750,63 @@ echelon_11:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 11
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -348,20 +824,63 @@ echelon_12:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 12
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -379,20 +898,63 @@ echelon_13:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 13
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -410,20 +972,63 @@ echelon_14:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 14
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -441,20 +1046,63 @@ echelon_15:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 15
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -472,20 +1120,63 @@ echelon_16:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 16
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -503,20 +1194,63 @@ echelon_17:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 17
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -534,20 +1268,63 @@ echelon_18:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 18
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -565,20 +1342,63 @@ echelon_19:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 19
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
@@ -596,20 +1416,63 @@ echelon_20:
   values:
     '2013-07-30':
       value: 619.0
+    '2016-01-01':
+      value: 679.0
+    '2016-07-01':
+      value: 729.0
+    '2017-01-01':
+      value: 789.0
+    '2017-04-01':
+      value: 839.0
+    '2018-04-01':
+      value: 889.0
+    '2019-03-01':
+      value: 979.0
+    '2020-01-01':
+      value: 1069.0
+    '2020-08-01':
+      value: 1159.0
     '2022-10-01':
-      value: 719.0
+      value: 1259.0
     '2024-01-01':
-      value: 819.0
+      value: 1359.0
     '2025-01-01':
-      value: 919.0
+      value: 1459.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة متفقد رئيس للمراقبة الاقتصادية (سلك المراقبة الاقتصادية)
     short_label: Échelon 20
     unit: currency
     reference:
       '2013-07-30':
-        title: Décret 2013-3114 (art.3, indemnité des enquêtes économiques, montant
-          mensuel de base)
+        title: "Décret n° 2013-3114 du 22 juillet 2013, art. 2-3 (indemnité de recherches économiques ; « enquêtes économiques » dans la traduction française, même indemnité), JORT n° 61 du 30 juillet 2013, p. 2294"
+        note: "Aucune clause d'effet : date de publication (30 juillet 2013), probable. Montant de base établi (texte lu). Lot 19."
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Établi (texte lu) ; cumul avec les tranches suivantes et les décrets de 2019 : probable. Lot 19."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 1-2, JORT n° 20 du 8 mars 2019, p. 732-733 (1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul ; pages d'après le lot 13, non revérifiées. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4283-4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : l'art. 3 verse les deux tranches à compter du 1er janvier 2020 (date retenue, sans rappel). Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Liste et tableau, p. 2079. Lot 19. Majoration cumulative (même indemnité à la liste de l'art. 1 de chacun des décrets généraux) : lecture cumulative probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"

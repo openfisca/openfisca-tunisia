@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.44 - [#629](https://github.com/openfisca/openfisca-tunisia/pull/629)
+
+* Correction de paramètres (indemnités spécifiques mensuelles : contrôle économique, enseignants d'éducation physique et de jeunesse et sports, inspection du travail et de conciliation ; lot 19).
+* Zones impactées : `parameters/fonction_publique/{controle_economique,enseignants_education_physique,professeur_hors_classe_jeunesse_sports,professeur_principal_jeunesse_sports,inspection_du_travail_et_de_conciliation}/**/{indemnite_specifique_mensuelle,traitement_de_base}.yaml` (19 fichiers).
+* Détails :
+  - Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34) : cinq tranches cumulatives (1er janvier et 1er juillet 2016, 1er janvier et 1er avril 2017, 1er avril 2018) ajoutées aux corps du lot (A1 et A2 : 60 / 50 / 60 / 50 / 50 D ; A3 : 55 / 45 / 55 / 45 / 45 D ; B : 50 / 45 / 50 / 45 / 45 D). Non appliqué aux autres corps du modèle.
+  - Contrôle économique (6 grades) : indemnité de recherches économiques (le décret n° 2013-3114 dit « enquêtes économiques » en français) ; crans des décrets n° 2019-209, 2019-1133 et 2020-767 ajoutés, valeurs du décret n° 2022-797 relevées du cumul (lecture cumulative : probable).
+  - Éducation physique et jeunesse et sports (5 grades) : valeur du décret n° 2014-2438 posée au 11 juillet 2014 (publication, probable) au lieu du 26 janvier 2016 ; crans 2016-1, 2019-209 (cumulé), 2019-1133, 2020-767, 2022-797. Baisse de 2010 à 2014 non expliquée (indécidable) ; tranches 2012-2013 non posées.
+  - Inspection du travail et de conciliation (4 grades) : série de l'indemnité de l'inspection et de conciliation du 1er juillet 2010 (décret n° 2010-2770) à 2025 (décrets n° 2011-3314, 2012-2968, 2014-1779, puis crans généraux) à la place de la valeur nulle du 29 octobre 2010 ; `traitement_de_base` daté du 1er juillet 2010 (décret n° 2010-2768, art. 24), valeurs inchangées.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.43 - [#628](https://github.com/openfisca/openfisca-tunisia/pull/628)
 
 * Correction de paramètres (conciliation et règlements municipaux : arrêts et tranches ; greffes des juridictions judiciaires 1999-2001 ; lot 18).
