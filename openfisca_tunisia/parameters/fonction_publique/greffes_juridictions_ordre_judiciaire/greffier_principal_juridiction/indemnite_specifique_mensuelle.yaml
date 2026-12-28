@@ -9,26 +9,44 @@ echelon_1:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 1
@@ -40,18 +58,45 @@ echelon_1:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -83,26 +128,44 @@ echelon_2:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 2
@@ -114,18 +177,45 @@ echelon_2:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -157,26 +247,44 @@ echelon_3:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 3
@@ -188,18 +296,45 @@ echelon_3:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -231,26 +366,44 @@ echelon_4:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 4
@@ -262,18 +415,45 @@ echelon_4:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -305,26 +485,44 @@ echelon_5:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 5
@@ -336,18 +534,45 @@ echelon_5:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -379,26 +604,44 @@ echelon_6:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 6
@@ -410,18 +653,45 @@ echelon_6:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -453,26 +723,44 @@ echelon_7:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 7
@@ -484,18 +772,45 @@ echelon_7:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -527,26 +842,44 @@ echelon_8:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 8
@@ -558,18 +891,45 @@ echelon_8:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -601,26 +961,44 @@ echelon_9:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 9
@@ -632,18 +1010,45 @@ echelon_9:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -675,26 +1080,44 @@ echelon_10:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 10
@@ -706,18 +1129,45 @@ echelon_10:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -749,26 +1199,44 @@ echelon_11:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 11
@@ -780,18 +1248,45 @@ echelon_11:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -823,26 +1318,44 @@ echelon_12:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 12
@@ -854,18 +1367,45 @@ echelon_12:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -897,26 +1437,44 @@ echelon_13:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 13
@@ -928,18 +1486,45 @@ echelon_13:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -971,26 +1556,44 @@ echelon_14:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 14
@@ -1002,18 +1605,45 @@ echelon_14:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1045,26 +1675,44 @@ echelon_15:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 15
@@ -1076,18 +1724,45 @@ echelon_15:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1119,26 +1794,44 @@ echelon_16:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 16
@@ -1150,18 +1843,45 @@ echelon_16:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1193,26 +1913,44 @@ echelon_17:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 17
@@ -1224,18 +1962,45 @@ echelon_17:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1267,26 +2032,44 @@ echelon_18:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 18
@@ -1298,18 +2081,45 @@ echelon_18:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1341,26 +2151,44 @@ echelon_19:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 19
@@ -1372,18 +2200,45 @@ echelon_19:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1415,26 +2270,44 @@ echelon_20:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 20
@@ -1446,18 +2319,45 @@ echelon_20:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1489,26 +2389,44 @@ echelon_21:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 21
@@ -1520,18 +2438,45 @@ echelon_21:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1563,26 +2508,44 @@ echelon_22:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 22
@@ -1594,18 +2557,45 @@ echelon_22:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1637,26 +2627,44 @@ echelon_23:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 23
@@ -1668,18 +2676,45 @@ echelon_23:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1711,26 +2746,44 @@ echelon_24:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 24
@@ -1742,18 +2795,45 @@ echelon_24:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1785,26 +2865,44 @@ echelon_25:
       value: 196.5
     '2001-01-01':
       value: 271.5
-    '2004-01-01':
-      value: 344.0
-    '2007-01-01':
-      value: 429.5
-    '2010-01-01':
-      value: 538.5
-    '2016-01-01':
-      value: 558.5
+    '2002-07-01':
+      value: 366.0
+    '2003-07-01':
+      value: 391.0
+    '2004-07-01':
+      value: 416.0
+    '2005-07-01':
+      value: 440.0
+    '2006-01-01':
+      value: 453.0
+    '2006-07-01':
+      value: 477.0
+    '2007-07-01':
+      value: 501.5
+    '2008-07-01':
+      value: 537.5
+    '2009-07-01':
+      value: 573.5
+    '2010-07-01':
+      value: 610.5
+    '2012-07-01':
+      value: 645.5
+    '2013-01-01':
+      value: 680.5
+    '2014-01-01':
+      value: 700.5
     '2019-03-01':
-      value: 638.5
+      value: 780.5
     '2020-01-01':
-      value: 728.5
+      value: 870.5
     '2020-08-01':
-      value: 803.5
+      value: 945.5
     '2022-10-01':
-      value: 876.5
+      value: 1018.5
     '2024-01-01':
-      value: 949.5
+      value: 1091.5
     '2025-01-01':
-      value: 1023.5
+      value: 1165.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة كاتب محكمة أول (سلك كتابة المحاكم العدلية)
     short_label: Échelon 25
@@ -1816,18 +2914,45 @@ echelon_25:
       '2001-01-01':
         title: Décret 2000-2452 Art.1 (institution grades general/en chef, taux absolu)
           + 99-2311/2356/2427 (global 1999-2001) + 2000-2452 Art.2 (+64 general/chef)
-      '2004-01-01':
-        title: Décret 2002-3023/2824 (augmentation globale 2002-2004)
-      '2007-01-01':
-        title: Décret 2005-3169/3164 (global 2005-2007) + 2006-463/460/459 (+13 augmentation
-          specifique)
-      '2010-01-01':
-        title: Décret 2008-4085/4064/4062 (augmentation globale 2008-2010)
-      '2012-11-29':
-        title: Décret 2012-2964/2961/2960 (+35 administrateur general uniquement)
-      '2016-01-01':
-        title: Décret 2014-1715/2597/2598 (+20 grades A / +15 greffier-adjoint-huissier
-          ; augmentation specifique, flat)
+      '2002-07-01':
+      - title: "Décret n° 2002-3023, art. 1 et 2, JORT n° 98 du 26 novembre 2002, p. 2808-2809"
+        note: "1re tranche de l'augmentation globale 2002-2004, mêmes montants que la Cour des comptes (92 D pour les administrateurs généraux, en chef et conseillers ; 82,5 / 72,5 / 58 / 48,5 / 43,5 pour les autres). Niveau : relevé de 95 / 86 / 72 / 56 / 45 / 40 D (administrateur conseiller, administrateur, greffier principal, greffier, greffier adjoint, huissier) par rapport aux taux de 1992 : taux de 1995 du décret n° 94-194 (JORT n° 9 du 1er février 1994), identiques à ceux de la Cour des comptes. Décrets 1996-2001 non relus pour ce corps (le niveau avant le 1er juillet 2002 reste à reprendre)."
+      '2003-07-01':
+      - title: "Décret n° 2003-1868, JORT n° 71 de 2003, p. 2701"
+        note: "2e tranche de l'augmentation 2002-2004."
+      '2004-07-01':
+      - title: "Décret n° 2004-1939, art. 1, JORT n° 68 du 24 août 2004, p. 2398-2399"
+        note: "3e tranche de l'augmentation 2002-2004."
+      '2005-07-01':
+      - title: "Décret n° 2005-3169, JORT n° 100 du 16 décembre 2005, p. 3536"
+        note: "1re tranche de l'augmentation globale 2005-2007."
+      '2006-01-01':
+      - title: "Décret n° 2006-463, JORT n° 15 du 21 février 2006, p. 397"
+        note: "Augmentation « spécifique » de 13 D pour les huit grades, à compter du 1er janvier 2006."
+      '2006-07-01':
+      - title: "Décret n° 2006-2109, JORT n° 63 du 8 août 2006, p. 2128"
+        note: "2e tranche de l'augmentation 2005-2007."
+      '2007-07-01':
+      - title: "Décret n° 2007-1193, JORT n° 40 de 2007, p. 1649"
+        note: "3e tranche de l'augmentation 2005-2007."
+      '2008-07-01':
+      - title: "Décret n° 2008-4085, JORT n° 3 de 2009, p. 117-118"
+        note: "1re tranche de l'augmentation globale 2008-2010."
+      '2009-07-01':
+      - title: "Décret n° 2009-2160, JORT n° 58 de 2009, p. 1981-1982"
+        note: "2e tranche de l'augmentation 2008-2010."
+      '2010-07-01':
+      - title: "Décret n° 2010-1312, JORT n° 45 de 2010, p. 1571-1572"
+        note: "3e tranche de l'augmentation 2008-2010."
+      '2012-07-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "Augmentation de 35 D pour les huit grades à compter du 1er juillet 2012, puis de 35 D au 1er janvier 2013. Le modèle ne portait que +35 D pour les administrateurs généraux au 29 novembre 2012."
+      '2013-01-01':
+      - title: "Décret n° 2012-2964, JORT n° 97 du 7 décembre 2012, p. 3126"
+        note: "2e tranche de l'augmentation de 2012 : +35 D pour les huit grades à compter du 1er janvier 2013."
+      '2014-01-01':
+      - title: "Décret n° 2014-1715, JORT n° 41 du 23 mai 2014, p. 1281"
+        note: "Augmentation spécifique de 20 D (grades supérieurs) ou 15 D (greffiers, greffiers adjoints, huissiers), tableau à trois colonnes (1er janvier 2014, 2015, 2016 ; lu à l'image). Lecture A retenue : un seul versement, au 1er janvier 2014 (le modèle le posait au 1er janvier 2016). Lecture B (trois crans cumulés) non écartée : pièce externe à trouver."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A3 +80 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
