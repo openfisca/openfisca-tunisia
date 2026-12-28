@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.45 - [#630](https://github.com/openfisca/openfisca-tunisia/pull/630)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de 54 corps de la fonction publique : décret gouvernemental n° 2016-1 ; lot 20).
+* Zones impactées : `parameters/fonction_publique/<corps>/<grade>/indemnite_specifique_mensuelle.yaml` (274 fichiers).
+* Détails :
+  - Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34) : cinq tranches cumulatives (1er janvier et 1er juillet 2016, 1er janvier et 1er avril 2017, 1er avril 2018) ajoutées à la valeur de base du 31 décembre 2015 (A1 et A2 : 60 / 50 / 60 / 50 / 50 D ; A3 : 55 / 45 / 55 / 45 / 45 D ; B : 50 / 45 / 50 / 45 / 45 D ; C et D : 50 / 35 / 50 / 35 / 35 D). Les valeurs déjà présentes du 1er mars 2019 à 2025 sont relevées du cumul (+270 D pour A1 et A2, +245 D pour A3, +235 D pour B, +205 D pour C et D) : lecture cumulative, probable. Les valeurs de 2019-2025 n'intégraient pas déjà ces tranches (contrôle sur tous les grades).
+  - Enseignants des écoles préparatoires et des lycées (`enseignants_lycees`) et enseignants de langue anglaise et d'informatique : deux tranches seulement (art. 2, 1er janvier 2016 et 1er janvier 2017 : +60 D chacune, soit +120 D relevés de 2019 à 2025) ; l'art. 3 n'est pas appliqué, l'art. 4 le déclarant non cumulable avec la majoration du décret gouvernemental n° 2015-1162 du 3 septembre 2015 (lecture probable).
+  - Maîtres principaux d'éducation physique et sportive : valeur de 459,5 D datée du 11 juillet 2014 (décret n° 2014-2438, même montant que le décret gouvernemental n° 2016-153, date de publication : probable) au lieu du 26 janvier 2016.
+  - Non appliqué : corps de valeur nulle (aucune ISM au modèle), corps exclus ou à instruire par le juriste ; voir la description de la PR.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.44 - [#629](https://github.com/openfisca/openfisca-tunisia/pull/629)
 
 * Correction de paramètres (indemnités spécifiques mensuelles : contrôle économique, enseignants d'éducation physique et de jeunesse et sports, inspection du travail et de conciliation ; lot 19).

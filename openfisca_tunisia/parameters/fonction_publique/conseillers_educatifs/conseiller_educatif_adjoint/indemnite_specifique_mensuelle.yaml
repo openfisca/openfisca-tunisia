@@ -1,5 +1,8 @@
 description: Indemnité spécifique mensuelle des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
 metadata:
+  notes:
+    '2016-01-01':
+    - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A3, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +55 D, 1er juillet 2016 : +45 D, 1er janvier 2017 : +55 D, 1er avril 2017 : +45 D, 1er avril 2018 : +45 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+245 D) : lecture cumulative probable. Tier C lot 20."
   label_ar: المنحة الخصوصية الشهرية لرتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -15,18 +18,28 @@ echelon_1:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 1
@@ -42,24 +55,42 @@ echelon_1:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -73,18 +104,28 @@ echelon_2:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 2
@@ -100,24 +141,42 @@ echelon_2:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -131,18 +190,28 @@ echelon_3:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 3
@@ -158,24 +227,42 @@ echelon_3:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -189,18 +276,28 @@ echelon_4:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 4
@@ -216,24 +313,42 @@ echelon_4:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -247,18 +362,28 @@ echelon_5:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 5
@@ -274,24 +399,42 @@ echelon_5:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -305,18 +448,28 @@ echelon_6:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 6
@@ -332,24 +485,42 @@ echelon_6:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -363,18 +534,28 @@ echelon_7:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 7
@@ -390,24 +571,42 @@ echelon_7:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -421,18 +620,28 @@ echelon_8:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 8
@@ -448,24 +657,42 @@ echelon_8:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -479,18 +706,28 @@ echelon_9:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 9
@@ -506,24 +743,42 @@ echelon_9:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -537,18 +792,28 @@ echelon_10:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 10
@@ -564,24 +829,42 @@ echelon_10:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -595,18 +878,28 @@ echelon_11:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 11
@@ -622,24 +915,42 @@ echelon_11:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -653,18 +964,28 @@ echelon_12:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 12
@@ -680,24 +1001,42 @@ echelon_12:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -711,18 +1050,28 @@ echelon_13:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 13
@@ -738,24 +1087,42 @@ echelon_13:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -769,18 +1136,28 @@ echelon_14:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 14
@@ -796,24 +1173,42 @@ echelon_14:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -827,18 +1222,28 @@ echelon_15:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 15
@@ -854,24 +1259,42 @@ echelon_15:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -885,18 +1308,28 @@ echelon_16:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 16
@@ -912,24 +1345,42 @@ echelon_16:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -943,18 +1394,28 @@ echelon_17:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 17
@@ -970,24 +1431,42 @@ echelon_17:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1001,18 +1480,28 @@ echelon_18:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 18
@@ -1028,24 +1517,42 @@ echelon_18:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1059,18 +1566,28 @@ echelon_19:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 19
@@ -1086,24 +1603,42 @@ echelon_19:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1117,18 +1652,28 @@ echelon_20:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 20
@@ -1144,24 +1689,42 @@ echelon_20:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1175,18 +1738,28 @@ echelon_21:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 21
@@ -1202,24 +1775,42 @@ echelon_21:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1233,18 +1824,28 @@ echelon_22:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 22
@@ -1260,24 +1861,42 @@ echelon_22:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des conseillers educatifs adjoints du corps des conseillers éducatifs relevant du ministère de l'éducation
   values:
@@ -1291,18 +1910,28 @@ echelon_23:
       value: 665.0
     '2013-01-01':
       value: 735.0
-    '2019-03-01':
-      value: 815.0
-    '2020-01-01':
-      value: 905.0
-    '2020-08-01':
+    '2016-01-01':
+      value: 790.0
+    '2016-07-01':
+      value: 835.0
+    '2017-01-01':
+      value: 890.0
+    '2017-04-01':
+      value: 935.0
+    '2018-04-01':
       value: 980.0
+    '2019-03-01':
+      value: 1060.0
+    '2020-01-01':
+      value: 1150.0
+    '2020-08-01':
+      value: 1225.0
     '2022-10-01':
-      value: 1053.0
+      value: 1298.0
     '2024-01-01':
-      value: 1126.0
+      value: 1371.0
     '2025-01-01':
-      value: 1200.0
+      value: 1445.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة مستشار تربوي مساعد (سلك المستشارين التربويين بوزارة التربية)
     short_label: Échelon 23
@@ -1318,21 +1947,39 @@ echelon_23:
         title: Décret 2008-4102
       '2013-01-01':
         title: Décret 2012-2972
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A3 +55 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A3 +45 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A3 +73 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A3 +74 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A3 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+220 D : 73/73/74 D aux trois dates). Valeur relevée de +245 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
