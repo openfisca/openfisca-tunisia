@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.35 - [#620](https://github.com/openfisca/openfisca-tunisia/pull/620)
+
+* Évolution du système des pensions (refonte du régime des salariés agricoles, RSA) et ajout de paramètres.
+* Zones impactées : `openfisca_tunisia_pension/regimes/rsa.py` et `variables/rsa.py` (engendré), `parameters/retraite/rsa/{coefficient_multiplicateur/**,salaire_reference/**}`, `tests_pension/formulas/rsa/{pension,salaire_de_reference}.yaml`.
+* Détails :
+  - La pension RSA est calculée selon la loi n° 81-6 du 12 février 1981 (JORT n° 9 du 13 février 1981, p. 267 et 270). Avant, `rsa_pension` et `rsa_taux_de_liquidation` ne s'exécutaient pas (durée d'assurance, salaire de référence et âge non définis ; barème d'annuités absent des paramètres) et le salaire de référence moyennait des salaires déclarés.
+  - Salaire de référence (art. 50) : SMAG journalier × 300 jours × le plus grand du coefficient multiplicateur moyen des trois et des cinq années qui précèdent l'année d'ouverture. Nouvelle variable d'entrée annuelle `rsa_coefficient_multiplicateur` (défaut 1) ; nouveau paramètre `retraite.rsa.salaire_reference.jours_annuels_smag` (300). Hypothèses (le texte se tait) : coefficient moyen pondéré par les trimestres validés de chaque année, années sans trimestre ignorées (coefficient 1 si aucune), SMAG au 1er janvier de l'année d'ouverture.
+  - Coefficients de l'article 18 : `retraite.rsa.coefficient_multiplicateur.{ouvrier_ordinaire,ouvrier_specialise,ouvrier_qualifie}` = 1 ; 1,5 ; 2. Le « 1/5 » imprimé dans l'édition française est lu 1,5 (édition arabe) : note « probable ».
+  - Taux (art. 49) : 40 % à 40 trimestres, plus 0,5 % par trimestre, au plus 80 %, lu dans les paramètres existants. Éligibilité (art. 48) : 60 ans au moins (>= et non >) et 40 trimestres ; la cessation d'activité n'est pas modélisée.
+  - Pension = éligibilité × taux × salaire de référence. Plus de pension minimale de 0,4 SMAG (sans texte pour le régime ordinaire ; elle ne mord pas) ni de logique 300/180 jours sans texte.
+  - Tests : cas 3 ans / 5 ans, coefficient 2, pondération par trimestres, 40 trimestres pile, 44, 120 et 130 trimestres, âge 59 et 60, 39 trimestres. Les tests Python de `tests_pension` en erreur numba (`partition(float32)`) en local sont antérieurs à ce changement.
+
 ### 0.201.34 - [#619](https://github.com/openfisca/openfisca-tunisia/pull/619)
 
 * Correction de paramètres (traitements de base de corps de la fonction publique, lectures du JORT du 28/12/2026, lot 10).
@@ -8,6 +20,7 @@
   - Écoles primaires (concordance du décret n° 2013-2226 du 3 juin 2013, art. 1er, JORT n° 46 du 7 juin 2013, p. 1777-1780 ; grille du décret n° 2007-268, JORT n° 14 du 16 février 2007, p. 500-501) : la colonne A2 était portée au 7 juin 2013 pour tous les grades. Exacte pour le maître d'application principal, le maître d'application principal hors classe et le professeur des écoles (inchangés), elle est corrigée pour les autres. Maître, maître de l'éducation manuelle et technique, maître d'application et maître d'application de l'éducation manuelle et technique : l'entrée du 7 juin 2013 est supprimée, les valeurs de 2007 restent (catégorie B, ou A3 aux niveaux 2 à 25). Maître principal : colonne A3 (443 à 641 D) ; professeur principal : colonne A1 (611 à 887 D) ; professeur principal hors classe et professeur émérite : colonne A1 aux niveaux 6 à 25 (668,5 à 887 D). Notes D devenues fausses retirées.
   - Infirmier principal (décret n° 2011-920, JORT n° 51 du 12 juillet 2011, p. 1234) : valeurs inchangées ; la note de la baisse de 451,25 à 443 D est corrigée : elle vaut pour les échelons 1 à 24 (-8,25 D chacun, décret n° 2000-1691, JORT n° 59 du 25 juillet 2000, p. 1781), l'échelon 25 (641 D) est nouveau.
   - Cour des comptes (décrets n° 2000-506 et 2000-507, JORT n° 21 du 14 mars 2000, p. 623-629) et règlements municipaux (décrets n° 2000-1121, 2000-1122, 2000-1032, JORT n° 44 du 2 juin 2000 et n° 42 du 26 mai 2000) : notes « probable » sur le 0 de l'indemnité et sur le classement du traitement de base, sans changement de valeur. Rien n'est posé pour 488,5 / 508,5 D.
+
 
 ### 0.201.33 - [#618](https://github.com/openfisca/openfisca-tunisia/pull/618)
 

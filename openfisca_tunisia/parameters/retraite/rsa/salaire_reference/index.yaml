@@ -4,6 +4,7 @@ metadata:
   order:
   - periode_courte_annees
   - periode_longue_annees
+  - jours_annuels_smag
 documentation: |-
   Article 50 de la loi n° 81-6 du 12 février 1981 (JORT n° 9 du 13 février 1981, p. 270) :
   le salaire annuel moyen de référence est « égal au salaire minimum agricole garanti
@@ -15,8 +16,13 @@ documentation: |-
   Datation : 1er janvier 1981, entrée en vigueur de la loi (art. 88). Article non modifié
   par les lois n° 89-73, 95-102, 96-66 et 97-61.
 
-  Le modèle moyenne les salaires de base annuels des trois ou des cinq années qui
-  précèdent l'année d'ouverture du droit, et retient la plus élevée des deux moyennes.
-  Il ne porte ni le coefficient multiplicateur ni la base de 300 jours du texte. Le
-  rapport 300/180 jours de l'ancien code ne figure pas dans l'article 50 : il n'est pas
-  repris (report : la base de 180 jours déclarés n'est établie par aucun texte lu).
+  Le salaire de référence est donc le SMAG journalier, multiplié par `jours_annuels_smag`
+  (300 jours), puis par le coefficient multiplicateur moyen de la période retenue (les
+  coefficients de l'article 18 figurent dans `coefficient_multiplicateur`). Le texte ne dit
+  ni comment moyenner le coefficient ni à quelle date prendre le SMAG : le calcul pondère
+  le coefficient par les trimestres validés de chaque année et prend le SMAG au 1er janvier
+  de l'année d'ouverture du droit (hypothèses).
+
+  Le rapport 300/180 jours de l'ancien code ne figure dans aucun texte : la durée de 180 jours
+  (45 jours par trimestre) est celle de l'assiette forfaitaire des cotisations (article 18),
+  non celle du salaire de référence.
