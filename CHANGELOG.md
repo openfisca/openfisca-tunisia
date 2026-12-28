@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.37 - [#622](https://github.com/openfisca/openfisca-tunisia/pull/622)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de la fonction publique : décret n° 2022-797 étalé en trois crans, lot 12).
+* Zones impactées : `parameters/fonction_publique/**/indemnite_specifique_mensuelle.yaml` (303 fichiers, 6 893 paramètres).
+* Détails :
+  - Décret n° 2022-797 du 8 novembre 2022, art. 2 (JORT n° 120 du 8 novembre 2022, p. 2965) : la majoration, par catégorie, est versée en trois crans (1er octobre 2022, 1er janvier 2024, 1er janvier 2025 : A1 100 / 100 / 100 D, A2 90 / 90 / 90, A3 73 / 73 / 74, B 70 / 70 / 70, C et D 65 / 65 / 65). Le modèle posait le cumul (A1 +300, A2 +270, A3 +220, B +210, C/D +195) en bloc au 1er janvier 2025. Chaque paramètre dont le saut de 2025 est un cumul exact reçoit deux entrées (1er octobre 2022 et 1er janvier 2024) ; la valeur du 1er janvier 2025 est inchangée. Références datées par cran. Répartition : A1 4 112, A2 1 268, A3 738, B 450, C/D 325 paramètres.
+  - Non touchés : 643 paramètres dont le saut de 2025 n'est pas un cumul de catégorie (465, 570, 540, 400 ou 435 D, chaînes de plusieurs décrets), à reprendre séparément. Aucune entrée n'existait entre le 1er octobre 2022 et le 1er janvier 2025.
+  - Dates 2020 du modèle (décret n° 2019-1133 : cumul 90 / 90 / 80 / 65 D au 1er janvier 2020 ; décret n° 2020-767 : 90 / 75 / 70 / 70 D au 1er août 2020) : concordantes pour les paramètres qui les portent. Références de 2020-767 (JORT n° 94 du 18 septembre 2020, p. 2077-2079 ; catalogue : 1072-1078) à vérifier.
+
 ### 0.201.36 - [#621](https://github.com/openfisca/openfisca-tunisia/pull/621)
 
 * Correction de paramètres (indemnités et traitements de base de corps de la fonction publique, lectures du JORT du 28/12/2026, lot 11).
