@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.42 - [#627](https://github.com/openfisca/openfisca-tunisia/pull/627)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de deux corps éteints : agents de conciliation, contrôleurs des règlements municipaux ; lot 17).
+* Zones impactées : `parameters/fonction_publique/{agents_de_conciliation,controleurs_reglements_municipaux}/*/indemnite_specifique_mensuelle.yaml` (161 paramètres modifiés : 61 et 100).
+* Détails :
+  - Agents de conciliation (61 paramètres) : corps intégré à l'inspection du travail par le décret n° 2010-2768, art. 20-21 (JORT n° 87 du 29 octobre 2010, p. 2986). La série s'arrête au 29 octobre 2010 (valeur nulle, date de publication ; art. 3 non lu : probable). Dernière valeur conservée : 1er juillet 2010.
+  - Contrôleurs des règlements municipaux (100 paramètres) : corps supprimé par le décret n° 2012-518 du 2 juin 2012, art. 1-2 (JORT n° 45 du 8 juin 2012, p. 1376 ; intégration à la sûreté nationale). La série s'arrête au 8 juin 2012 (valeur nulle, date de publication ; art. 3 non lu : probable). Dernière valeur conservée : 1er février 2011.
+  - Convention du lot 16 (`value: null` à la date d'arrêt, référence au décret, note d'en-tête). Aucune valeur postérieure à retirer : les séries finissaient avant les dates d'arrêt. Aucune formule ni aucun test ne lit ces paramètres. Les `traitement_de_base` des deux corps ne sont pas touchés.
+
 ### 0.201.41 - [#626](https://github.com/openfisca/openfisca-tunisia/pull/626)
 
 * Correction de paramètres (indemnités spécifiques mensuelles : décrets de majoration 2020 restants, chercheurs agricoles, greffes du tribunal administratif ; lot 16).
