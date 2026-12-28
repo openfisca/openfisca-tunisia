@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.33 - [#618](https://github.com/openfisca/openfisca-tunisia/pull/618)
+
+* Changement mineur (titres de dossiers de paramètres ; retrait de deux paramètres fictifs).
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/{raci,rtns,rtte/cotisations_salarie}/index.yaml`, `parameters/prestations/contributives/index.yaml`, `parameters/retraite/cnrps/**/index.yaml`, `parameters/impot_revenu/bic/{reel,simpl}/forfait.yaml`, `parameters/impot_revenu/deductions/investissements/taux_plafond_partiel.yaml`, `scripts/libelles_ar.csv`.
+* Détails :
+  - Onze dossiers reçoivent un `index.yaml` (description et `label_ar`, repris des libellés voisins) : régimes RACI et RTNS, cotisations salariales du RTTE, prestations contributives, CNRPS et ses sous-dossiers de bonifications et de départ anticipé.
+  - Retrait de `impot_revenu.bic.reel.forfait` et `impot_revenu.bic.simpl.forfait` : description « --- », valeur 0 de modélisation, lus par aucune formule ; le régime forfaitaire vit sous `impot_revenu.bic.forf`.
+  - `impot_revenu.deductions.investissements.taux_plafond_partiel` : référence datée du 1er janvier 1990 (date d'effet du code, art. 2 de la loi n° 89-114, JORT n° 88 du 31 décembre 1989, p. 2142) au lieu du 30 décembre 1989 ; valeur inchangée.
+
 ### 0.201.32 - [#617](https://github.com/openfisca/openfisca-tunisia/pull/617)
 
 * Correction de paramètres (traitements de base de corps de la fonction publique, lectures du JORT du 28/12/2026, lot 9).
@@ -370,7 +379,7 @@
 ### 0.198.1 - [#576](https://github.com/openfisca/openfisca-tunisia/pull/576)
 
 * Amélioration technique.
-* Zones impactées : métadonnées `label_ar` de 28 fichiers de `parameters/` (`prestations/non_contributives/pnafn/`, `produits_subventionnes/carburants/`, `energie/`, `fiscalite_indirecte/tva/`, `fiscalite_indirecte/accises/produits_petroliers/`), `scripts/libelles_ar.csv`.
+* Zones impactées : métadonnées `label_ar` de 28 fichiers de `parameters/` (`prestations/non_contributives/pnafn/`, `produits_subventionnes/carburants/`, `energie/`, `fiscalite_indirecte/tva/`, `fiscalite_indirecte/accises/produits_petroliers/`), `parameters/impot_revenu/deductions/investissements/taux_plafond_partiel.yaml`, `scripts/libelles_ar.csv`.
 * Détails :
   - Libellés arabes des nœuds ajoutés depuis 0.183.0 (aides et majoration du PNAFN, prix de vente des carburants, grilles de l'électricité et du gaz, listes TVA, droits de consommation du gasoil à teneur réduite en soufre et du GNC), au statut `provisoire` (traduction à relire), sur les termes déjà employés dans le CSV (« البرنامج الوطني لمساعدة العائلات المعوزة », « المعلوم على الاستهلاك », « الأداء على القيمة المضافة »). Aucune valeur ne change.
 
