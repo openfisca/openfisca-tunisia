@@ -1,0 +1,126 @@
+# Pension du régime des salariés agricoles (loi n° 81-6 du 12 février 1981, articles 48 à 50).
+# Éligibilité : 60 ans au moins et 40 trimestres de stage (la cessation d'activité n'est pas
+# modélisée). Taux : 40 % à 40 trimestres, plus 0,5 % par trimestre au-delà, au plus 80 %.
+# Pension = taux × SMAG journalier (15,504 dinars au 1er janvier 2020) × 300 jours ×
+# coefficient moyen ; aucune pension minimale.
+
+- name: "RSA 2020, 40 trimestres pile et 60 ans : éligible, taux de 40 %"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 60
+    rsa_duree_assurance: 40
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_eligible: true
+    rsa_taux_de_liquidation: 0.4
+    rsa_pension: 0.4 * 4651.2
+
+- name: "RSA 2020, 59 ans : non éligible"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 59
+    rsa_duree_assurance: 40
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_eligible: false
+    rsa_pension: 0
+
+- name: "RSA 2020, 39 trimestres : non éligible"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 60
+    rsa_duree_assurance: 39
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_eligible: false
+    rsa_pension: 0
+
+- name: "RSA 2020, 44 trimestres : 40 % + 4 × 0,5 % = 42 %"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 62
+    rsa_duree_assurance: 44
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_eligible: true
+    rsa_taux_de_liquidation: 0.42
+    rsa_pension: 0.42 * 4651.2
+
+- name: "RSA 2020, 120 trimestres : plafond de 80 %"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 65
+    rsa_duree_assurance: 120
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_eligible: true
+    rsa_taux_de_liquidation: 0.8
+    rsa_pension: 0.8 * 4651.2
+
+- name: "RSA 2020, 130 trimestres : le taux reste plafonné à 80 %"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 65
+    rsa_duree_assurance: 130
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+  output:
+    rsa_taux_de_liquidation: 0.8
+    rsa_pension: 0.8 * 4651.2
+
+- name: "RSA 2020, coefficient 2 : pension doublée"
+  period: 2020
+  absolute_error_margin: 0.01
+  input:
+    age: 60
+    rsa_duree_assurance: 40
+    rsa_duree_assurance_annuelle:
+      2015: 4
+      2016: 4
+      2017: 4
+      2018: 4
+      2019: 4
+    rsa_coefficient_multiplicateur:
+      2015: 2
+      2016: 2
+      2017: 2
+      2018: 2
+      2019: 2
+  output:
+    rsa_pension: 0.4 * 4651.2 * 2
+
