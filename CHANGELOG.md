@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.38 - [#623](https://github.com/openfisca/openfisca-tunisia/pull/623)
+
+* Correction de paramètres (indemnités spécifiques mensuelles de la fonction publique : décrets n° 2019-209, 2019-1133, 2020-767 et 2022-797 ajoutés là où ils manquaient, lot 13).
+* Zones impactées : `parameters/fonction_publique/**/indemnite_specifique_mensuelle.yaml` (3 943 paramètres modifiés ; en outre, correction de page dans les références de 303 fichiers du lot 12).
+* Détails :
+  - Barème cumulatif (montants mensuels en dinars, ajoutés à l'indemnité servie ; catégorie lue au montant) : décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2 (JORT n° 20 du 8 mars 2019, p. 733), effet 1er mars 2019 : A1 90, A2 90, A3 80, B 75, C/D 70 ; décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3 (JORT n° 100 du 13 décembre 2019, p. 4284), versé à compter du 1er janvier 2020 : 90, 90, 90, 80, 65 (2e tranche du 1er juillet 2019 + 3e tranche du 1er janvier 2020) ; décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2 (JORT n° 94, p. 2079), effet 1er août 2020 : 90, 90, 75, 70, 70 ; décret n° 2022-797, art. 2 (JORT n° 120, p. 2965-2966) : trois crans, inchangés.
+  - Blocs 2025 à un seul saut (570 / 540 / 465 / 435 / 400 D) remplacés par six entrées datées (1er mars 2019, 1er janvier 2020, 1er août 2020, 1er octobre 2022, 1er janvier 2024, 1er janvier 2025) : animateurs culturels (115 paramètres), cadres des métiers du sport (342), agents des affaires culturelles (186, qui gardent les entrées du décret n° 2019-433, + 28,875 D aux 1er janvier 2020, 2021 et 2022, cumulées avec les nouvelles : art. 5). Valeurs 2025 inchangées.
+  - Bibliothèques et documentation (186 paramètres ; décret n° 2019-436, art. 5, JORT n° 41, p. 1534) : ajout de 2019-209, 2019-1133 et 2020-767 ; les crans 2022-797 existaient déjà.
+  - Paramètres qui n'avaient que les trois crans 2022-797 (2 948 dans 25 corps) : ajout de 2019-209 et 2019-1133, et de 2020-767 sauf pour les indemnités omises à son art. 1 (traitement automatique de l'informatique, architecture, urbanisme, géologie : 393 paramètres). Les montants postérieurs sont relevés du total ajouté ; la valeur 2025 augmente donc de 270 (A1 et A2), 245 (A3), 225 (B), 205 D (C/D) (moins le cran 2020-767 pour les quatre indemnités omises). Catégorie déduite du cran 2022-797.
+  - Comité général de l'inspection du travail et inspection médicale du travail (166 paramètres) : le + 300 D daté du 8 novembre 2022 (date du décret) devient trois crans A1 de + 100 D aux 1er octobre 2022, 1er janvier 2024 et 1er janvier 2025 ; valeur 2025 inchangée.
+  - Références du lot 12 : le tableau de l'art. 2 du décret n° 2022-797 est p. 2966 (l'article commence p. 2965) ; « p. 2965 » devient « p. 2965-2966 ».
+  - Non touchés : paramètres A1 à + 40 au 1er juillet 2019 puis + 50 au 1er janvier 2020 (315, date à trancher) ; paramètres sans date après 2019 (6 253, dont 5 135 à 0,0 non établis) ; corps à majoration spécifique de 2020-2021 (décrets n° 2020-73 à 2020-143, cumul non relu) ; contrôle économique (136 : l'indemnité des enquêtes économiques n'est pas lue comme celle de « recherches économiques » de la liste) ; professeurs d'éducation physique, professeur hors classe et principal de la jeunesse et des sports (114, dernière valeur au 1er mars 2019).
+
 ### 0.201.37 - [#622](https://github.com/openfisca/openfisca-tunisia/pull/622)
 
 * Correction de paramètres (indemnités spécifiques mensuelles de la fonction publique : décret n° 2022-797 étalé en trois crans, lot 12).

@@ -7,12 +7,18 @@ echelon_1:
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 1
@@ -21,29 +27,47 @@ echelon_1:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 2
@@ -52,29 +76,47 @@ echelon_2:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 3
@@ -83,29 +125,47 @@ echelon_3:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 4
@@ -114,29 +174,47 @@ echelon_4:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 5
@@ -145,29 +223,47 @@ echelon_5:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 6
@@ -176,29 +272,47 @@ echelon_6:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 7
@@ -207,29 +321,47 @@ echelon_7:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 8
@@ -238,29 +370,47 @@ echelon_8:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 9
@@ -269,29 +419,47 @@ echelon_9:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 10
@@ -300,29 +468,47 @@ echelon_10:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 11
@@ -331,29 +517,47 @@ echelon_11:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 12
@@ -362,29 +566,47 @@ echelon_12:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 13
@@ -393,29 +615,47 @@ echelon_13:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 14
@@ -424,29 +664,47 @@ echelon_14:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 15
@@ -455,29 +713,47 @@ echelon_15:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 16
@@ -486,29 +762,47 @@ echelon_16:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 17
@@ -517,29 +811,47 @@ echelon_17:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 18
@@ -548,29 +860,47 @@ echelon_18:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 19
@@ -579,29 +909,47 @@ echelon_19:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 20
@@ -610,29 +958,47 @@ echelon_20:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 21
@@ -641,29 +1007,47 @@ echelon_21:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 22
@@ -672,29 +1056,47 @@ echelon_22:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 23
@@ -703,29 +1105,47 @@ echelon_23:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 24
@@ -734,29 +1154,47 @@ echelon_24:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
 echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des huissiers centraux tresors du corps des huissiers du trésor du ministère des finances
   values:
     '2013-10-01':
       value: 540.0
+    '2019-03-01':
+      value: 630.0
+    '2020-01-01':
+      value: 720.0
+    '2020-08-01':
+      value: 810.0
     '2022-10-01':
-      value: 640.0
+      value: 910.0
     '2024-01-01':
-      value: 740.0
+      value: 1010.0
     '2025-01-01':
-      value: 840.0
+      value: 1110.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة عدل خزينة مركزي (سلك عدول الخزينة بوزارة المالية)
     short_label: Échelon 25
@@ -765,15 +1203,27 @@ echelon_25:
       '2013-10-01':
         title: Décret 2013-3801 (art.3, indemnité de sujétions spéciales spécifique,
           montant mensuel de base)
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
+      '2020-08-01':
+        title: "Décret gouvernemental n° 2020-767 du 18 septembre 2020, art. 2, JORT n° 94 du 18 septembre 2020, p. 2079 (1er août 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2020/2020F/Jo0942020.pdf"
+        note: "Majoration cumulative, ajoutée à l'indemnité de sujétions spéciales spécifique des huissiers du trésor (liste de l'art. 1, p. 2078-2079). Catégorie A1 déduite du cran 1 du décret n° 2022-797 (+100 D)."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
