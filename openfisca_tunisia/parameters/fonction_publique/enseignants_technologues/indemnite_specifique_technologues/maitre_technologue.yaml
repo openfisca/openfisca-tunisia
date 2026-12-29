@@ -1,0 +1,54 @@
+description: Montant mensuel de l'indemnité spécifique du grade « maître technologue » du corps des enseignants technologues (hors indemnité de pédagogie et d'encadrement technologique)
+values:
+  '2001-11-01':
+    value: 166.0
+  '2009-01-01':
+    value: 186.0
+  '2010-01-01':
+    value: 206.0
+  '2011-01-01':
+    value: 226.0
+  '2012-12-01':
+    value: 406.0
+  '2013-12-01':
+    value: 586.0
+  '2014-07-01':
+    value: 776.0
+metadata:
+  label_ar: المنحة الخصوصية الشهرية لرتبة أستاذ تكنولوجي مساعد (سلك المدرسين التكنولوجيين)
+  short_label: Maître technologue
+  unit: currency
+  notes:
+    '2001-11-01':
+    - note: "Tranches 2002-2008 non lues (décrets n° 2002-1358, 2002-2839, 2003-1221, 2004-906, 2005-3217, 2006-1800, 2007-1037, 2008-4095) : valeur de 2001 laissée jusqu'au 2009-01-01, non établie pour cette période."
+    '2013-12-01':
+    - note: "Probable : décret n° 2013-1473, tableau « montant mensuel de l'augmentation » sans colonne « total » ; lecture en tranches cumulées (comme le décret n° 2020-143)."
+  reference:
+    '2001-11-01':
+      title: "D. 2001-2591 du 9/11/2001, art. 2 (indemnité spécifique), art. 6 (effet 1er novembre 2001), JORT 92 du 16/11/2001, p. 3944"
+      href: "https://www.pist.tn/jort/2001/2001F/Jo0922001.pdf"
+      note: "PR technologues (0.201.58) : valeur 166 D. Établi (tableau de l'art. 2 lu au fascicule, reconnaissance de caractères). Les tranches 2002-2008 n'étant pas lues, cette valeur est laissée jusqu'au 2009-01-01 ; elle n'est pas établie pour 2002-2008."
+    '2009-01-01':
+      title: "D. 2009-911 du 4/4/2009, art. 1 (indemnité spécifique, à compter du 1er janvier 2009), JORT 29 du 10/4/2009, p. 1020"
+      href: "https://www.pist.tn/jort/2009/2009F/Jo0292009.pdf"
+      note: "PR technologues (0.201.58) : valeur 186 D. Établi (tableau lu au PDF)."
+    '2010-01-01':
+      title: "D. 2009-911 du 4/4/2009, art. 1 (à compter du 1er janvier 2010), JORT 29 du 10/4/2009, p. 1020"
+      href: "https://www.pist.tn/jort/2009/2009F/Jo0292009.pdf"
+      note: "PR technologues (0.201.58) : valeur 206 D. Établi (tableau lu au PDF)."
+    '2011-01-01':
+      title: "D. 2009-911 du 4/4/2009, art. 1 (à compter du 1er janvier 2011), JORT 29 du 10/4/2009, p. 1020"
+      href: "https://www.pist.tn/jort/2009/2009F/Jo0292009.pdf"
+      note: "PR technologues (0.201.58) : valeur 226 D. Établi (tableau lu au PDF)."
+    '2012-12-01':
+      title: "D. 2013-1473 du 6/5/2013, art. 1 (augmentation de l'indemnité spécifique à compter du 1er décembre 2012), JORT 38 du 10/5/2013, p. 1448-1449 (tableau p. 1449)"
+      href: "https://www.pist.tn/jort/2013/2013F/Jo0382013.pdf"
+      note: "PR technologues (0.201.58) : valeur 406 D = 226 + 180. Montant de l'augmentation : établi (tableau lu au PDF) ; somme avec la valeur de 2011 (aucune autre tranche 2012 lue) : établi sous réserve de la lecture cumulée."
+    '2013-12-01':
+      title: "D. 2013-1473 du 6/5/2013, art. 1 (à compter du 1er décembre 2013), JORT 38 du 10/5/2013, p. 1448-1449 (tableau p. 1449)"
+      href: "https://www.pist.tn/jort/2013/2013F/Jo0382013.pdf"
+      note: "PR technologues (0.201.58) : valeur 586 D = 406 + 180. Probable : lecture A (tranches cumulées) ; lecture B (niveaux non cumulés) donnerait 406."
+    '2014-07-01':
+      title: "D. 2013-1473 du 6/5/2013, art. 1 (à compter du 1er juillet 2014), JORT 38 du 10/5/2013, p. 1448-1449 (tableau p. 1449)"
+      href: "https://www.pist.tn/jort/2013/2013F/Jo0382013.pdf"
+      note: "PR technologues (0.201.58) : valeur 776 D = 586 + 190. Probable : lecture A (tranches cumulées) ; lecture B donnerait 596."
