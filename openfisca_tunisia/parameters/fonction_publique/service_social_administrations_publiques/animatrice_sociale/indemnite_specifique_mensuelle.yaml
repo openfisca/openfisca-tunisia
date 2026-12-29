@@ -1,8 +1,14 @@
 description: Indemnité spécifique mensuelle des animatrices sociales du corps des personnels du service social des administrations publiques
 metadata:
   notes:
+    '2014-04-01':
+    - note: "Décret n° 2014-1780 du 19 mai 2014, art. 1 (JORT n° 42 du 27 mai 2014, p. 1347) : indemnité de service social du corps des travailleurs sociaux, y compris les animatrices sociales : 406.5 D à compter du 1er avril 2014 (la base de 2013, décret n° 2012-2967, est de 276.5). Les valeurs de 2016-01-01 à 2017-04-01 sont relevées de 180 D (écart de 130 D et +50 D de 2015), celles de 2018-04-01 de 255 D (180 et 75 D du décret gouvernemental n° 2018-529), celles de 2019-03-01 à 2025-01-01 de 330 D (180 et 150 D). Établi (montants et dates) ; applicabilité aux animatrices malgré l'art. 34 du décret n° 2013-304 : établie par le tableau de 2014-1780 ; cumuls : probable. Tier C lot 22."
+    '2015-01-01':
+    - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625, tableau p. 1626, arabe) : +50 D à compter du 1er janvier 2015 sur l'allocation de service social ; cumul avec le décret n° 2014-1780 : probable. Lot 22."
     '2016-01-01':
     - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie C, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +50 D, 1er juillet 2016 : +35 D, 1er janvier 2017 : +50 D, 1er avril 2017 : +35 D, 1er avril 2018 : +35 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+205 D) : lecture cumulative probable. Tier C lot 20."
+    '2018-01-01':
+    - note: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1 (JORT n° 50 du 22 juin 2018, p. 2808, arabe) : +150 D en deux tranches de 75 D (1er janvier 2018 et 1er janvier 2019) à l'indemnité de service social du corps des travailleurs sociaux ; applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut ; deux lectures possibles, stricte ou par la population de l'indemnité). Valeurs du 2018-04-01 et du 2019-01-01 : cumul des tranches ; 2019-03-01 à 2025-01-01 : relevées de 150 D. Lot 22."
   label_ar: المنحة الخصوصية الشهرية لرتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -14,28 +20,36 @@ echelon_1:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 1
@@ -47,6 +61,14 @@ echelon_1:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -59,9 +81,15 @@ echelon_1:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -95,28 +123,36 @@ echelon_2:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 2
@@ -128,6 +164,14 @@ echelon_2:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -140,9 +184,15 @@ echelon_2:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -176,28 +226,36 @@ echelon_3:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 3
@@ -209,6 +267,14 @@ echelon_3:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -221,9 +287,15 @@ echelon_3:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -257,28 +329,36 @@ echelon_4:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 4
@@ -290,6 +370,14 @@ echelon_4:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -302,9 +390,15 @@ echelon_4:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -338,28 +432,36 @@ echelon_5:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 5
@@ -371,6 +473,14 @@ echelon_5:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -383,9 +493,15 @@ echelon_5:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -419,28 +535,36 @@ echelon_6:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 6
@@ -452,6 +576,14 @@ echelon_6:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -464,9 +596,15 @@ echelon_6:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -500,28 +638,36 @@ echelon_7:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 7
@@ -533,6 +679,14 @@ echelon_7:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -545,9 +699,15 @@ echelon_7:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -581,28 +741,36 @@ echelon_8:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 8
@@ -614,6 +782,14 @@ echelon_8:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -626,9 +802,15 @@ echelon_8:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -662,28 +844,36 @@ echelon_9:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 9
@@ -695,6 +885,14 @@ echelon_9:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -707,9 +905,15 @@ echelon_9:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -743,28 +947,36 @@ echelon_10:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 10
@@ -776,6 +988,14 @@ echelon_10:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -788,9 +1008,15 @@ echelon_10:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -824,28 +1050,36 @@ echelon_11:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 11
@@ -857,6 +1091,14 @@ echelon_11:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -869,9 +1111,15 @@ echelon_11:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -905,28 +1153,36 @@ echelon_12:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 12
@@ -938,6 +1194,14 @@ echelon_12:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -950,9 +1214,15 @@ echelon_12:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -986,28 +1256,36 @@ echelon_13:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 13
@@ -1019,6 +1297,14 @@ echelon_13:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1031,9 +1317,15 @@ echelon_13:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1067,28 +1359,36 @@ echelon_14:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 14
@@ -1100,6 +1400,14 @@ echelon_14:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1112,9 +1420,15 @@ echelon_14:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1148,28 +1462,36 @@ echelon_15:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 15
@@ -1181,6 +1503,14 @@ echelon_15:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1193,9 +1523,15 @@ echelon_15:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1229,28 +1565,36 @@ echelon_16:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 16
@@ -1262,6 +1606,14 @@ echelon_16:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1274,9 +1626,15 @@ echelon_16:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1310,28 +1668,36 @@ echelon_17:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 17
@@ -1343,6 +1709,14 @@ echelon_17:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1355,9 +1729,15 @@ echelon_17:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1391,28 +1771,36 @@ echelon_18:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 18
@@ -1424,6 +1812,14 @@ echelon_18:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1436,9 +1832,15 @@ echelon_18:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1472,28 +1874,36 @@ echelon_19:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 19
@@ -1505,6 +1915,14 @@ echelon_19:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1517,9 +1935,15 @@ echelon_19:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1553,28 +1977,36 @@ echelon_20:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 20
@@ -1586,6 +2018,14 @@ echelon_20:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1598,9 +2038,15 @@ echelon_20:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1634,28 +2080,36 @@ echelon_21:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 21
@@ -1667,6 +2121,14 @@ echelon_21:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1679,9 +2141,15 @@ echelon_21:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1715,28 +2183,36 @@ echelon_22:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 22
@@ -1748,6 +2224,14 @@ echelon_22:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1760,9 +2244,15 @@ echelon_22:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1796,28 +2286,36 @@ echelon_23:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 23
@@ -1829,6 +2327,14 @@ echelon_23:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1841,9 +2347,15 @@ echelon_23:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1877,28 +2389,36 @@ echelon_24:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 24
@@ -1910,6 +2430,14 @@ echelon_24:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1922,9 +2450,15 @@ echelon_24:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
@@ -1958,28 +2492,36 @@ echelon_25:
       value: 206.5
     '2013-01-01':
       value: 276.5
+    '2014-04-01':
+      value: 406.5
+    '2015-01-01':
+      value: 456.5
     '2016-01-01':
-      value: 326.5
+      value: 506.5
     '2016-07-01':
-      value: 361.5
+      value: 541.5
     '2017-01-01':
-      value: 411.5
+      value: 591.5
     '2017-04-01':
-      value: 446.5
+      value: 626.5
+    '2018-01-01':
+      value: 701.5
     '2018-04-01':
-      value: 481.5
+      value: 736.5
+    '2019-01-01':
+      value: 811.5
     '2019-03-01':
-      value: 551.5
-    '2020-01-01':
-      value: 616.5
-    '2020-08-01':
-      value: 686.5
-    '2022-10-01':
-      value: 751.5
-    '2024-01-01':
-      value: 816.5
-    '2025-01-01':
       value: 881.5
+    '2020-01-01':
+      value: 946.5
+    '2020-08-01':
+      value: 1016.5
+    '2022-10-01':
+      value: 1081.5
+    '2024-01-01':
+      value: 1146.5
+    '2025-01-01':
+      value: 1211.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة منشطة اجتماعية (سلك أعوان المصلحة الاجتماعية بالإدارات العمومية)
     short_label: Échelon 25
@@ -1991,6 +2533,14 @@ echelon_25:
         title: Décret 2010-2743
       '2013-01-01':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -2003,9 +2553,15 @@ echelon_25:
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2018-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2018 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
+      '2019-01-01':
+        title: "Décret gouvernemental n° 2018-529 du 7 juin 2018, art. 1, JORT n° 50 du 22 juin 2018, p. 2808 (arabe)"
+        note: "+75 D au 1er janvier 2019 (indemnité de service social du corps des travailleurs sociaux). Applicable aux animatrices sociales : probable (même formule que le décret n° 2014-1780, qui les inclut). Lot 22."
       '2019-03-01':
         title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie C/D +70 D)"
         href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
