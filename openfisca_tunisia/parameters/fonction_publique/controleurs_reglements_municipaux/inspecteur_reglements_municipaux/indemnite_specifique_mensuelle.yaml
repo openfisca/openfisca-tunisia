@@ -6,6 +6,8 @@ metadata:
     - note: "Probable : statut, concordance et majorations lus (tier C lot 10, 28/12/2026). Décret n° 2000-1121, art. 2 (JORT n° 44 du 2 juin 2000, p. 1318) : quatre grades ; décret n° 2000-1122, art. 1er (p. 1322) : inspecteur en catégorie A2. Le décret n° 2000-1032, art. 1er (JORT n° 42 du 26 mai 2000, p. 1171-1172) majore l'indemnité de contrôle de l'attaché, du contrôleur et du surveillant, pas de l'inspecteur ; le décret n° 92-1730, art. 2 (JORT n° 68 du 9 octobre 1992, p. 1349) ne vise que trois grades. Le 0 n'est pas réfuté (une autre indemnité n'est pas exclue)."
     '2012-06-08':
     - note: "Arrêt de la série au 2012-06-08 (valeur nulle, convention du dépôt). Corps supprimé : le décret n° 2012-518 du 2 juin 2012 (art. 1 et 2) supprime le corps des contrôleurs des règlements municipaux et intègre ses agents à la sûreté nationale. L'indemnité des charges spéciales (décret n° 2011-1262) n'y est pas listée. La série s'arrête à la date de publication au JORT (8 juin 2012), faute d'avoir lu l'article 3 (entrée en vigueur) et le complément du décret n° 2013-3829 : date probable. La valeur du 1er février 2011 n'est pas prolongée. Tier C lot 17."
+    '2007-04-01':
+    - note: "Lot D. 2007-267 (0.201.52), probable : transfert de 340 D (catégorie A2) de l'indemnité spécifique au traitement de base au 1er avril 2007 (décret n° 2007-267 du 12 février 2007, art. 1-2, JORT n° 14 du 16 février 2007, p. 499 ; base intégrée : décret n° 2007-268, art. 1) ; palier du 1er avril 2007 = dernière valeur avant − 340, valeurs postérieures (crans, paliers annuels) réduites de 340 ; identité du lot 25 (inspection : 1 248 + 160 = 1 408)."
   label_ar: المنحة الخصوصية الشهرية لرتبة متفقد التراتيب البلدية (سلك مراقبي التراتيب البلدية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -21,16 +23,18 @@ echelon_1:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -50,21 +54,40 @@ echelon_1:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -82,16 +105,18 @@ echelon_2:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -111,21 +136,40 @@ echelon_2:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -143,16 +187,18 @@ echelon_3:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -172,21 +218,40 @@ echelon_3:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -204,16 +269,18 @@ echelon_4:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -233,21 +300,40 @@ echelon_4:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -265,16 +351,18 @@ echelon_5:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -294,21 +382,40 @@ echelon_5:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -326,16 +433,18 @@ echelon_6:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -355,21 +464,40 @@ echelon_6:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -387,16 +515,18 @@ echelon_7:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -416,21 +546,40 @@ echelon_7:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -448,16 +597,18 @@ echelon_8:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -477,21 +628,40 @@ echelon_8:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -509,16 +679,18 @@ echelon_9:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -538,21 +710,40 @@ echelon_9:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -570,16 +761,18 @@ echelon_10:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -599,21 +792,40 @@ echelon_10:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -631,16 +843,18 @@ echelon_11:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -660,21 +874,40 @@ echelon_11:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -692,16 +925,18 @@ echelon_12:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -721,21 +956,40 @@ echelon_12:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -753,16 +1007,18 @@ echelon_13:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -782,21 +1038,40 @@ echelon_13:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -814,16 +1089,18 @@ echelon_14:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -843,21 +1120,40 @@ echelon_14:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -875,16 +1171,18 @@ echelon_15:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -904,21 +1202,40 @@ echelon_15:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -936,16 +1253,18 @@ echelon_16:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -965,21 +1284,40 @@ echelon_16:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -997,16 +1335,18 @@ echelon_17:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1026,21 +1366,40 @@ echelon_17:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1058,16 +1417,18 @@ echelon_18:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1087,21 +1448,40 @@ echelon_18:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1119,16 +1499,18 @@ echelon_19:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1148,21 +1530,40 @@ echelon_19:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1180,16 +1581,18 @@ echelon_20:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1209,21 +1612,40 @@ echelon_20:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1241,16 +1663,18 @@ echelon_21:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1270,21 +1694,40 @@ echelon_21:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1302,16 +1745,18 @@ echelon_22:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1331,21 +1776,40 @@ echelon_22:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1363,16 +1827,18 @@ echelon_23:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1392,21 +1858,40 @@ echelon_23:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1424,16 +1909,18 @@ echelon_24:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1453,21 +1940,40 @@ echelon_24:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
@@ -1485,16 +1991,18 @@ echelon_25:
       value: 507.0
     '2006-07-01':
       value: 534.5
+    '2007-04-01':
+      value: 194.5
     '2007-07-01':
-      value: 562.5
+      value: 222.5
     '2008-07-01':
-      value: 603.5
+      value: 263.5
     '2009-07-01':
-      value: 644.5
+      value: 304.5
     '2010-07-01':
-      value: 686.5
+      value: 346.5
     '2011-02-01':
-      value: 762.5
+      value: 422.5
     '2012-06-08':
       value: null
   metadata:
@@ -1514,22 +2022,42 @@ echelon_25:
       '2006-07-01':
         title: "Décret n° 2006-2104, art. 1, JORT n° 63 du 8 août 2006, p. 2126-2127"
         note: "2e tranche : +27,5 D au 1er juillet 2006. 507 + 27,5 = 534,5."
+      '2007-04-01':
+        title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 194,5 D (modèle avant : (absent)). Degré : transfert et date établis ; valeur du 1er avril 2007 = dernière valeur avant − transfert : probable (imputation entière sur cette indemnité)."
       '2007-07-01':
-        title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
+      - title: "Décret n° 2007-1942, art. 1, JORT n° 62 du 3 août 2007, p. 2684"
         note: "3e tranche : +28 D au 1er juillet 2007. 534,5 + 28 = 562,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 222,5 D (modèle avant : 562,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2008-07-01':
-        title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
+      - title: "Décret n° 2008-4066, art. 1-2, JORT n° 3 du 9 janvier 2009, p. 98-99"
         note: "1re tranche 2008-2010 : +41 D au 1er juillet 2008. 562,5 + 41 = 603,5. L'art. 2 vise par erreur l'indemnité municipale de l'hygiène et de l'enlèvement des ordures ménagères : lecture retenue, indemnité de contrôle (titre, art. 1 et visas), probable."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 263,5 D (modèle avant : 603,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2009-07-01':
-        title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
+      - title: "Décret n° 2009-2276, art. 1, JORT n° 63 du 7 août 2009, p. 2175-2176"
         note: "2e tranche : +41 D au 1er juillet 2009. 603,5 + 41 = 644,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 304,5 D (modèle avant : 644,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2010-07-01':
-        title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
+      - title: "Décret n° 2010-1824, art. 1, JORT n° 62 du 3 août 2010, p. 2086-2087"
         note: "3e tranche : +42 D au 1er juillet 2010. 644,5 + 42 = 686,5."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 346,5 D (modèle avant : 686,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2011-02-01':
-        title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
+      - title: "Décret n° 2011-1262 (charges spéciales : +76 D, tous grades)"
         note: "Niveau recalé après correction des tranches : 686,5 + 76 = 762,5 (lot 18) ; le cran +76 n'a pas été relu au texte (probable)."
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A2 = 340 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −340 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 (0.201.52) : valeur 422,5 D (modèle avant : 762,5). Degré : transfert et date établis ; cran ou palier annuel exact, valeur réduite du transfert : probable."
       '2012-06-08':
         title: "Décret n° 2012-518 du 2 juin 2012, art. 1-2, JORT n° 45 du 8 juin 2012, p. 1376"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0452012.pdf"
         note: "Corps supprimé : le décret n° 2012-518 du 2 juin 2012 (art. 1 et 2) supprime le corps des contrôleurs des règlements municipaux et intègre ses agents à la sûreté nationale. L'indemnité des charges spéciales (décret n° 2011-1262) n'y est pas listée. La série s'arrête à la date de publication au JORT (8 juin 2012), faute d'avoir lu l'article 3 (entrée en vigueur) et le complément du décret n° 2013-3829 : date probable. La valeur du 1er février 2011 n'est pas prolongée."
+
