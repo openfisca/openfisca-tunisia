@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.52 - [#637](https://github.com/openfisca/openfisca-tunisia/pull/637)
+
+* Correction de paramètres (indemnités spécifiques mensuelles : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; lot D. 2007-267, PR a).
+* Zones impactées : `parameters/fonction_publique/{agents_de_conciliation,controleurs_reglements_municipaux,greffe_tribunal_administratif,greffes_cour_des_comptes,greffes_juridictions_ordre_judiciaire,maitres_auxiliaires_education,analystes_techniciens_informatique,architectes_de_l_administration,conseillers_educatifs,infirmiers_de_la_sante_publique,pharmaciens_de_la_sante_publique}/*/indemnite_specifique_mensuelle.yaml` (40 grades, tous les échelons).
+* Détails :
+  - Le décret n° 2007-267 du 12 février 2007 (art. 1-2, JORT n° 14 du 16 février 2007, p. 499) transfère au 1er avril 2007 une partie des indemnités spécifiques au traitement de base : A1 408, A2 340, A3 297, B 232, C 189,25, D 170 D. Les valeurs postérieures du modèle n'en tenaient pas compte (identité du lot 25 : inspection pédagogique, 1 248 + 160 = 1 408).
+  - Corps de paliers annuels exacts (conciliation, règlements municipaux, greffes ×3, maîtres auxiliaires ; 32 grades) : palier du 1er avril 2007 = dernière valeur avant − transfert, toutes les valeurs postérieures réduites du transfert ; aucun barème absolu postérieur n'a été trouvé dans les références (les « montants absolus » cités pour la Cour des comptes sont des crans). Valeurs nulles (extinction) inchangées.
+  - Dix grades de l'échantillon du lot (analyste, architecte, conseiller éducatif, auxiliaire de la santé publique, huissier des juridictions, attaché d'inspection des règlements municipaux, maître auxiliaire A, pharmacien biologiste) : valeurs du lot appliquées, avec les paliers de 3e tranche de 2007 (1er mai / 1er juillet 2007) et la valeur du 1er janvier 2007 ramenée à sa date réelle.
+  - Non posé (indécidable, chaîne lacunaire) : adjoint technique (cadres techniques), administrateur conseiller du service social (2007-04-01 et 2010-07-01), palier du 1er avril 2007 du pharmacien biologiste.
+  - Probable : imputation entière du transfert sur cette indemnité ; valeur d'avant des trois conciliateurs (valeur du 1er juillet 2004, tranches 2005-2006 absentes).
+  - Modèle rechargé relu contre le fichier de résultats : 23 629 valeurs, 0 écart.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.51 - [#636](https://github.com/openfisca/openfisca-tunisia/pull/636)
 
 * Correction de paramètres et création de paramètres (indemnités spécifiques mensuelles : inspection pédagogique, conseillers des services publics, animateurs culturels, jeunesse et sports ; lot 25).
