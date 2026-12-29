@@ -11,12 +11,6 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      # Les libellés arabes (label_ar, short_label_ar des unités, metadata.label_ar des paramètres)
-      # ne sont pas admis par les validateurs stricts de @tax-benefit/openfisca-json-model
-      # (« Unexpected entry »), et l'explorateur ne les lit pas encore. On les retire de la copie de
-      # travail du job, jamais de la source. yq (mikefarah, v4) est préinstallé sur ubuntu-latest.
-      - name: Strip Arabic labels from the working copy
-        run: .github/strip-arabic-labels.sh
       - name: Clone Legislation Parameters Explorer
         run: git clone https://git.leximpact.dev/leximpact/legislation-parameters-explorer.git
       - name: Install Node.js version LTS
@@ -26,6 +20,20 @@ jobs:
       - name: Install viewer dependencies
         run: npm install
         working-directory: legislation-parameters-explorer/packages/viewer
+      # Libellés arabes (label_ar, short_label_ar des unités, metadata.label_ar des paramètres) :
+      # admis par @tax-benefit/openfisca-json-model à partir de 5.2.0 (MR !17). Tant que le verrou
+      # de l'explorateur installe une version antérieure, ses validateurs stricts les rejettent
+      # (« Unexpected entry ») : on les retire alors de la copie de travail du job, jamais de la
+      # source. Le retrait cesse de lui-même quand l'explorateur passe à 5.2.0.
+      - name: Strip Arabic labels if the explorer's openfisca-json-model predates 5.2.0
+        run: |
+          version=$(node -p "require('./legislation-parameters-explorer/packages/viewer/node_modules/@tax-benefit/openfisca-json-model/package.json').version")
+          echo "openfisca-json-model de l'explorateur : ${version}"
+          if [ "$(printf '%s\n' "$version" 5.2.0 | sort -V | head -1)" != 5.2.0 ]; then
+            .github/strip-arabic-labels.sh
+          else
+            echo "Libellés arabes gardés."
+          fi
       - name: Configure viewer
         run: |
           rm -f .env
@@ -112,9 +120,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      # Même retrait des libellés arabes que pour l'explorateur (voir plus haut).
-      - name: Strip Arabic labels from the working copy
-        run: .github/strip-arabic-labels.sh
+      # Libellés arabes gardés : la conversion utilise openfisca-json-model cloné depuis sa branche
+      # par défaut, qui les admet depuis 5.2.0 (MR !17).
       - name: Configure ssh for DBnomics openfisca-tunisia-json-data
         uses: tanmancan/action-setup-ssh-agent-key@1.0.0
         with:

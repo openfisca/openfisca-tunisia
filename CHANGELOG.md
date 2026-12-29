@@ -1,5 +1,13 @@
 # Changelog
 
+### 0.201.54 - [#639](https://github.com/openfisca/openfisca-tunisia/pull/639)
+
+* Amélioration technique (intégration continue ; aucun paramètre ni formule modifié).
+* Zones impactées : `.github/workflows/tax-benefit.yml`, `.github/strip-arabic-labels.sh`.
+* Détails :
+  - openfisca-json-model 5.2.0 admet `label_ar` et `short_label_ar` (paramètres, unités) : la conversion DBnomics les garde.
+  - Explorateur des paramètres : retrait des libellés arabes seulement si son verrou installe une version antérieure à 5.2.0 (cesse de lui-même au passage de l'explorateur à 5.2.0).
+
 ### 0.201.53 - [#638](https://github.com/openfisca/openfisca-tunisia/pull/638)
 
 * Correction de paramètres (indemnités spécifiques mensuelles, risque de contagion : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; lot D. 2007-267, PR b).
