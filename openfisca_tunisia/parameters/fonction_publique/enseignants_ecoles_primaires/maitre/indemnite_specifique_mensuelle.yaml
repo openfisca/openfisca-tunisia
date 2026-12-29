@@ -5,6 +5,8 @@ metadata:
     - note: "Indécidable (D) : 0 faux : l'indemnité de sujétions pédagogiques des instituteurs est servie depuis 1982 (décrets n° 82-1687, 84-26, 84-1423 et 90-1006 ; montants non lus) ; le décret n° 99-1636 (concordance) ne fixe aucune indemnité. Les montants de 1999 à 2013 ne sont pas reconstitués (décret n° 2003-2431, JORT n° 97 du 5 décembre 2003, p. 3562-3564, non lu). Aucune référence n'est inventée ; valeur inchangée (tier C lot 7, 27/12/2026)."
     '2013-06-07':
     - note: "Libellé et description corrigés : ce paramètre est l'indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3 ; « منحة التكاليف البيداغوجية »), non l'indemnité spécifique mensuelle du décret n° 2014-3774 (paramètre distinct `indemnite_mensuelle_specifique_2014_3774`, au niveau du corps). Le nom du fichier est conservé. Lot 21."
+    '2015-01-01':
+    - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015 (art. 1, JORT n° 51 du 26 juin 2015, p. 1625 ; liste des 41 indemnités p. 1626-1627 ; arabe seul) : +50 D à compter du 1er janvier 2015 sur les « منح خصوصية » de la liste fermée de l'article 1, décret pris « au titre de 2014 ». Date d'effet énoncée : 1er janvier 2015 ; montant uniforme. L'indemnité de ce corps est rapprochée de la liste par les visas de son décret : probable. Les valeurs postérieures sont relevées de +50 D : le décret ne contient aucune clause de non-cumul avec les décrets suivants (décret gouvernemental n° 2016-1, relèvements de 2019 à 2025) : lecture cumulative probable, non confirmée par une grille indépendante (rien trouvé, 0/3). Tier C lot 23."
     '2015-09-01':
     - note: "Arrêt de la série au 2015-09-01 (valeur nulle, convention du dépôt). Grade vidé : le décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis, 41 ter et 41 quater ajoutés au statut ; JORT n° 51 du 26 juin 2015, p. 1341) intègre les maîtres dans le grade de maître d'application (septembre 2015), ou dans celui de professeur des écoles primaires (titulaires d'une licence : septembre 2015, après le grade de maître principal en septembre 2014 ; formation et bac+3 : à partir de janvier 2015). Le décret gouvernemental n° 2019-213 (art. 1 nouveau, JORT n° 20 du 8 mars 2019, p. 752-753, arabe) ne retire que le grade de la liste. Les valeurs de 2016-01-01 à 2025-01-01 (crans du décret gouvernemental n° 2016-1 et relèvements du lot 20) sont retirées. Établi (intégration, grade vidé) ; jour exact (« septembre 2015 » sans jour) : probable. Le grade de maître de l'éducation manuelle et technique n'est pas visé par ces articles : non modifié. Tier C lot 22."
   label_ar: منحة التكاليف البيداغوجية لرتبة معلم (سلك الأعوان المدرسين بالمدارس الابتدائية)
@@ -16,6 +18,8 @@ echelon_1:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -27,6 +31,10 @@ echelon_1:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -38,6 +46,8 @@ echelon_2:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -49,6 +59,10 @@ echelon_2:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -60,6 +74,8 @@ echelon_3:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -71,6 +87,10 @@ echelon_3:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -82,6 +102,8 @@ echelon_4:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -93,6 +115,10 @@ echelon_4:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -104,6 +130,8 @@ echelon_5:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -115,6 +143,10 @@ echelon_5:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -126,6 +158,8 @@ echelon_6:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -137,6 +171,10 @@ echelon_6:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -148,6 +186,8 @@ echelon_7:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -159,6 +199,10 @@ echelon_7:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -170,6 +214,8 @@ echelon_8:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -181,6 +227,10 @@ echelon_8:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -192,6 +242,8 @@ echelon_9:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -203,6 +255,10 @@ echelon_9:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -214,6 +270,8 @@ echelon_10:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -225,6 +283,10 @@ echelon_10:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -236,6 +298,8 @@ echelon_11:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -247,6 +311,10 @@ echelon_11:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -258,6 +326,8 @@ echelon_12:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -269,6 +339,10 @@ echelon_12:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -280,6 +354,8 @@ echelon_13:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -291,6 +367,10 @@ echelon_13:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -302,6 +382,8 @@ echelon_14:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -313,6 +395,10 @@ echelon_14:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -324,6 +410,8 @@ echelon_15:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -335,6 +423,10 @@ echelon_15:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -346,6 +438,8 @@ echelon_16:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -357,6 +451,10 @@ echelon_16:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -368,6 +466,8 @@ echelon_17:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -379,6 +479,10 @@ echelon_17:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -390,6 +494,8 @@ echelon_18:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -401,6 +507,10 @@ echelon_18:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -412,6 +522,8 @@ echelon_19:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -423,6 +535,10 @@ echelon_19:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -434,6 +550,8 @@ echelon_20:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -445,6 +563,10 @@ echelon_20:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -456,6 +578,8 @@ echelon_21:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -467,6 +591,10 @@ echelon_21:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -478,6 +606,8 @@ echelon_22:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -489,6 +619,10 @@ echelon_22:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -500,6 +634,8 @@ echelon_23:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -511,6 +647,10 @@ echelon_23:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -522,6 +662,8 @@ echelon_24:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -533,6 +675,10 @@ echelon_24:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
@@ -544,6 +690,8 @@ echelon_25:
       value: 0.0
     '2013-06-07':
       value: 422.0
+    '2015-01-01':
+      value: 472.0
     '2015-09-01':
       value: null
   metadata:
@@ -555,6 +703,10 @@ echelon_25:
       - title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
         href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
         note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître, 422.000 D par mois, lu le 27/12/2026. Le décret ne comporte pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Le décret abroge le décret n° 2003-2431 (art. 9)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2015-09-01':
         title: "Décret gouvernemental n° 2015-520 du 24 juin 2015, art. 4 (art. 41 bis à 41 quater du statut), JORT n° 51 du 26 juin 2015, p. 1341"
         href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"

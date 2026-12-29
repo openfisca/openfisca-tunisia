@@ -1,6 +1,8 @@
 description: Indemnité spécifique mensuelle des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
 metadata:
   notes:
+    '2015-01-01':
+    - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015 (art. 1, JORT n° 51 du 26 juin 2015, p. 1625 ; liste des 41 indemnités p. 1626-1627 ; arabe seul) : +50 D à compter du 1er janvier 2015 sur les « منح خصوصية » de la liste fermée de l'article 1, décret pris « au titre de 2014 ». Date d'effet énoncée : 1er janvier 2015 ; montant uniforme. L'indemnité de ce corps est rapprochée de la liste par les visas de son décret : probable. Les valeurs postérieures sont relevées de +50 D : le décret ne contient aucune clause de non-cumul avec les décrets suivants (décret gouvernemental n° 2016-1, relèvements de 2019 à 2025) : lecture cumulative probable, non confirmée par une grille indépendante (rien trouvé, 0/3). Tier C lot 23."
     '2016-01-01':
     - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A1, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +60 D, 1er juillet 2016 : +50 D, 1er janvier 2017 : +60 D, 1er avril 2017 : +50 D, 1er avril 2018 : +50 D). Tier C lot 20."
   label_ar: المنحة الخصوصية الشهرية لرتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
@@ -12,16 +14,18 @@ echelon_1:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 1
@@ -31,21 +35,25 @@ echelon_1:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -53,16 +61,18 @@ echelon_2:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 2
@@ -72,21 +82,25 @@ echelon_2:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -94,16 +108,18 @@ echelon_3:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 3
@@ -113,21 +129,25 @@ echelon_3:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -135,16 +155,18 @@ echelon_4:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 4
@@ -154,21 +176,25 @@ echelon_4:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -176,16 +202,18 @@ echelon_5:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 5
@@ -195,21 +223,25 @@ echelon_5:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -217,16 +249,18 @@ echelon_6:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 6
@@ -236,21 +270,25 @@ echelon_6:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -258,16 +296,18 @@ echelon_7:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 7
@@ -277,21 +317,25 @@ echelon_7:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -299,16 +343,18 @@ echelon_8:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 8
@@ -318,21 +364,25 @@ echelon_8:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -340,16 +390,18 @@ echelon_9:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 9
@@ -359,21 +411,25 @@ echelon_9:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -381,16 +437,18 @@ echelon_10:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 10
@@ -400,21 +458,25 @@ echelon_10:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -422,16 +484,18 @@ echelon_11:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 11
@@ -441,21 +505,25 @@ echelon_11:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -463,16 +531,18 @@ echelon_12:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 12
@@ -482,21 +552,25 @@ echelon_12:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -504,16 +578,18 @@ echelon_13:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 13
@@ -523,21 +599,25 @@ echelon_13:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -545,16 +625,18 @@ echelon_14:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 14
@@ -564,21 +646,25 @@ echelon_14:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -586,16 +672,18 @@ echelon_15:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 15
@@ -605,21 +693,25 @@ echelon_15:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -627,16 +719,18 @@ echelon_16:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 16
@@ -646,21 +740,25 @@ echelon_16:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -668,16 +766,18 @@ echelon_17:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 17
@@ -687,21 +787,25 @@ echelon_17:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -709,16 +813,18 @@ echelon_18:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 18
@@ -728,21 +834,25 @@ echelon_18:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -750,16 +860,18 @@ echelon_19:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 19
@@ -769,21 +881,25 @@ echelon_19:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -791,16 +907,18 @@ echelon_20:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 20
@@ -810,21 +928,25 @@ echelon_20:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des médecins veterinaires specialistes principaux du corps des cadre commun des médecins vétérinaires
   values:
@@ -832,16 +954,18 @@ echelon_21:
       value: 856.0
     '2013-01-01':
       value: 1876.0
+    '2015-01-01':
+      value: 1926.0
     '2016-01-01':
-      value: 1936.0
-    '2016-07-01':
       value: 1986.0
+    '2016-07-01':
+      value: 2036.0
     '2017-01-01':
-      value: 2046.0
-    '2017-04-01':
       value: 2096.0
-    '2018-04-01':
+    '2017-04-01':
       value: 2146.0
+    '2018-04-01':
+      value: 2196.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة طبيب بيطري مختص أول (السلك المشترك للأطباء البياطرة)
     short_label: Échelon 21
@@ -851,18 +975,22 @@ echelon_21:
         title: Décret 93-2309
       '2013-01-01':
         title: Décret 93-2309 + globaux 1996-2012 (cumul à terme)
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2016-07-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2017-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."
       '2018-04-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
-        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20. Valeur relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015 (+50 D à compter du 1er janvier 2015, JORT n° 51 du 26 juin 2015, p. 1625) ajouté cumulativement ; lecture cumulative probable (aucune clause de non-cumul ; texte non confirmé par une grille indépendante). Lot 23."

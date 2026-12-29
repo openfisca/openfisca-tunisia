@@ -3,6 +3,8 @@ metadata:
   notes:
     '2001-10-01':
     - note: "Indécidable (D) : valeur de 795 D lue au 1er octobre 2001 (décret n° 2001-2352, art. 3 ; le 0 du 9 octobre 2001 est supprimé : l'indemnité de sujétions pédagogiques est servie au corps depuis le décret n° 84-24, visas). Les majorations postérieures au 1er octobre 2001 et antérieures au 10 mars 2017 ne sont pas modélisées : 795 D est maintenu jusqu'à la valeur suivante du modèle, ce qui sous-estime ces années (tier C, 27/12/2026)."
+    '2015-01-01':
+    - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015 (art. 1, JORT n° 51 du 26 juin 2015, p. 1625 ; liste des 41 indemnités p. 1626-1627 ; arabe seul) : +50 D à compter du 1er janvier 2015 sur les « منح خصوصية » de la liste fermée de l'article 1, décret pris « au titre de 2014 ». Date d'effet énoncée : 1er janvier 2015 ; montant uniforme. L'indemnité de ce corps est rapprochée de la liste par les visas de son décret : probable. Les valeurs postérieures sont relevées de +50 D : le décret ne contient aucune clause de non-cumul avec les décrets suivants (décret gouvernemental n° 2016-1, relèvements de 2019 à 2025) : lecture cumulative probable, non confirmée par une grille indépendante (rien trouvé, 0/3). Tier C lot 23."
   label_ar: المنحة الخصوصية الشهرية لرتبة متفقد أول للمدارس الابتدائية (سلك التفقد البيداغوجي بوزارة التربية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -10,6 +12,8 @@ echelon_1:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -35,6 +39,10 @@ echelon_1:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -62,6 +70,8 @@ echelon_2:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -87,6 +97,10 @@ echelon_2:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -114,6 +128,8 @@ echelon_3:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -139,6 +155,10 @@ echelon_3:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -166,6 +186,8 @@ echelon_4:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -191,6 +213,10 @@ echelon_4:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -218,6 +244,8 @@ echelon_5:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -243,6 +271,10 @@ echelon_5:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -270,6 +302,8 @@ echelon_6:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -295,6 +329,10 @@ echelon_6:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -322,6 +360,8 @@ echelon_7:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -347,6 +387,10 @@ echelon_7:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -374,6 +418,8 @@ echelon_8:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -399,6 +445,10 @@ echelon_8:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -426,6 +476,8 @@ echelon_9:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -451,6 +503,10 @@ echelon_9:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -478,6 +534,8 @@ echelon_10:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -503,6 +561,10 @@ echelon_10:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -530,6 +592,8 @@ echelon_11:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -555,6 +619,10 @@ echelon_11:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -582,6 +650,8 @@ echelon_12:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -607,6 +677,10 @@ echelon_12:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -634,6 +708,8 @@ echelon_13:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -659,6 +735,10 @@ echelon_13:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -686,6 +766,8 @@ echelon_14:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -711,6 +793,10 @@ echelon_14:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -738,6 +824,8 @@ echelon_15:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -763,6 +851,10 @@ echelon_15:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -790,6 +882,8 @@ echelon_16:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -815,6 +909,10 @@ echelon_16:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -842,6 +940,8 @@ echelon_17:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -867,6 +967,10 @@ echelon_17:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -894,6 +998,8 @@ echelon_18:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -919,6 +1025,10 @@ echelon_18:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -946,6 +1056,8 @@ echelon_19:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -971,6 +1083,10 @@ echelon_19:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -998,6 +1114,8 @@ echelon_20:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -1023,6 +1141,10 @@ echelon_20:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -1050,6 +1172,8 @@ echelon_21:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -1075,6 +1199,10 @@ echelon_21:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
@@ -1102,6 +1230,8 @@ echelon_22:
   values:
     '2001-10-01':
       value: 795.0
+    '2015-01-01':
+      value: 845.0
     '2017-03-10':
       value: 1154.0
     '2019-03-01':
@@ -1127,6 +1257,10 @@ echelon_22:
       - title: "Décret n° 2001-2352 du 2 octobre 2001 fixant le régime de rémunération du corps de l'inspection pédagogique du ministère de l'éducation, article 3"
         href: "https://www.pist.tn/jort/2001/2001F/Jo0812001.pdf"
         note: "JORT n° 81 du 9 octobre 2001, p. 3524 (art. 3, tableau lu à l'image), lu le 27/12/2026 (OCR) : taux mensuel de l'indemnité de sujétions pédagogiques, 795 D pour le grade de inspecteur principal des écoles primaires. Prise d'effet : 1er octobre 2001 (art. 11). L'indemnité de sujétions spéciales du décret n° 2001-2351 (66,666 / 55 / 45 D) est une autre indemnité, non modélisée ici."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (liste p. 1626-1627, arabe seul ; « au titre de 2014 »)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D sur la valeur du 31 décembre 2014 ; lecture cumulative avec les textes antérieurs : probable. Lot 23."
       '2017-03-10':
         title: Décret 2017-347 / 2017-349 (Art.3)
       '2019-03-01':
