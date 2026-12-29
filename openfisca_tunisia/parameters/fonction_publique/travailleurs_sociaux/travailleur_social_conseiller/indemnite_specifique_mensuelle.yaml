@@ -1,6 +1,10 @@
 description: Indemnité spécifique mensuelle des travailleurs sociaux conseillers du corps des travailleurs sociaux du ministère des affaires sociales
 metadata:
   notes:
+    '2014-04-01':
+    - note: "Décret n° 2014-1780 du 19 mai 2014, art. 1 (JORT n° 42 du 27 mai 2014, p. 1347) : indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales : 626 D à compter du 1er avril 2014, en remplacement de la base de 2013 (438 D, décret n° 2012-2967) : écart de 188 D. Les valeurs de 2016-01-01 à 2025-01-01 sont relevées de 238 D (= 188 + 50 du décret gouvernemental n° 2015-462) : les crans du décret gouvernemental n° 2016-1 s'ajoutent à la base du 31 décembre 2015, qui est celle de 2014-1780 et 2015-462, non celle de 2012-2967. Établi (montants et dates) ; cumul : probable. Tier C lot 22."
+    '2015-01-01':
+    - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625, tableau p. 1626, arabe) : +50 D à compter du 1er janvier 2015 sur l'allocation de service social ; cumul avec le décret n° 2014-1780 : probable. Lot 22."
     '2016-01-01':
     - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A1, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +60 D, 1er juillet 2016 : +50 D, 1er janvier 2017 : +60 D, 1er avril 2017 : +50 D, 1er avril 2018 : +50 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+270 D) : lecture cumulative probable. Tier C lot 20."
     '2018-01-01':
@@ -12,32 +16,36 @@ echelon_1:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 1
@@ -45,6 +53,14 @@ echelon_1:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -97,32 +113,36 @@ echelon_2:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 2
@@ -130,6 +150,14 @@ echelon_2:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -182,32 +210,36 @@ echelon_3:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 3
@@ -215,6 +247,14 @@ echelon_3:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -267,32 +307,36 @@ echelon_4:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 4
@@ -300,6 +344,14 @@ echelon_4:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -352,32 +404,36 @@ echelon_5:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 5
@@ -385,6 +441,14 @@ echelon_5:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -437,32 +501,36 @@ echelon_6:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 6
@@ -470,6 +538,14 @@ echelon_6:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -522,32 +598,36 @@ echelon_7:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 7
@@ -555,6 +635,14 @@ echelon_7:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -607,32 +695,36 @@ echelon_8:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 8
@@ -640,6 +732,14 @@ echelon_8:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -692,32 +792,36 @@ echelon_9:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 9
@@ -725,6 +829,14 @@ echelon_9:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -777,32 +889,36 @@ echelon_10:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 10
@@ -810,6 +926,14 @@ echelon_10:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -862,32 +986,36 @@ echelon_11:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 11
@@ -895,6 +1023,14 @@ echelon_11:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -947,32 +1083,36 @@ echelon_12:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 12
@@ -980,6 +1120,14 @@ echelon_12:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1032,32 +1180,36 @@ echelon_13:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 13
@@ -1065,6 +1217,14 @@ echelon_13:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1117,32 +1277,36 @@ echelon_14:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 14
@@ -1150,6 +1314,14 @@ echelon_14:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1202,32 +1374,36 @@ echelon_15:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 15
@@ -1235,6 +1411,14 @@ echelon_15:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1287,32 +1471,36 @@ echelon_16:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 16
@@ -1320,6 +1508,14 @@ echelon_16:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1372,32 +1568,36 @@ echelon_17:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 17
@@ -1405,6 +1605,14 @@ echelon_17:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1457,32 +1665,36 @@ echelon_18:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 18
@@ -1490,6 +1702,14 @@ echelon_18:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1542,32 +1762,36 @@ echelon_19:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 19
@@ -1575,6 +1799,14 @@ echelon_19:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1627,32 +1859,36 @@ echelon_20:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 20
@@ -1660,6 +1896,14 @@ echelon_20:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1712,32 +1956,36 @@ echelon_21:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 21
@@ -1745,6 +1993,14 @@ echelon_21:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1797,32 +2053,36 @@ echelon_22:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 22
@@ -1830,6 +2090,14 @@ echelon_22:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1882,32 +2150,36 @@ echelon_23:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 23
@@ -1915,6 +2187,14 @@ echelon_23:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1967,32 +2247,36 @@ echelon_24:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 24
@@ -2000,6 +2284,14 @@ echelon_24:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -2052,32 +2344,36 @@ echelon_25:
   values:
     '2013-01-22':
       value: 438.0
+    '2014-04-01':
+      value: 626.0
+    '2015-01-01':
+      value: 676.0
     '2016-01-01':
-      value: 498.0
+      value: 736.0
     '2016-07-01':
-      value: 548.0
+      value: 786.0
     '2017-01-01':
-      value: 608.0
+      value: 846.0
     '2017-04-01':
-      value: 658.0
+      value: 896.0
     '2018-01-01':
-      value: 733.0
+      value: 971.0
     '2018-04-01':
-      value: 783.0
+      value: 1021.0
     '2019-01-01':
-      value: 858.0
+      value: 1096.0
     '2019-03-01':
-      value: 948.0
+      value: 1186.0
     '2020-01-01':
-      value: 1038.0
+      value: 1276.0
     '2020-08-01':
-      value: 1128.0
+      value: 1366.0
     '2022-10-01':
-      value: 1228.0
+      value: 1466.0
     '2024-01-01':
-      value: 1328.0
+      value: 1566.0
     '2025-01-01':
-      value: 1428.0
+      value: 1666.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة أخصائي اجتماعي مستشار (سلك الأخصائيين الاجتماعيين بوزارة الشؤون الاجتماعية)
     short_label: Échelon 25
@@ -2085,6 +2381,14 @@ echelon_25:
     reference:
       '2013-01-22':
         title: Décret 2012-2967
+      '2014-04-01':
+        title: "Décret n° 2014-1780 du 19 mai 2014, art. 1, JORT n° 42 du 27 mai 2014, p. 1347 (titre p. 1346)"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0422014.pdf"
+        note: "Indemnité de service social du corps des travailleurs sociaux du ministère des affaires sociales, y compris les animatrices sociales, à compter du 1er avril 2014 : montant uniforme par grade. Établi (texte lu, lot 22)."
+      '2015-01-01':
+        title: "Décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1, JORT n° 51 du 26 juin 2015, p. 1625 (tableau p. 1626, arabe)"
+        href: "https://www.pist.tn/jort/2015/2015F/Jo0512015.pdf"
+        note: "+50 D à compter du 1er janvier 2015 sur l'allocation de service social (« منحة الخدمة الاجتماعية »). Montant et date établis (texte lu, lot 22) ; cumul avec le décret n° 2014-1780 : probable."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."

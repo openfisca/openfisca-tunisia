@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.47 - [#632](https://github.com/openfisca/openfisca-tunisia/pull/632)
+
+* Correction de paramètres (service social, travailleurs sociaux, enseignants des écoles primaires ; lot 22).
+* Zones impactées : `parameters/fonction_publique/{service_social_administrations_publiques,travailleurs_sociaux,enseignants_ecoles_primaires}/**` (indemnités spécifiques, traitements de base, `index.yaml`), 4 nouveaux fichiers `traitement_de_base.yaml` dans `enseignants_ecoles_primaires`.
+* Détails :
+  - Service social des administrations publiques : les six grades reclassés par le décret n° 2013-304 du 11 janvier 2013 (art. 32, JORT n° 7 du 22 janvier 2013, p. 379) dans le corps des travailleurs sociaux ont leurs séries arrêtées au 2013-01-22 (valeur nulle, convention du dépôt pour un grade éteint) : indemnité et traitement de base ; les valeurs de 2016 à 2025 (crans du décret gouvernemental n° 2016-1), doublons du grade nouveau, sont retirées. Établi ; date = publication (aucune clause d'effet) : probable. L'animatrice sociale (art. 34) est conservée.
+  - Décret n° 2014-1780 du 19 mai 2014 (JORT n° 42 du 27 mai 2014, p. 1347), absent jusqu'ici : indemnité de service social fixée à compter du 1er avril 2014, y compris pour les animatrices sociales (406,5 D ; travailleurs sociaux : 437 à 707 D). Décret gouvernemental n° 2015-462 du 24 juin 2015 (JORT n° 51 du 26 juin 2015, p. 1625-1626, arabe) : +50 D au 1er janvier 2015 sur l'allocation de service social, pour ces sept grades seulement (la portée sur les autres indemnités du tableau reste à instruire). Les valeurs de 2016 à 2025 sont relevées de l'écart (180 D pour l'animatrice avant 2018 ; 185 à 261 D pour les travailleurs sociaux), les crans de 2016-1 s'ajoutant à la base du 31 décembre 2015. Animatrice sociale : crans du décret gouvernemental n° 2018-529 (+75 D en 2018 et en 2019) ajoutés, probable (la formule de ce décret est celle du décret n° 2014-1780, qui l'inclut). Montants et dates établis ; cumuls et applicabilité à l'animatrice : probable.
+  - Primaire, traitement de base des quatre grades ajoutés au lot 21 : niveaux de la grille du décret n° 97-1832 modifié par le décret n° 2007-268 (A2 : professeur hors classe émérite, niveaux 8 à 25 ; professeur hors classe, niveaux 6 à 25 ; décret gouvernemental n° 2015-521, JORT n° 51 du 26 juin 2015, p. 1343 ; professeur émérite classe exceptionnelle, A1, niveaux 6 à 25 ; professeur hors classe émérite classe exceptionnelle, A2, niveaux 8 à 25 ; décret gouvernemental n° 2019-214, JORT n° 20 du 8 mars 2019, p. 757-758, arabe). Dates de publication (2015-06-26, 2019-03-08), aucune clause d'effet : probable.
+  - Primaire, catégorie : texte de `documentation` corrigé en A1 pour le professeur émérite, le professeur principal et le professeur principal hors classe (décret n° 2013-2225, art. 2 ; décret gouvernemental n° 2015-520 et 2019-213) ; les valeurs étaient déjà celles de la colonne A1.
+  - Primaire, grade « maître » : séries (indemnité et traitement de base) arrêtées au 2015-09-01 (décret gouvernemental n° 2015-520, art. 4, JORT n° 51 du 26 juin 2015, p. 1341 : intégration des maîtres ; le jour est probable) ; valeurs de 2016 à 2025 retirées. Maître de l'éducation manuelle et technique : non modifié (indécidable).
+  - Jeunesse et sports : rien (crans 2016-2018 indécidables).
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.46 - [#631](https://github.com/openfisca/openfisca-tunisia/pull/631)
 
 * Correction de paramètres (enseignants des écoles primaires, travailleurs sociaux, enseignants de la jeunesse et des sports ; lot 21).
