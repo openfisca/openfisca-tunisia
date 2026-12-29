@@ -1,6 +1,8 @@
 description: Indemnité spécifique mensuelle des médecins majors de la santes publiques du corps des corps médical hospitalo-sanitaire
 metadata:
   notes:
+    '2007-04-01':
+    - note: "Lot D. 2007-267 PR T3 (0.201.55), probable : transfert de 408 D (catégorie A1) de l'indemnité spécifique au traitement de base au 1er avril 2007 (décret n° 2007-267 du 12 février 2007, art. 1-2, JORT n° 14 du 16 février 2007, p. 499). 3e tranche 2005-2007 non transférée : D. 2007-1496, JORT n° 52 du 29/6/2007, p. 2248 (+66,5 D au 2007-05-01). Palier du 1er avril 2007 = valeur à terme du modèle (1892) − 3e tranche − transfert ; valeur à terme déplacée à la date de la 3e tranche et réduite du transfert ; valeurs postérieures réduites du transfert. Barème absolu signalé dans une référence (2011-08-03, D. 2011-1093 : « restatement absolu » ; nature (net ou non du transfert) indécidable) : valeurs à partir de cette date laissées inchangées. Tranches T1/T2 (2005-2006) non lues : valeur d'avant la 3e tranche probable. Datation : date d'entrée en vigueur."
     '2015-01-01':
     - note: "Décret gouvernemental n° 2015-462 du 24 juin 2015 (art. 1, JORT n° 51 du 26 juin 2015, p. 1625 ; liste des 41 indemnités p. 1626-1627 ; arabe seul) : +50 D à compter du 1er janvier 2015 sur les « منح خصوصية » de la liste fermée de l'article 1, décret pris « au titre de 2014 ». Date d'effet énoncée : 1er janvier 2015 ; montant uniforme. L'indemnité de ce corps est rapprochée de la liste par les visas de son décret : probable. Les valeurs postérieures sont relevées de +50 D : le décret ne contient aucune clause de non-cumul avec les décrets suivants (décret gouvernemental n° 2016-1, relèvements de 2019 à 2025) : lecture cumulative probable, non confirmée par une grille indépendante (rien trouvé, 0/3). Tier C lot 23."
     '2016-01-01':
@@ -16,12 +18,14 @@ echelon_1:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -65,15 +69,33 @@ echelon_1:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -140,12 +162,14 @@ echelon_2:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -189,15 +213,33 @@ echelon_2:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -264,12 +306,14 @@ echelon_3:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -313,15 +357,33 @@ echelon_3:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -388,12 +450,14 @@ echelon_4:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -437,15 +501,33 @@ echelon_4:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -512,12 +594,14 @@ echelon_5:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -561,15 +645,33 @@ echelon_5:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -636,12 +738,14 @@ echelon_6:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -685,15 +789,33 @@ echelon_6:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -760,12 +882,14 @@ echelon_7:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -809,15 +933,33 @@ echelon_7:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -884,12 +1026,14 @@ echelon_8:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -933,15 +1077,33 @@ echelon_8:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1008,12 +1170,14 @@ echelon_9:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1057,15 +1221,33 @@ echelon_9:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1132,12 +1314,14 @@ echelon_10:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1181,15 +1365,33 @@ echelon_10:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1256,12 +1458,14 @@ echelon_11:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1305,15 +1509,33 @@ echelon_11:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1380,12 +1602,14 @@ echelon_12:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1429,15 +1653,33 @@ echelon_12:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1504,12 +1746,14 @@ echelon_13:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1553,15 +1797,33 @@ echelon_13:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1628,12 +1890,14 @@ echelon_14:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1677,15 +1941,33 @@ echelon_14:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1752,12 +2034,14 @@ echelon_15:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1801,15 +2085,33 @@ echelon_15:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -1876,12 +2178,14 @@ echelon_16:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -1925,15 +2229,33 @@ echelon_16:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -2000,12 +2322,14 @@ echelon_17:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -2049,15 +2373,33 @@ echelon_17:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -2124,12 +2466,14 @@ echelon_18:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -2173,15 +2517,33 @@ echelon_18:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
@@ -2248,12 +2610,14 @@ echelon_19:
       value: 1495.0
     '2004-05-01':
       value: 1693.5
+    '2007-04-01':
+      value: 1417.5
     '2007-05-01':
-      value: 1892.0
+      value: 1484.0
     '2010-05-01':
-      value: 2191.0
+      value: 1783.0
     '2011-01-01':
-      value: 2236.0
+      value: 1828.0
     '2011-08-03':
       value: 2358.0
     '2015-01-01':
@@ -2297,15 +2661,33 @@ echelon_19:
         title: Décret 99-2137 (global 1999-2001 à terme)
       '2004-05-01':
         title: Décret 2002-2954 (global 2002-2004 à terme)
+      '2007-04-01':
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1417,5 D (modèle avant : (absent)). Degré : établi (transfert, date) ; valeur d'avant la 3e tranche : probable (tranches T1/T2 2005-2006 non lues). Source du lot : D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier = valeur à terme du modèle (1892) − 3e tranche (66,5) − transfert (408) ; D. 2007-1496, art. 1 (3e tranche, majoration non transférée au 1/4/2007, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2007-05-01':
-        title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: Décret 2005-3198 (global 2005-2007 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1484 D (modèle avant : 1892). Degré : établi (3e tranche : texte lu) ; imputation du transfert : probable. Source du lot : D. 2007-1496, art. 1 (3e tranche +66,5 D, effet 2007-05-01), JORT n° 52 du 29/6/2007, p. 2248 ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499 ; valeur = valeur à terme du modèle (1892) − transfert"
+      - title: "D. 2007-1496 (3e tranche : +66,5 D au 1/5/2007), JORT n° 52 du 29/6/2007, p. 2248"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0522007.pdf"
+        note: "Majoration du montant mensuel à compter du 2007-05-01 : +66,5 D (medecin_major_de_la_sante_publique, art. 1 et tableau ; texte lu, lot D. 2007-267 PR T3)."
       '2010-05-01':
-        title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: Décret 2008-4076 (global 2008-2010 à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1783 D (modèle avant : 2191). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-01-01':
-        title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: Décret 2009-900 (augmentation exceptionnelle, supplément à terme)
+      - title: "D. 2007-267 du 12/2/2007, art. 1-2 (transfert au traitement de base : A1 = 408 D, effet 1/4/2007), JORT 14 du 16/2/2007, p. 499 ; palier −408 D"
+        href: "https://www.pist.tn/jort/2007/2007F/Jo0142007.pdf"
+        note: "Lot D. 2007-267 PR T3 (0.201.55) : valeur 1828 D (modèle avant : 2236). Degré : établi (nature : cran) ; date du palier : convention du modèle. Source du lot : cran : majoration (non barème absolu) ; D. 2007-267 du 12/2/2007, art. 1 (tableau 1/ : A1 408 D) et art. 2 (1/4/2007), JORT 14 du 16/2/2007, p. 499"
       '2011-08-03':
-        title: Décret 2011-1093 (restatement absolu des grades major ; médecin major
-          bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)
+        title: "Décret 2011-1093 (restatement absolu des grades major ; médecin major bande terminale 10 ans+ = 2358 ; médecin spécialiste major = 2503)"
       '2015-01-01':
         title: Décret 2014-1798 (+2014-4563, global 2014-2015 à terme)
         note: "Relevée de +50 D : décret gouvernemental n° 2015-462 du 24 juin 2015, art. 1 (JORT n° 51 du 26 juin 2015, p. 1625 ; liste p. 1626-1627, arabe seul ; « au titre de 2014 »), à compter du 1er janvier 2015 ; lecture cumulative probable. Lot 23."
