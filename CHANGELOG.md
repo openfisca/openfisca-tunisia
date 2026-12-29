@@ -1,5 +1,16 @@
 # Changelog
 
+### 0.201.58 - [#643](https://github.com/openfisca/openfisca-tunisia/pull/643)
+
+* Correction de paramètres (enseignants technologues : indemnité de pédagogie et d'encadrement technologique, IPET) et ajout d'un paramètre (indemnité spécifique des technologues, sans variable).
+* Zones impactées : `parameters/fonction_publique/enseignants_technologues/{professeur_technologue,maitre_technologue,technologue}/indemnite_specifique_mensuelle.yaml` (73 échelons) ; nouveau `parameters/fonction_publique/enseignants_technologues/indemnite_specifique_technologues/`.
+* Détails :
+  - Le fichier `indemnite_specifique_mensuelle.yaml` du corps porte l'IPET (décret n° 2001-2591, art. 2), non l'indemnité spécifique de l'art. 1 : description et documentation précisées, nom du paramètre inchangé.
+  - Cran du 1er mai 2011 (+80 / +75 / +69 D, décret n° 2011-3327, JORT n° 85 du 8 novembre 2011, p. 2469-2470) posé et reporté sur toutes les valeurs postérieures (aucun barème absolu postérieur).
+  - Total 2008-2010 posé au 1er janvier 2010 remplacé par les trois tranches du 1er mai 2008, 2009 et 2010 (décrets n° 2008-4093, 2009-3217, 2010-1673 ; 57+58+58, 55+55+56, 52+53+53 D) ; niveau du 1er mai 2010 inchangé.
+  - Nouveau paramètre `indemnite_specifique_technologues` (par grade) : décret n° 2001-2591 (2001), décret n° 2009-911 (2009 à 2011), décret n° 2013-1473 (2012-2014, lecture cumulée probable) ; tranches 2002-2008 non lues, aucune valeur inventée.
+  - Modèle rechargé relu contre le fichier d'attendu écrit avant modification : 1 919 valeurs, 0 écart.
+
 ### 0.201.57 - [#642](https://github.com/openfisca/openfisca-tunisia/pull/642)
 
 * Correction de paramètres (indemnité spécifique mensuelle de 5 corps à chaîne de crans cumulée ; lot D. 2007-267, PR c).
