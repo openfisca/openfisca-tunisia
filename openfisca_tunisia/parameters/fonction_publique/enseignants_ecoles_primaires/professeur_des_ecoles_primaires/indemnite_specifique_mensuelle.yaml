@@ -1,12 +1,14 @@
-description: Indemnité spécifique mensuelle des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+description: Indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3) des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
 metadata:
   notes:
+    '2013-06-07':
+    - note: "Libellé et description corrigés : ce paramètre est l'indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3 ; « منحة التكاليف البيداغوجية »), non l'indemnité spécifique mensuelle du décret n° 2014-3774 (paramètre distinct `indemnite_mensuelle_specifique_2014_3774`, au niveau du corps). Le nom du fichier est conservé. Lot 21."
     '2016-01-01':
     - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A2, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +60 D, 1er juillet 2016 : +50 D, 1er janvier 2017 : +60 D, 1er avril 2017 : +50 D, 1er avril 2018 : +50 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+270 D) : lecture cumulative probable. Tier C lot 20."
-  label_ar: المنحة الخصوصية الشهرية لرتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
-  short_label: Indemnité spécifique mensuelle
+  label_ar: منحة التكاليف البيداغوجية لرتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+  short_label: Indemnité de sujétions pédagogiques
 echelon_1:
-  description: Indemnité spécifique mensuelle de l'échelon 1 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 1 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -33,7 +35,7 @@ echelon_1:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 1 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 1
     unit: currency
     reference:
@@ -79,7 +81,7 @@ echelon_1:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_2:
-  description: Indemnité spécifique mensuelle de l'échelon 2 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 2 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -106,7 +108,7 @@ echelon_2:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 2 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 2
     unit: currency
     reference:
@@ -152,7 +154,7 @@ echelon_2:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_3:
-  description: Indemnité spécifique mensuelle de l'échelon 3 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 3 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -179,7 +181,7 @@ echelon_3:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 3 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 3
     unit: currency
     reference:
@@ -225,7 +227,7 @@ echelon_3:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_4:
-  description: Indemnité spécifique mensuelle de l'échelon 4 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 4 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -252,7 +254,7 @@ echelon_4:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 4 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 4
     unit: currency
     reference:
@@ -298,7 +300,7 @@ echelon_4:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_5:
-  description: Indemnité spécifique mensuelle de l'échelon 5 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 5 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -325,7 +327,7 @@ echelon_5:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 5 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 5
     unit: currency
     reference:
@@ -371,7 +373,7 @@ echelon_5:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_6:
-  description: Indemnité spécifique mensuelle de l'échelon 6 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 6 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -398,7 +400,7 @@ echelon_6:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 6 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 6
     unit: currency
     reference:
@@ -444,7 +446,7 @@ echelon_6:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_7:
-  description: Indemnité spécifique mensuelle de l'échelon 7 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 7 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -471,7 +473,7 @@ echelon_7:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 7 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 7
     unit: currency
     reference:
@@ -517,7 +519,7 @@ echelon_7:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_8:
-  description: Indemnité spécifique mensuelle de l'échelon 8 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 8 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -544,7 +546,7 @@ echelon_8:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 8 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 8
     unit: currency
     reference:
@@ -590,7 +592,7 @@ echelon_8:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_9:
-  description: Indemnité spécifique mensuelle de l'échelon 9 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 9 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -617,7 +619,7 @@ echelon_9:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 9 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 9
     unit: currency
     reference:
@@ -663,7 +665,7 @@ echelon_9:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_10:
-  description: Indemnité spécifique mensuelle de l'échelon 10 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 10 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -690,7 +692,7 @@ echelon_10:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 10 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 10
     unit: currency
     reference:
@@ -736,7 +738,7 @@ echelon_10:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_11:
-  description: Indemnité spécifique mensuelle de l'échelon 11 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 11 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -763,7 +765,7 @@ echelon_11:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 11 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 11
     unit: currency
     reference:
@@ -809,7 +811,7 @@ echelon_11:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_12:
-  description: Indemnité spécifique mensuelle de l'échelon 12 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 12 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -836,7 +838,7 @@ echelon_12:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 12 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 12
     unit: currency
     reference:
@@ -882,7 +884,7 @@ echelon_12:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_13:
-  description: Indemnité spécifique mensuelle de l'échelon 13 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 13 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -909,7 +911,7 @@ echelon_13:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 13 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 13
     unit: currency
     reference:
@@ -955,7 +957,7 @@ echelon_13:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_14:
-  description: Indemnité spécifique mensuelle de l'échelon 14 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 14 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -982,7 +984,7 @@ echelon_14:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 14 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 14
     unit: currency
     reference:
@@ -1028,7 +1030,7 @@ echelon_14:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_15:
-  description: Indemnité spécifique mensuelle de l'échelon 15 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 15 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1055,7 +1057,7 @@ echelon_15:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 15 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 15
     unit: currency
     reference:
@@ -1101,7 +1103,7 @@ echelon_15:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_16:
-  description: Indemnité spécifique mensuelle de l'échelon 16 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 16 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1128,7 +1130,7 @@ echelon_16:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 16 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 16
     unit: currency
     reference:
@@ -1174,7 +1176,7 @@ echelon_16:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_17:
-  description: Indemnité spécifique mensuelle de l'échelon 17 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 17 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1201,7 +1203,7 @@ echelon_17:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 17 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 17
     unit: currency
     reference:
@@ -1247,7 +1249,7 @@ echelon_17:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_18:
-  description: Indemnité spécifique mensuelle de l'échelon 18 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 18 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1274,7 +1276,7 @@ echelon_18:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 18 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 18
     unit: currency
     reference:
@@ -1320,7 +1322,7 @@ echelon_18:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_19:
-  description: Indemnité spécifique mensuelle de l'échelon 19 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 19 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1347,7 +1349,7 @@ echelon_19:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 19 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 19
     unit: currency
     reference:
@@ -1393,7 +1395,7 @@ echelon_19:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_20:
-  description: Indemnité spécifique mensuelle de l'échelon 20 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 20 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1420,7 +1422,7 @@ echelon_20:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 20 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 20
     unit: currency
     reference:
@@ -1466,7 +1468,7 @@ echelon_20:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_21:
-  description: Indemnité spécifique mensuelle de l'échelon 21 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 21 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1493,7 +1495,7 @@ echelon_21:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 21 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 21
     unit: currency
     reference:
@@ -1539,7 +1541,7 @@ echelon_21:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_22:
-  description: Indemnité spécifique mensuelle de l'échelon 22 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 22 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1566,7 +1568,7 @@ echelon_22:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 22 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 22
     unit: currency
     reference:
@@ -1612,7 +1614,7 @@ echelon_22:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_23:
-  description: Indemnité spécifique mensuelle de l'échelon 23 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 23 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1639,7 +1641,7 @@ echelon_23:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 23 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 23
     unit: currency
     reference:
@@ -1685,7 +1687,7 @@ echelon_23:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_24:
-  description: Indemnité spécifique mensuelle de l'échelon 24 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 24 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1712,7 +1714,7 @@ echelon_24:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 24 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 24
     unit: currency
     reference:
@@ -1758,7 +1760,7 @@ echelon_24:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_25:
-  description: Indemnité spécifique mensuelle de l'échelon 25 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 25 des professeurs des écoles primaires du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
       value: 573.0
@@ -1785,7 +1787,7 @@ echelon_25:
     '2025-01-01':
       value: 1383.0
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 25 من رتبة أستاذ المدارس الابتدائية (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 25
     unit: currency
     reference:
