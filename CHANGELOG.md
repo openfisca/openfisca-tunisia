@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.48 - [#633](https://github.com/openfisca/openfisca-tunisia/pull/633)
+
+* Correction de paramètres (indemnités spécifiques mensuelles, décret gouvernemental n° 2015-462 ; lot 23).
+* Zones impactées : `parameters/fonction_publique/*/*/indemnite_specifique_mensuelle.yaml` (304 fichiers, 60 corps).
+* Détails :
+  - Décret gouvernemental n° 2015-462 du 24 juin 2015 (JORT n° 51 du 26 juin 2015, art. 1 p. 1625, liste des 41 indemnités p. 1626-1627 ; arabe seul ; décret « au titre de 2014 ») : +50 D à compter du 1er janvier 2015 sur les indemnités spécifiques de la liste fermée de l'article 1. Valeur ajoutée (ou relevée) au 2015-01-01 et +50 D sur toutes les valeurs postérieures non nulles (lecture cumulative probable : aucune clause de non-cumul avec le décret gouvernemental n° 2016-1 ni les relèvements de 2019-2025). 75 591 couples (paramètre × échelon × date) ; note de documentation par fichier et dans la référence de chaque date.
+  - Applicabilité de l'indemnité du corps à la liste : rapprochement par les visas, probable (même liste que le décret gouvernemental n° 2016-1). Montant et date : établis (texte lu).
+  - Deux grades « classe exceptionnelle » du secondaire (`enseignants_lycees`) : 833 et 977 D (décret gouvernemental n° 2017-990, JORT n° 73 du 12 septembre 2017, p. 3114) au lieu de 783 et 927 D au 2015-09-04, valeurs suivantes relevées de +50 D.
+  - Non modifié : valeurs « à instruire » (201 lignes : animateurs culturels, inspection pédagogique, jeunesse et sports après leur nouveau barème), `conseillers_services_publics` (à relire avec le décret gouvernemental n° 2017-813), `travailleurs_sociaux` et `service_social_administrations_publiques` (lot 22), échelons 21 à 25 des grades du secondaire créés le 2015-09-04, corps sans base au 31 décembre 2014.
+  - Contrôle contre une grille indépendante : rien trouvé (0/3, aucune contradiction) ; lecture cumulative non confirmée par une grille indépendante.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.47 - [#632](https://github.com/openfisca/openfisca-tunisia/pull/632)
 
 * Correction de paramètres (service social, travailleurs sociaux, enseignants des écoles primaires ; lot 22).
