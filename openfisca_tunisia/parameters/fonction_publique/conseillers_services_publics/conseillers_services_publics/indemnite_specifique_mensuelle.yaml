@@ -6,6 +6,9 @@ metadata:
     - note: "Lot 25 (0.201.51) : chaîne 1998-2013 posée (17 paliers de décrets triennaux, établis texte par texte ; transfert de −408 D au 1er avril 2007, décret n° 2007-267 art. 1-2). Niveaux absolus : probables (obtenus en remontant depuis D. 2014-61 : 806 / 1 060 / 1 236 D, JORT n° 7 du 24 janvier 2014, p. 201 ; la chaîne avant 1998 ne se ferme pas : décret n° 90-1000 et tranches 1990-1996 non lus). L'échelon 1, servi jusqu'au 31 mars 2014 (groupe 1er à 5e échelons), n'est plus cité par D. 2014-61 : valeur de 2014 indécidable (aucune valeur posée après 2013-01-01 pour l'échelon 1 ; la valeur de 2013 y reste en vigueur faute de texte)."
     '2015-01-01':
     - note: "Lot 24 (0.201.50), probable : chaîne 2015-01-01 à 2018-04-01 (décrets gouvernementaux n° 2015-462 et 2016-1) ; le tableau du décret gouvernemental n° 2017-813 (JORT n° 54 du 7 juillet 2017, p. 2351 : 966 / 1 220 / 1 396 / 1 766 D) est le cliché au 1er juillet 2016 (806 + 160 = 966 ; 1 060 + 160 = 1 220 ; 1 236 + 160 = 1 396) et crée la tranche des échelons 13 et plus (+370 D, effet : publication) ; valeurs de 2019 à 2025 relevées de 320 D (690 D pour les échelons 13 à 25). Montants du tableau confirmés par la presse du 29 avril 2020 ; crans de 2017-2018 non confirmés par une source indépendante, aucune contradiction."
+    '2014-04-01':
+    - note: "Reports du lot 25 (0.201.59), probable : échelon 1 à partir du 1er avril 2014 : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (groupes : 2e à 5e, 6e à 9e, 10e et plus) ; omission de rédaction probable (le statut garde 25 échelons, D. 98-1622 et 98-1623, JORT n° 67 du 21 août 1998 ; D. gouv. 2017-813 art. 1, JORT n° 54 du 7 juillet 2017, p. 2351, même liste) ; lecture littérale (0 D) écartée ; valeurs de l'échelon 2. Anomalie signalée, non corrigée : au 1er janvier 2020 le modèle donne 1 306 D à l'échelon 2 et 1 420 D aux échelons 3 à 5, pour un même groupe (2e à 5e) ; l'échelon 1 suit l'échelon 2 ; à relire."
+    '2013-01-01': []
   label_ar: المنحة الخصوصية الشهرية لرتبة مستشار المصالح العمومية (سلك مستشاري المصالح العمومية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -45,6 +48,30 @@ echelon_1:
       value: 771.0
     '2013-01-01':
       value: 806.0
+    '2014-04-01':
+      value: 806.0
+    '2015-01-01':
+      value: 856.0
+    '2016-01-01':
+      value: 916.0
+    '2016-07-01':
+      value: 966.0
+    '2017-01-01':
+      value: 1026.0
+    '2017-04-01':
+      value: 1076.0
+    '2018-04-01':
+      value: 1126.0
+    '2019-03-01':
+      value: 1216.0
+    '2020-01-01':
+      value: 1306.0
+    '2022-10-01':
+      value: 1406.0
+    '2024-01-01':
+      value: 1506.0
+    '2025-01-01':
+      value: 1606.0
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة مستشار المصالح العمومية (سلك مستشاري المصالح العمومية)
     short_label: Échelon 1
@@ -118,6 +145,54 @@ echelon_1:
         title: "D. 2012-2950 du 29/11/2012, art. 1 (2e tranche, 1/1/2013), JORT 97 du 7/12/2012, p. 3119 ; palier +35 D"
         href: "https://www.pist.tn/jort/2012/2012F/Jo0972012.pdf"
         note: "Lot 25 (0.201.51) : valeur 806 D (modèle avant : (absent ; valeur en vigueur 0)). Degré : établi (palier) ; niveau absolu : probable (ancre = D. 2014-61 supposé reprendre le niveau de 2013)."
+      '2014-04-01':
+        title: "D. 2014-61 du 17/1/2014, art. 1-2 (effet 1/4/2014), JORT 7 du 24/1/2014, p. 201"
+        href: "https://www.pist.tn/jort/2014/2014F/Jo0072014.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 25 (0.201.51) : valeur 806 D (modèle avant : 806). Degré : établi (montant et date) ; contrôle de la chaîne : non indépendant (ancre)."
+      '2015-01-01':
+        title: "D. gouv. 2015-462 du 24/6/2015, art. 1 (+50 D au 1/1/2015), JORT 51 du 26/6/2015 p. 1625 ; visé par D. gouv. 2017-813 (JORT 54 du 7/7/2017, p. 2350)"
+        href: "https://www.pist.tn/jort/2017/2017F/Jo0542017.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 856 D (ajouter la date et la valeur). Degré : établi (montant, date, applicabilité : visa de 2017-813) ; cumul : probable. Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2016-01-01':
+        title: "D. gouv. 2016-1 du 5/1/2016, JORT 2 du 5/1/2016 : liste (rubrique « indemnité spécifique des conseillers des services publics ») p. 33, art. 2-3 p. 34 ; A1 : général +60 au 1/1/2016 et 1/1/2017, spécifique +50 au 1/7/2016, 1/4/2017, 1/4/2018"
+        href: "https://www.pist.tn/jort/2016/2016F/Jo0022016.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 916 D (ajouter la date et la valeur). Degré : probable (cumul 2015-462 + 2016-1 : corroboré par l'identité 806+50+60+50 = 966 = D. 2017-813). Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2016-07-01':
+        title: "D. gouv. 2016-1 du 5/1/2016, JORT 2 du 5/1/2016 : liste (rubrique « indemnité spécifique des conseillers des services publics ») p. 33, art. 2-3 p. 34 ; A1 : général +60 au 1/1/2016 et 1/1/2017, spécifique +50 au 1/7/2016, 1/4/2017, 1/4/2018"
+        href: "https://www.pist.tn/jort/2016/2016F/Jo0022016.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 966 D (ajouter la date et la valeur). Degré : probable (idem ; le total atteint ici égale exactement le tableau de 2017-813 pour les échelons 2-12). Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2017-01-01':
+        title: "D. gouv. 2016-1 du 5/1/2016, JORT 2 du 5/1/2016 : liste (rubrique « indemnité spécifique des conseillers des services publics ») p. 33, art. 2-3 p. 34 ; A1 : général +60 au 1/1/2016 et 1/1/2017, spécifique +50 au 1/7/2016, 1/4/2017, 1/4/2018"
+        href: "https://www.pist.tn/jort/2016/2016F/Jo0022016.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 1026 D (ajouter la date et la valeur). Degré : probable (lecture « les crans postérieurs au cliché du 1/7/2016 restent dus » ; lecture contraire : indécidable). Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2017-04-01':
+        title: "D. gouv. 2016-1 du 5/1/2016, JORT 2 du 5/1/2016 : liste (rubrique « indemnité spécifique des conseillers des services publics ») p. 33, art. 2-3 p. 34 ; A1 : général +60 au 1/1/2016 et 1/1/2017, spécifique +50 au 1/7/2016, 1/4/2017, 1/4/2018"
+        href: "https://www.pist.tn/jort/2016/2016F/Jo0022016.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 1076 D (ajouter la date et la valeur). Degré : probable (idem). Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2018-04-01':
+        title: "D. gouv. 2016-1 du 5/1/2016, JORT 2 du 5/1/2016 : liste (rubrique « indemnité spécifique des conseillers des services publics ») p. 33, art. 2-3 p. 34 ; A1 : général +60 au 1/1/2016 et 1/1/2017, spécifique +50 au 1/7/2016, 1/4/2017, 1/4/2018"
+        href: "https://www.pist.tn/jort/2016/2016F/Jo0022016.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Lot 24 (0.201.50) : valeur 1126 D (ajouter la date et la valeur). Degré : probable (idem). Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2019-03-01':
+        title: "Décret gouvernemental n° 2019-209 du 5 mars 2019, art. 2, JORT n° 20 du 8 mars 2019, p. 733 (1re tranche, 1er mars 2019 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo0202019.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Fascicule arabe seul. Majoration cumulative, ajoutée à l'indemnité spécifique des conseillers des services publics (liste de l'art. 1). Catégorie A1 : catégorie du grade (statut). Lot 24 (0.201.50) : valeur 1216 D (relever la valeur (+320)). Degré : probable (cumul) ; . Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2020-01-01':
+        title: "Décret gouvernemental n° 2019-1133 du 12 décembre 2019, art. 2 et 3, JORT n° 100 du 13 décembre 2019, p. 4284 (2e et 3e tranches, 1er janvier 2020 : catégorie A1 +90 D)"
+        href: "https://www.pist.tn/jort/2019/2019F/Jo1002019.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Tableau de l'art. 2 : 2e tranche (1er juillet 2019) + 3e tranche (1er janvier 2020) ; l'art. 3 les verse à compter du 1er janvier 2020 (date retenue, sans rappel). Majoration cumulative, ajoutée à l'indemnité spécifique des conseillers des services publics (liste de l'art. 1). Catégorie A1 : catégorie du grade (statut). Le décret n° 2020-767 ne liste pas cette indemnité (art. 1, p. 2078-2079) : pas de cran au 1er août 2020. Lot 24 (0.201.50) : valeur 1306 D (relever la valeur (+320)). Degré : probable (cumul) ; . Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2022-10-01':
+        title: "Décret n° 2022-797 du 8 novembre 2022, art. 2, JORT n° 120 du 8 novembre 2022, p. 2965-2966 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
+        href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Tableau de l'art. 2 : p. 2966. Catégorie A1 : catégorie du grade (statut). Lot 24 (0.201.50) : valeur 1406 D (relever la valeur (+320)). Degré : probable (cumul) ; . Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2024-01-01':
+        title: "Décret n° 2022-797 du 8 novembre 2022, art. 2, JORT n° 120 du 8 novembre 2022, p. 2965-2966 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
+        href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Tableau de l'art. 2 : p. 2966. Catégorie A1 : catégorie du grade (statut). Lot 24 (0.201.50) : valeur 1506 D (relever la valeur (+320)). Degré : probable (cumul) ; . Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
+      '2025-01-01':
+        title: "Décret n° 2022-797 du 8 novembre 2022, art. 2, JORT n° 120 du 8 novembre 2022, p. 2965-2966 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
+        href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
+        note: "Lot 25r (0.201.59) : échelon 1 = chaîne des échelons 2 à 5 ; probable : D. 2014-61 art. 1 (JORT n° 7 du 24 janvier 2014, p. 201) ne liste pas l'échelon 1 (omission de rédaction probable ; statut à 25 échelons, D. 98-1622/1623). Tableau de l'art. 2 : p. 2966. Catégorie A1 : catégorie du grade (statut). Lot 24 (0.201.50) : valeur 1606 D (relever la valeur (+320)). Degré : probable (cumul) ; . Lecture cumulative probable (crans de 2016-1 postérieurs au tableau de 2017 dus en sus, non confirmés par une source indépendante ; aucune contradiction)."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des conseillers des services publics du corps des conseillers des services publics
   values:

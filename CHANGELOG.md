@@ -1,5 +1,15 @@
 # Changelog
 
+### 0.201.59 - [#644](https://github.com/openfisca/openfisca-tunisia/pull/644)
+
+* Correction de paramètres (reports du lot 25 : indemnité spécifique mensuelle de l'inspection pédagogique, des conseillers des services publics et des animateurs culturels).
+* Zones impactées : `parameters/fonction_publique/personnels_de_l_inspection_pedagogique/inspecteur_principal_de_la_vie_scolaire/`, `conseillers_services_publics/conseillers_services_publics/`, `animateurs_culturels/professeur_principal_hors_classe_d_animation_culturelle/` (`indemnite_specifique_mensuelle.yaml`).
+* Détails :
+  - Inspecteur principal de la vie scolaire (22 échelons, valeur uniforme) : à partir du 10 mars 2017, alias de l'inspecteur principal des écoles préparatoires et lycées (1 214 puis 1 264 … 1 884 D, 10 paliers) au lieu de 1 005 à 1 485 D sans texte ; probable (grade abrogé par D. gouv. 2017-296 art. 21, JORT n° 15 du 21 février 2017, p. 796 ; reclassement non écrit ; décision Q349 b).
+  - Conseiller des services publics, échelon 1 : suit la chaîne de l'échelon 2 à partir du 1er avril 2014 (806 … 1 606 D) au lieu de 806 D figé ; probable (omission de D. 2014-61 art. 1, JORT n° 7 du 24 janvier 2014, p. 201). Anomalie 2020 (échelon 2 : 1 306 D ; échelons 3-5 : 1 420 D) signalée, non corrigée.
+  - Professeur principal hors classe (animateurs culturels), échelons 21 à 25 : paliers antérieurs au 17 janvier 2017 supprimés (grade à 20 échelons avant D. gouv. 2017-67/68).
+  - Modèle rechargé relu contre le fichier d'attendu écrit avant modification : 1 748 valeurs, 0 écart.
+
 ### 0.201.58 - [#643](https://github.com/openfisca/openfisca-tunisia/pull/643)
 
 * Correction de paramètres (enseignants technologues : indemnité de pédagogie et d'encadrement technologique, IPET) et ajout d'un paramètre (indemnité spécifique des technologues, sans variable).
