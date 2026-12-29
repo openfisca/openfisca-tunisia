@@ -1,5 +1,8 @@
 description: Indemnité spécifique mensuelle des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
 metadata:
+  notes:
+    '2016-01-01':
+    - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A1, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +60 D, 1er juillet 2016 : +50 D, 1er janvier 2017 : +60 D, 1er avril 2017 : +50 D, 1er avril 2018 : +50 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+270 D) : lecture cumulative probable. Tier C lot 20."
   label_ar: المنحة الخصوصية الشهرية لرتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -15,14 +18,24 @@ echelon_1:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 1
@@ -38,20 +51,36 @@ echelon_1:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -65,14 +94,24 @@ echelon_2:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 2
@@ -88,20 +127,36 @@ echelon_2:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -115,14 +170,24 @@ echelon_3:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 3
@@ -138,20 +203,36 @@ echelon_3:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -165,14 +246,24 @@ echelon_4:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 4
@@ -188,20 +279,36 @@ echelon_4:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -215,14 +322,24 @@ echelon_5:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 5
@@ -238,20 +355,36 @@ echelon_5:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -265,14 +398,24 @@ echelon_6:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 6
@@ -288,20 +431,36 @@ echelon_6:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -315,14 +474,24 @@ echelon_7:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 7
@@ -338,20 +507,36 @@ echelon_7:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -365,14 +550,24 @@ echelon_8:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 8
@@ -388,20 +583,36 @@ echelon_8:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -415,14 +626,24 @@ echelon_9:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 9
@@ -438,20 +659,36 @@ echelon_9:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -465,14 +702,24 @@ echelon_10:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 10
@@ -488,20 +735,36 @@ echelon_10:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -515,14 +778,24 @@ echelon_11:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 11
@@ -538,20 +811,36 @@ echelon_11:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -565,14 +854,24 @@ echelon_12:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 12
@@ -588,20 +887,36 @@ echelon_12:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -615,14 +930,24 @@ echelon_13:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 13
@@ -638,20 +963,36 @@ echelon_13:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -665,14 +1006,24 @@ echelon_14:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 14
@@ -688,20 +1039,36 @@ echelon_14:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -715,14 +1082,24 @@ echelon_15:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 15
@@ -738,20 +1115,36 @@ echelon_15:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -765,14 +1158,24 @@ echelon_16:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 16
@@ -788,20 +1191,36 @@ echelon_16:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -815,14 +1234,24 @@ echelon_17:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 17
@@ -838,20 +1267,36 @@ echelon_17:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -865,14 +1310,24 @@ echelon_18:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 18
@@ -888,20 +1343,36 @@ echelon_18:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -915,14 +1386,24 @@ echelon_19:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 19
@@ -938,20 +1419,36 @@ echelon_19:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -965,14 +1462,24 @@ echelon_20:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 20
@@ -988,20 +1495,36 @@ echelon_20:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -1015,14 +1538,24 @@ echelon_21:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 21
@@ -1038,20 +1571,36 @@ echelon_21:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -1065,14 +1614,24 @@ echelon_22:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 22
@@ -1088,20 +1647,36 @@ echelon_22:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -1115,14 +1690,24 @@ echelon_23:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 23
@@ -1138,20 +1723,36 @@ echelon_23:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -1165,14 +1766,24 @@ echelon_24:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 24
@@ -1188,20 +1799,36 @@ echelon_24:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 des maitres de conférences de l'enseignements sups agricoles du corps des enseignants chercheurs des établissements d'enseignement supérieur agricole
   values:
@@ -1215,14 +1842,24 @@ echelon_25:
       value: 1453.5
     '2010-05-01':
       value: 1701.5
+    '2016-01-01':
+      value: 1761.5
+    '2016-07-01':
+      value: 1811.5
+    '2017-01-01':
+      value: 1871.5
+    '2017-04-01':
+      value: 1921.5
+    '2018-04-01':
+      value: 1971.5
     '2021-07-01':
-      value: 2501.5
+      value: 2771.5
     '2022-10-01':
-      value: 2601.5
+      value: 2871.5
     '2024-01-01':
-      value: 2701.5
+      value: 2971.5
     '2025-01-01':
-      value: 2801.5
+      value: 3071.5
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة أستاذ محاضر للتعليم العالي الفلاحي (سلك المدرسين الباحثين بمؤسسات التعليم العالي الفلاحي)
     short_label: Échelon 25
@@ -1238,17 +1875,33 @@ echelon_25:
         title: Décret 2005-3219
       '2010-05-01':
         title: Décret 2008-4094
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie A1 +60 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie A1 +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2021-07-01':
         title: Décret 2020-142
+        note: "Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie A1 +100 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie A1 déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+300 D : 100/100/100 D aux trois dates). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."

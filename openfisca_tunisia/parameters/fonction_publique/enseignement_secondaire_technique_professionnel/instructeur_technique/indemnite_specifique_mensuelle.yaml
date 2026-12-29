@@ -3,6 +3,8 @@ metadata:
   notes:
     '1999-10-08':
     - note: "Indécidable (D) : Probablement faux : l'indemnité de sujétions pédagogiques des personnels de l'enseignement secondaire est fixée par les décrets n° 90-1752 (JORT n° 71 du 6 novembre 1990, p. 1623-1624) et n° 93-2358 (JORT n° 91 du 30 novembre 1993, p. 2029), non lus ; l'application à ces grades et le montant restent à lire. Aucune référence n'est inventée ; valeur inchangée (tier C lot 6, 27/12/2026)."
+    '2016-01-01':
+    - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie C, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +50 D, 1er juillet 2016 : +35 D, 1er janvier 2017 : +50 D, 1er avril 2017 : +35 D, 1er avril 2018 : +35 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+205 D) : lecture cumulative probable. Tier C lot 20."
   label_ar: المنحة الخصوصية الشهرية لرتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
   short_label: Indemnité spécifique mensuelle
 echelon_1:
@@ -12,18 +14,28 @@ echelon_1:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 1
@@ -31,24 +43,42 @@ echelon_1:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_2:
   description: Indemnité spécifique mensuelle de l'échelon 2 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -56,18 +86,28 @@ echelon_2:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 2
@@ -75,24 +115,42 @@ echelon_2:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_3:
   description: Indemnité spécifique mensuelle de l'échelon 3 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -100,18 +158,28 @@ echelon_3:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 3
@@ -119,24 +187,42 @@ echelon_3:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_4:
   description: Indemnité spécifique mensuelle de l'échelon 4 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -144,18 +230,28 @@ echelon_4:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 4
@@ -163,24 +259,42 @@ echelon_4:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_5:
   description: Indemnité spécifique mensuelle de l'échelon 5 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -188,18 +302,28 @@ echelon_5:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 5
@@ -207,24 +331,42 @@ echelon_5:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_6:
   description: Indemnité spécifique mensuelle de l'échelon 6 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -232,18 +374,28 @@ echelon_6:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 6
@@ -251,24 +403,42 @@ echelon_6:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_7:
   description: Indemnité spécifique mensuelle de l'échelon 7 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -276,18 +446,28 @@ echelon_7:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 7
@@ -295,24 +475,42 @@ echelon_7:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_8:
   description: Indemnité spécifique mensuelle de l'échelon 8 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -320,18 +518,28 @@ echelon_8:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 8
@@ -339,24 +547,42 @@ echelon_8:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_9:
   description: Indemnité spécifique mensuelle de l'échelon 9 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -364,18 +590,28 @@ echelon_9:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 9
@@ -383,24 +619,42 @@ echelon_9:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_10:
   description: Indemnité spécifique mensuelle de l'échelon 10 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -408,18 +662,28 @@ echelon_10:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 10
@@ -427,24 +691,42 @@ echelon_10:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_11:
   description: Indemnité spécifique mensuelle de l'échelon 11 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -452,18 +734,28 @@ echelon_11:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 11
@@ -471,24 +763,42 @@ echelon_11:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_12:
   description: Indemnité spécifique mensuelle de l'échelon 12 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -496,18 +806,28 @@ echelon_12:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 12
@@ -515,24 +835,42 @@ echelon_12:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_13:
   description: Indemnité spécifique mensuelle de l'échelon 13 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -540,18 +878,28 @@ echelon_13:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 13
@@ -559,24 +907,42 @@ echelon_13:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_14:
   description: Indemnité spécifique mensuelle de l'échelon 14 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -584,18 +950,28 @@ echelon_14:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 14
@@ -603,24 +979,42 @@ echelon_14:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_15:
   description: Indemnité spécifique mensuelle de l'échelon 15 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -628,18 +1022,28 @@ echelon_15:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 15
@@ -647,24 +1051,42 @@ echelon_15:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_16:
   description: Indemnité spécifique mensuelle de l'échelon 16 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -672,18 +1094,28 @@ echelon_16:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 16
@@ -691,24 +1123,42 @@ echelon_16:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_17:
   description: Indemnité spécifique mensuelle de l'échelon 17 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -716,18 +1166,28 @@ echelon_17:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 17
@@ -735,24 +1195,42 @@ echelon_17:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_18:
   description: Indemnité spécifique mensuelle de l'échelon 18 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -760,18 +1238,28 @@ echelon_18:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 18
@@ -779,24 +1267,42 @@ echelon_18:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_19:
   description: Indemnité spécifique mensuelle de l'échelon 19 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -804,18 +1310,28 @@ echelon_19:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 19
@@ -823,24 +1339,42 @@ echelon_19:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_20:
   description: Indemnité spécifique mensuelle de l'échelon 20 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -848,18 +1382,28 @@ echelon_20:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 20
@@ -867,24 +1411,42 @@ echelon_20:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_21:
   description: Indemnité spécifique mensuelle de l'échelon 21 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -892,18 +1454,28 @@ echelon_21:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 21
@@ -911,24 +1483,42 @@ echelon_21:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_22:
   description: Indemnité spécifique mensuelle de l'échelon 22 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -936,18 +1526,28 @@ echelon_22:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 22
@@ -955,24 +1555,42 @@ echelon_22:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_23:
   description: Indemnité spécifique mensuelle de l'échelon 23 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -980,18 +1598,28 @@ echelon_23:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 23 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 23
@@ -999,24 +1627,42 @@ echelon_23:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_24:
   description: Indemnité spécifique mensuelle de l'échelon 24 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -1024,18 +1670,28 @@ echelon_24:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 24 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 24
@@ -1043,24 +1699,42 @@ echelon_24:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_25:
   description: Indemnité spécifique mensuelle de l'échelon 25 du grade « instructeur technique » du corps « Corps des personnels d'enseignement exerçant aux établissements d'enseignement secondaire technique et professionnel du ministère de l'éducation »
   values:
@@ -1068,18 +1742,28 @@ echelon_25:
       value: 0.0
     '2013-01-01':
       value: 356.125
-    '2019-03-01':
-      value: 426.125
-    '2020-01-01':
+    '2016-01-01':
+      value: 406.125
+    '2016-07-01':
+      value: 441.125
+    '2017-01-01':
       value: 491.125
-    '2020-08-01':
+    '2017-04-01':
+      value: 526.125
+    '2018-04-01':
       value: 561.125
+    '2019-03-01':
+      value: 631.125
+    '2020-01-01':
+      value: 696.125
+    '2020-08-01':
+      value: 766.125
     '2022-10-01':
-      value: 626.125
+      value: 831.125
     '2024-01-01':
-      value: 691.125
+      value: 896.125
     '2025-01-01':
-      value: 756.125
+      value: 961.125
   metadata:
     label_ar: المنحة الخصوصية الشهرية للدرجة 25 من رتبة مدرب تقني (سلك أعوان التعليم العاملين بمؤسسات التعليم الثانوي التقني والمهني التابعة لوزارة التربية)
     short_label: Échelon 25
@@ -1087,21 +1771,39 @@ echelon_25:
     reference:
       '2013-01-01':
         title: Décret 2012-2973
+      '2016-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2016-07-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 2 sur 5, 1er juillet 2016 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-01-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 3 sur 5, 1er janvier 2017 : catégorie C +50 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2017-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 4 sur 5, 1er avril 2017 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
+      '2018-04-01':
+        title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 3, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 5 sur 5, 1er avril 2018 : catégorie C +35 D)"
+        note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité (nature de l'indemnité du modèle) et cumul : probable. Nature de l'indemnité du modèle non relue (décret n° 96-1910) : à vérifier. Lot 20."
       '2019-03-01':
         title: Décret 2019-209
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-01-01':
         title: Décret 2019-1133
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2020-08-01':
         title: Décret 2020-767
+        note: "Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2022-10-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 1 sur 3, 1er octobre 2022 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2024-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 2 sur 3, 1er janvier 2024 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
       '2025-01-01':
         title: "Décret n° 2022-797 du 8 novembre 2022, art. 2 (cran 3 sur 3, 1er janvier 2025 : catégorie C/D +65 D)"
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
-        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates)."
+        note: "JORT n° 120 du 8 novembre 2022, p. 2965-2966. Catégorie C/D déduite du cumul posé jusqu'ici en bloc au 1er janvier 2025 (+195 D : 65/65/65 D aux trois dates). Valeur relevée de +205 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
