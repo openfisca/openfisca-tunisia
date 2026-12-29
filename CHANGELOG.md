@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.56 - [#641](https://github.com/openfisca/openfisca-tunisia/pull/641)
+
+* Correction de paramètres (indemnité de sujétions pédagogiques des professeurs d'éducation physique et de jeunesse et sports ; cran de 2011 des maîtres auxiliaires A à D ; lot D. 2007-267, PR EPS).
+* Zones impactées : `parameters/fonction_publique/{enseignants_education_physique,professeur_principal_jeunesse_sports,professeur_hors_classe_jeunesse_sports,maitres_auxiliaires_education}/*/indemnite_specifique_mensuelle.yaml` (9 grades, tous les échelons).
+* Détails :
+  - Professeur, professeur hors classe, principal, principal hors classe d'éducation physique et de jeunesse et sports : chaîne reconstruite texte par texte du niveau de 1995 (décrets n° 93-2506 et 93-2358 : 248 / 325 D) par tranches du 1er mai 1996 à 2007 (décrets n° 96-1916, 97-1127, 98-1287, 99-2198, 2000-1065, 2001-958, 2002-2827, 2003-1643, 2004-2111, 2005-3292, 2006-1786, 2007-1220), remplace l'ancrage sans texte du 27/10/1998 (et du 22/10/1999 pour le principal de jeunesse et sports) ; transfert de 340 D (A2) / 408 D (A1) au 1er avril 2007 (décret n° 2007-267) ; tranches de 2008 à 2010 (décrets n° 2008-4105, 2009-3222, 2010-1315 ; dates du 1er mai 2008 et 2009 à confirmer) ; cran de 2011 (+56 / +62 D, décret n° 2011-3344) ; tranches de 2012 et 2013 (+35 D deux fois, décret n° 2012-2986). Barème absolu de 2014 (décret n° 2014-2438) inchangé : écart de 31 D (A2) / 32 D (A1) avec la valeur nette cumulée du 1er janvier 2013, non expliqué par un texte lu.
+  - Maîtres auxiliaires A à D : cran du 1er mai 2011 (+56 / +45 / +38 / +27 D, décret n° 2011-3319), reporté sur toutes les valeurs postérieures (aucun barème absolu).
+  - Modèle rechargé relu contre le fichier de résultats : 6 288 valeurs, 0 écart.
+
 ### 0.201.55 - [#640](https://github.com/openfisca/openfisca-tunisia/pull/640)
 
 * Correction de paramètres (indemnités spécifiques mensuelles, corps à valeur « à terme » : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; 3e tranche 2005-2007 non transférée ; lot D. 2007-267, PR T3).
