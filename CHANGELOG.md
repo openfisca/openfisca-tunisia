@@ -1,5 +1,17 @@
 # Changelog
 
+### 0.201.55 - [#640](https://github.com/openfisca/openfisca-tunisia/pull/640)
+
+* Correction de paramètres (indemnités spécifiques mensuelles, corps à valeur « à terme » : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; 3e tranche 2005-2007 non transférée ; lot D. 2007-267, PR T3).
+* Zones impactées : `parameters/fonction_publique/{conseillers_rapporteurs_contentieux_etat,conservation_de_la_propriete_fonciere,delegues_protection_enfance,enseignants_chercheurs_universites,enseignants_chercheurs_superieur_agricole,enseignants_technologues,enseignement_jeunesse_enfance,geologues,ingenieurs_des_administrations_publiques,inspecteurs_medicaux,medical_hospitalo_sanitaire,personnels_civils_enseignement_superieur_militaire,psychologues_administrations_publiques,redacteurs_actes_conservation_fonciere,urbanistes_de_l_administration,analystes_techniciens_informatique,architectes_de_l_administration,conseillers_educatifs}/*/indemnite_specifique_mensuelle.yaml` (75 grades, tous les échelons ; analyste, architecte et conseiller éducatif, corrigés en 0.201.52, contrôlés sans modification).
+* Détails :
+  - Décret n° 2007-267 du 12 février 2007 (art. 1-2, JORT n° 14 du 16 février 2007, p. 499) : transfert au 1er avril 2007 de A1 408, A2 340, A3 297, B 232, C 189,25, D 170 D. La valeur « à terme » du modèle (somme des tranches 2005-2007) incluait la 3e tranche, qui prend effet après le 1er avril (1er mai ou 1er juillet 2007 selon le corps ; décrets n° 2007-1490, 1494, 1496, 1038, 1039, 1665 à 1672, 1675, 1817, 1821, 1822, 2145) et n'est pas transférée.
+  - Palier du 1er avril 2007 = valeur à terme − 3e tranche − transfert ; valeur à terme déplacée à la date d'effet de la 3e tranche (au lieu du 1er janvier ou du 31 décembre 2007) et réduite du transfert ; valeurs postérieures réduites du transfert (valeurs nulles inchangées).
+  - Pour les valeurs à terme datées du 1er janvier 2007, la valeur du 1er janvier 2007 devient valeur à terme − 3e tranche (palier de la 2e tranche, en vigueur jusqu'au transfert ; probable, tranches 2005-2006 non lues).
+  - Médecin major de la santé publique : la valeur du 3 août 2011 (décret n° 2011-1093, « restatement absolu ») et les suivantes sont laissées inchangées (barème absolu signalé dans la référence ; net ou non du transfert, indécidable).
+  - Probable : imputation entière du transfert sur cette indemnité ; enseignants-chercheurs : décret n° 2007-1038 (taux plein), supérieur agricole rattaché par « grade équivalent ».
+  - Modèle rechargé relu contre le fichier de résultats : 33 883 valeurs (78 grades), 0 écart.
+
 ### 0.201.54 - [#639](https://github.com/openfisca/openfisca-tunisia/pull/639)
 
 * Amélioration technique (intégration continue ; aucun paramètre ni formule modifié).
