@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.49 - [#634](https://github.com/openfisca/openfisca-tunisia/pull/634)
+
+* Correction de paramètres (indemnités spécifiques mensuelles, décret gouvernemental n° 2015-462 ; lot 23 bis).
+* Zones impactées : `parameters/fonction_publique/enseignants_lycees/{professeur_de_l_enseignement_hors_classe,professeur_de_l_enseignement_principal_hors_classe,professeur_de_l_enseignement_secondaire_emerite,professeur_principal_emerite}/indemnite_specifique_mensuelle.yaml` (24 blocs d'échelons, 216 valeurs).
+* Détails :
+  - Échelons 21 à 25 (professeur de l'enseignement hors classe, principal hors classe, secondaire émérite) et 17 à 25 (professeur principal émérite), créés le 2015-09-04 (décret gouvernemental n° 2015-1165, JORT n° 71 du 4 septembre 2015, p. 2116-2117) : valeurs relevées de +50 D aux neuf dates (2015-09-04 à 2025-01-01), soit la valeur de l'échelon 1 du grade. Le décret gouvernemental n° 2015-1164 (même JORT, p. 2115) fixe l'indemnité par grade et reprend les montants de 2013 sans le +50 du décret gouvernemental n° 2015-462 (JORT n° 51 du 26 juin 2015, art. 1, p. 1625), que les échelons plus bas avaient reçu au lot 23. Indice : le décret gouvernemental n° 2017-990 relève à part de 50 D les grades « classe exceptionnelle ».
+  - Montant et identité de l'indemnité : établis ; applicabilité et cumul : probables, non confirmés par une grille indépendante (contrôle : rien trouvé, aucune contradiction).
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.48 - [#633](https://github.com/openfisca/openfisca-tunisia/pull/633)
 
 * Correction de paramètres (indemnités spécifiques mensuelles, décret gouvernemental n° 2015-462 ; lot 23).
