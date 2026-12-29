@@ -4,7 +4,9 @@
 #
 # Les validateurs stricts de @tax-benefit/openfisca-json-model rejettent ces clés
 # (« Unexpected entry ») : sans ce retrait, l'explorateur des paramètres et la conversion DBnomics
-# échouent. À retirer quand openfisca-json-model admettra les libellés par langue.
+# échouent. openfisca-json-model les admet depuis 5.2.0 : le script ne sert plus qu'au job
+# deploy_parameters, tant que le verrou de l'explorateur installe une version antérieure ;
+# à retirer quand l'explorateur sera passé à 5.2.0.
 #
 # Requiert yq (mikefarah, v4), préinstallé sur les exécuteurs ubuntu de GitHub.
 set -euo pipefail
