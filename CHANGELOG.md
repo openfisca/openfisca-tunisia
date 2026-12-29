@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.57 - [#642](https://github.com/openfisca/openfisca-tunisia/pull/642)
+
+* Correction de paramètres (indemnité spécifique mensuelle de 5 corps à chaîne de crans cumulée ; lot D. 2007-267, PR c).
+* Zones impactées : `parameters/fonction_publique/{controle_general_domaines_etat,controle_general_finances,controle_general_services_publics,pharmaciens_de_la_sante_publique,cadre_commun_medecins_veterinaires}/*/indemnite_specifique_mensuelle.yaml` (21 grades, tous les échelons).
+* Détails :
+  - Transfert de 408 D (catégorie A1, décret n° 2007-267, effet 1er avril 2007) retranché de la 1re valeur postérieure (1er janvier 2013, ou 31 décembre 2010 pour les trois contrôles généraux ; base + somme de globaux qui ignorait le transfert) et des suivantes ; valeurs nulles laissées ; aucun barème absolu postérieur dans les références.
+  - Pas de palier au 1er avril 2007 (paliers 2000-2012 absents) ; pharmacien biologiste déjà corrigé (PR a), non touché.
+  - Modèle rechargé relu contre le fichier de résultats : 6 532 valeurs, 0 écart.
+
 ### 0.201.56 - [#641](https://github.com/openfisca/openfisca-tunisia/pull/641)
 
 * Correction de paramètres (indemnité de sujétions pédagogiques des professeurs d'éducation physique et de jeunesse et sports ; cran de 2011 des maîtres auxiliaires A à D ; lot D. 2007-267, PR EPS).
