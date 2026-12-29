@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.46 - [#631](https://github.com/openfisca/openfisca-tunisia/pull/631)
+
+* Correction de paramètres (enseignants des écoles primaires, travailleurs sociaux, enseignants de la jeunesse et des sports ; lot 21).
+* Zones impactées : `parameters/fonction_publique/{enseignants_ecoles_primaires,travailleurs_sociaux,personnels_enseignants_jeunesse_sports}/**/indemnite_specifique_mensuelle.yaml`, `parameters/fonction_publique/enseignants_ecoles_primaires/indemnite_mensuelle_specifique_2014_3774.yaml` (nouveau), 4 nouveaux grades du primaire, `maitre_principal/index.yaml`.
+* Détails :
+  - Décret n° 2014-3774 du 9 octobre 2014 (JORT n° 85 du 21 octobre 2014, p. 2795) : nouveau paramètre distinct `indemnite_mensuelle_specifique_2014_3774` (30, 60, 90 D en janvier 2015, 2016, 2017 ; montant uniforme, tous les grades du primaire du ministère de l'éducation ; cumul avec les sujétions et le décret gouvernemental n° 2016-1 : probable). Titre arabe du décret : « منحة شهرية خاصة ». Aucune formule ne lit ce paramètre.
+  - Les paramètres `indemnite_specifique_mensuelle` des 11 grades du primaire portent en réalité l'indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3) : libellés (« منحة التكاليف البيداغوجية »), descriptions et notes corrigés ; nom du fichier conservé.
+  - Primaire : maître principal 459,5 D (et non 459) et catégorie A3 (crans +55/+45/+55/+45/+45 puis relèvements de 2019 à 2025 du maître d'application A3 : probable) ; maître d'application principal 541,5 D (et non 541) ; grades A1 (professeur émérite, professeur principal, professeur principal hors classe) : relèvements du décret n° 2022-797 de +100 D (et non +90 D) en 2022, 2024 et 2025.
+  - Primaire : quatre grades nouveaux, indemnité de sujétions seule (professeur hors classe émérite 693 D et professeur hors classe 623 D, décret gouvernemental n° 2015-522 ; professeur émérite classe exceptionnelle 1 187 D et professeur hors classe émérite classe exceptionnelle 1 083 D, décret gouvernemental n° 2019-215, valeurs finales de mars 2019 : probable). Le traitement de base de ces grades n'est pas encore porté (niveaux des décrets gouvernementaux n° 2015-521 et 2019-214) : à reconstituer.
+  - Travailleurs sociaux (6 grades) : +75 D au 1er janvier 2018 et +75 D au 1er janvier 2019 (décret gouvernemental n° 2018-529, JORT n° 50 du 22 juin 2018, p. 2808), cumulés (+150 D de 2019-03-01 à 2025) ; cumul avec 2016-1 : probable. `service_social_administrations_publiques` non touché (grades remplacés par le décret n° 2013-304 : à reprendre).
+  - Jeunesse et sports (27 grades) : valeur de mars 2019 du décret gouvernemental n° 2019-958 datée du 1er mars 2019 (et non du 1er novembre 2019, date de publication), relèvements suivants décalés de +170 D (A1, A2) ou +160 D (A3) ; bases du décret n° 2014-2438 au 11 juillet 2014 ; grades « classe exceptionnelle » du décret gouvernemental n° 2016-153 aux montants de 977 et 833 D du décret gouvernemental n° 2018-842 (rétroactif au 26 janvier 2016) ; EPS écoles primaires « hors classe émérite » 953 D et « hors classe » 883 D (et non 713). Aucun cran du décret gouvernemental n° 2016-1 pour ces corps : indécidable.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.45 - [#630](https://github.com/openfisca/openfisca-tunisia/pull/630)
 
 * Correction de paramètres (indemnités spécifiques mensuelles de 54 corps de la fonction publique : décret gouvernemental n° 2016-1 ; lot 20).

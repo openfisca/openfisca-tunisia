@@ -1,44 +1,49 @@
-description: Indemnité spécifique mensuelle des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+description: Indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3) des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
 metadata:
   notes:
+    '2013-06-07':
+    - note: "Valeur de base corrigée de 541 à 541,5 D (décret n° 2013-2227, art. 3 : 541.500) ; les 11 valeurs suivantes relevées de 0,5 D. Lot 21."
+    - note: "Libellé et description corrigés : ce paramètre est l'indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3 ; « منحة التكاليف البيداغوجية »), non l'indemnité spécifique mensuelle du décret n° 2014-3774 (paramètre distinct `indemnite_mensuelle_specifique_2014_3774`, au niveau du corps). Le nom du fichier est conservé. Lot 21."
     '2016-01-01':
     - note: "Décret gouvernemental n° 2016-1 du 5 janvier 2016 (JORT n° 2 du 5 janvier 2016, p. 33-34 ; liste de l'art. 1, tableaux des art. 2 et 3) : cinq tranches cumulatives (art. 2 et 3), catégorie A2, ajoutées à la valeur de base du 31 décembre 2015 (1er janvier 2016 : +60 D, 1er juillet 2016 : +50 D, 1er janvier 2017 : +60 D, 1er avril 2017 : +50 D, 1er avril 2018 : +50 D). Valeurs du 1er mars 2019 à 2025 relevées du cumul (+270 D) : lecture cumulative probable. Tier C lot 20."
-  label_ar: المنحة الخصوصية الشهرية لرتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
-  short_label: Indemnité spécifique mensuelle
+  label_ar: منحة التكاليف البيداغوجية لرتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+  short_label: Indemnité de sujétions pédagogiques
 echelon_1:
-  description: Indemnité spécifique mensuelle de l'échelon 1 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 1 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 1 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 1 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 1
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -79,39 +84,41 @@ echelon_1:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_2:
-  description: Indemnité spécifique mensuelle de l'échelon 2 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 2 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 2 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 2 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 2
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -152,39 +159,41 @@ echelon_2:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_3:
-  description: Indemnité spécifique mensuelle de l'échelon 3 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 3 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 3 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 3 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 3
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -225,39 +234,41 @@ echelon_3:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_4:
-  description: Indemnité spécifique mensuelle de l'échelon 4 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 4 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 4 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 4 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 4
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -298,39 +309,41 @@ echelon_4:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_5:
-  description: Indemnité spécifique mensuelle de l'échelon 5 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 5 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 5 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 5 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 5
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -371,39 +384,41 @@ echelon_5:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_6:
-  description: Indemnité spécifique mensuelle de l'échelon 6 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 6 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 6 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 6 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 6
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -444,39 +459,41 @@ echelon_6:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_7:
-  description: Indemnité spécifique mensuelle de l'échelon 7 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 7 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 7 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 7 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 7
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -517,39 +534,41 @@ echelon_7:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_8:
-  description: Indemnité spécifique mensuelle de l'échelon 8 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 8 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 8 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 8 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 8
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -590,39 +609,41 @@ echelon_8:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_9:
-  description: Indemnité spécifique mensuelle de l'échelon 9 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 9 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 9 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 9 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 9
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -663,39 +684,41 @@ echelon_9:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_10:
-  description: Indemnité spécifique mensuelle de l'échelon 10 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 10 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 10 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 10 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 10
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -736,39 +759,41 @@ echelon_10:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_11:
-  description: Indemnité spécifique mensuelle de l'échelon 11 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 11 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 11 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 11 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 11
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -809,39 +834,41 @@ echelon_11:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_12:
-  description: Indemnité spécifique mensuelle de l'échelon 12 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 12 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 12 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 12 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 12
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -882,39 +909,41 @@ echelon_12:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_13:
-  description: Indemnité spécifique mensuelle de l'échelon 13 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 13 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 13 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 13 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 13
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -955,39 +984,41 @@ echelon_13:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_14:
-  description: Indemnité spécifique mensuelle de l'échelon 14 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 14 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 14 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 14 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 14
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1028,39 +1059,41 @@ echelon_14:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_15:
-  description: Indemnité spécifique mensuelle de l'échelon 15 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 15 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 15 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 15 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 15
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1101,39 +1134,41 @@ echelon_15:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_16:
-  description: Indemnité spécifique mensuelle de l'échelon 16 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 16 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 16 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 16 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 16
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1174,39 +1209,41 @@ echelon_16:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_17:
-  description: Indemnité spécifique mensuelle de l'échelon 17 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 17 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 17 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 17 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 17
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1247,39 +1284,41 @@ echelon_17:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_18:
-  description: Indemnité spécifique mensuelle de l'échelon 18 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 18 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 18 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 18 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 18
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1320,39 +1359,41 @@ echelon_18:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_19:
-  description: Indemnité spécifique mensuelle de l'échelon 19 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 19 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 19 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 19 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 19
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1393,39 +1434,41 @@ echelon_19:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_20:
-  description: Indemnité spécifique mensuelle de l'échelon 20 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 20 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 20 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 20 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 20
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1466,39 +1509,41 @@ echelon_20:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_21:
-  description: Indemnité spécifique mensuelle de l'échelon 21 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 21 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 21 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 21 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 21
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."
@@ -1539,39 +1584,41 @@ echelon_21:
         href: "https://www.pist.tn/jort/2022/2022F/Jo1202022.pdf"
         note: "Tableau de l'art. 2 : p. 2966. Catégorie A2 : catégorie du grade (statut). Valeur relevée de +270 D : cumul des tranches du décret gouvernemental n° 2016-1 du 5 janvier 2016 (lot 20) ; lecture cumulative : probable."
 echelon_22:
-  description: Indemnité spécifique mensuelle de l'échelon 22 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
+  description: Indemnité de sujétions pédagogiques de l'échelon 22 des maitres dapplications principaux du corps des personnels enseignants exerçant dans les écoles primaires
   values:
     '2013-06-07':
-      value: 541.0
+      value: 541.5
     '2016-01-01':
-      value: 601.0
+      value: 601.5
     '2016-07-01':
-      value: 651.0
+      value: 651.5
     '2017-01-01':
-      value: 711.0
+      value: 711.5
     '2017-04-01':
-      value: 761.0
+      value: 761.5
     '2018-04-01':
-      value: 811.0
+      value: 811.5
     '2019-03-01':
-      value: 901.0
+      value: 901.5
     '2020-01-01':
-      value: 991.0
+      value: 991.5
     '2020-08-01':
-      value: 1081.0
+      value: 1081.5
     '2022-10-01':
-      value: 1171.0
+      value: 1171.5
     '2024-01-01':
-      value: 1261.0
+      value: 1261.5
     '2025-01-01':
-      value: 1351.0
+      value: 1351.5
   metadata:
-    label_ar: المنحة الخصوصية الشهرية للدرجة 22 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
+    label_ar: منحة التكاليف البيداغوجية للدرجة 22 من رتبة معلم تطبيق أول (سلك الأعوان المدرسين بالمدارس الابتدائية)
     short_label: Échelon 22
     unit: currency
     reference:
       '2013-06-07':
-        title: Décret 2013-2227
+        title: "Décret n° 2013-2227 du 3 juin 2013 fixant le régime de rémunération du corps des enseignants exerçant dans les écoles primaires, article 3"
+        href: "https://www.pist.tn/jort/2013/2013F/Jo0462013.pdf"
+        note: "JORT n° 46 du 7 juin 2013, p. 1782 (tableau de l'article 3, « indemnité de sujétions pédagogiques ») : Maître d'application principal, 541.500 D par mois (valeur antérieure : 541 D ; +0,5 D reporté sur toutes les valeurs suivantes). Pas de clause d'effet rétroactive : date retenue = publication au JORT (7 juin 2013). Lot 21."
       '2016-01-01':
         title: "Décret gouvernemental n° 2016-1 du 5 janvier 2016, art. 2, JORT n° 2 du 5 janvier 2016, p. 34 (tranche 1 sur 5, 1er janvier 2016 : catégorie A2 +60 D)"
         note: "Liste de l'art. 1 (p. 33), tableaux des art. 2-3 (p. 34). Degré : établi (montant du cran) ; applicabilité à ce corps et cumul : probable. Lot 20."

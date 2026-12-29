@@ -1,0 +1,33 @@
+description: Indemnité mensuelle spécifique des enseignants des écoles primaires du ministère de l'éducation (décret n° 2014-3774), tous grades du corps, montant uniforme
+values:
+  2015-01-01:
+    value: 30.0
+  2016-01-01:
+    value: 60.0
+  2017-01-01:
+    value: 90.0
+metadata:
+  label_ar: المنحة الشهرية الخاصة لفائدة سلك مدرسي التعليم الابتدائي العاملين بالمدارس الابتدائية التابعة لوزارة التربية
+  short_label: Indemnité mensuelle spécifique (décret 2014-3774)
+  unit: currency
+  reference:
+    2015-01-01:
+    - title: "Décret n° 2014-3774 du 9 octobre 2014 portant création d'une indemnité mensuelle spécifique au profit du corps des enseignants des écoles primaires (JORT n° 85 du 21 octobre 2014, p. 2795), art. 1-3"
+      href: "https://www.pist.tn/jort/2014/2014F/Jo0852014.pdf"
+      note: "Art. 2 : 90 D servis en 3 tranches de 30 D par mois, en janvier 2015, janvier 2016 et janvier 2017 ; valeur cumulée au 2015 : 30 D (tranche 1 sur 3). Le texte dit seulement « en janvier » : 1er janvier retenu, probable. Montant uniforme, sans tableau par grade ; les trois montants sont cumulés (lecture établie par le total de 90 D). Publié au JORT le 21 octobre 2014 (date non retenue comme date d'effet). Art. 47 bis du décret gouvernemental n° 2015-520 (JORT n° 51 du 26 juin 2015, p. 1342) la nomme « indemnité mensuelle spéciale » et confirme le périmètre. Lot 21."
+    2016-01-01:
+    - title: "Décret n° 2014-3774 du 9 octobre 2014 portant création d'une indemnité mensuelle spécifique au profit du corps des enseignants des écoles primaires (JORT n° 85 du 21 octobre 2014, p. 2795), art. 1-3"
+      href: "https://www.pist.tn/jort/2014/2014F/Jo0852014.pdf"
+      note: "Art. 2 : 90 D servis en 3 tranches de 30 D par mois, en janvier 2015, janvier 2016 et janvier 2017 ; valeur cumulée au 2016 : 60 D (tranche 2 sur 3). Le texte dit seulement « en janvier » : 1er janvier retenu, probable. Montant uniforme, sans tableau par grade ; les trois montants sont cumulés (lecture établie par le total de 90 D). Publié au JORT le 21 octobre 2014 (date non retenue comme date d'effet). Art. 47 bis du décret gouvernemental n° 2015-520 (JORT n° 51 du 26 juin 2015, p. 1342) la nomme « indemnité mensuelle spéciale » et confirme le périmètre. Lot 21."
+    2017-01-01:
+    - title: "Décret n° 2014-3774 du 9 octobre 2014 portant création d'une indemnité mensuelle spécifique au profit du corps des enseignants des écoles primaires (JORT n° 85 du 21 octobre 2014, p. 2795), art. 1-3"
+      href: "https://www.pist.tn/jort/2014/2014F/Jo0852014.pdf"
+      note: "Art. 2 : 90 D servis en 3 tranches de 30 D par mois, en janvier 2015, janvier 2016 et janvier 2017 ; valeur cumulée au 2017 : 90 D (tranche 3 sur 3). Le texte dit seulement « en janvier » : 1er janvier retenu, probable. Montant uniforme, sans tableau par grade ; les trois montants sont cumulés (lecture établie par le total de 90 D). Publié au JORT le 21 octobre 2014 (date non retenue comme date d'effet). Art. 47 bis du décret gouvernemental n° 2015-520 (JORT n° 51 du 26 juin 2015, p. 1342) la nomme « indemnité mensuelle spéciale » et confirme le périmètre. Lot 21."
+documentation: |-
+  Indemnité distincte de l'indemnité de sujétions pédagogiques (décret n° 2013-2227, art. 3 ; paramètres `indemnite_specifique_mensuelle` des grades) :
+  titre du décret « منحة شهرية خاصة » (art. 2 : « المنحة الشهرية الخاصة »), créée au profit du corps régi par le décret n° 2013-2225
+  (enseignants des écoles primaires du ministère de l'éducation). Elle est soumise à l'impôt sur le revenu et aux retenues pour la retraite (art. 3).
+  Montant uniforme : 30 D en janvier 2015, 60 D en janvier 2016, 90 D à partir de janvier 2017 (aucun texte modificatif trouvé : valeur maintenue ;
+  datation « 1er janvier » probable). Elle n'est pas dans la liste de l'article 1 du décret gouvernemental n° 2016-1 ni dans celle du décret
+  gouvernemental n° 2019-209 : elle s'additionne aux sujétions pédagogiques (et à leurs crans) sans effet sur eux (probable : aucun des textes ne cite l'autre).
+  Exclus : enseignants du ministère de la jeunesse (corps du décret n° 2014-1808) : probable.
