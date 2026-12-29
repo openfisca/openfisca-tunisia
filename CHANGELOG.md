@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.53 - [#638](https://github.com/openfisca/openfisca-tunisia/pull/638)
+
+* Correction de paramètres (indemnités spécifiques mensuelles, risque de contagion : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; lot D. 2007-267, PR b).
+* Zones impactées : `parameters/fonction_publique/{infirmiers_de_la_sante_publique/{infirmier,infirmier_major},techniciens_superieurs_de_la_sante_publique/{technicien_superieur,technicien_superieur_major,technicien_superieur_principal}}_de_la_sante_publique/indemnite_specifique_mensuelle.yaml` (5 grades, 25 échelons chacun).
+* Détails :
+  - Paliers du 1er avril 2007 (valeur avant la 3e tranche, non transférée) et du 1er juillet 2007 (3e tranche, décret n° 2007-1673 du 5 juillet 2007, art. 1, JORT n° 56 du 13 juillet 2007, p. 2359 : A1 31, A2 28, A3 24,5, B 20 D) = valeur à terme du modèle − transfert (B 232, A2 340, A3 297, A1 408 D).
+  - Toutes les valeurs postérieures (2010-07-01 à 2025-01-01) réduites du transfert ; aucun barème absolu postérieur trouvé.
+  - Probable : imputation entière du transfert sur cette indemnité. Contrôle sur les grades d'éducation physique (décret n° 2014-2438) : chaîne sans transfert trop haute de 253-314 D, avec transfert trop basse de 87-94 D (cran 2011 probable non trouvé) ; inspection (lot 25) exacte avec transfert.
+
 ### 0.201.52 - [#637](https://github.com/openfisca/openfisca-tunisia/pull/637)
 
 * Correction de paramètres (indemnités spécifiques mensuelles : transfert au traitement de base du 1er avril 2007, décret n° 2007-267 ; lot D. 2007-267, PR a).
