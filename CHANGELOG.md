@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.50 - [#635](https://github.com/openfisca/openfisca-tunisia/pull/635)
+
+* Correction de paramètres (indemnités spécifiques mensuelles : conseillers des services publics, animateurs culturels, jeunesse et sports ; lot 24).
+* Zones impactées : `parameters/fonction_publique/{conseillers_services_publics,animateurs_culturels,personnels_enseignants_jeunesse_sports}/*/indemnite_specifique_mensuelle.yaml` (31 fichiers ; 183 lignes du lot, 3 053 valeurs échelon par date).
+* Détails :
+  - Conseillers des services publics : chaîne 2015-01-01 (+50 D, décret gouvernemental n° 2015-462), 2016-01-01 (+60), 2016-07-01 (+50), 2017-01-01 (+60), 2017-04-01 (+50) et 2018-04-01 (+50) (décret gouvernemental n° 2016-1) posée pour les échelons 2 à 25. Le tableau du décret gouvernemental n° 2017-813 (JORT n° 54 du 7 juillet 2017, p. 2351 : 966 / 1 220 / 1 396 / 1 766 D) est le cliché au 1er juillet 2016 (806 + 160, 1 060 + 160, 1 236 + 160) : il crée en plus la tranche des échelons 13 et plus (+370 D, posée au 2017-07-07, publication, aucune clause d'effet). Valeurs du 2019-03-01 à 2025-01-01 relevées de 320 D (échelons 2 à 12) et de 690 D (échelons 13 à 25).
+  - Animateurs culturels : tranche de 35 D du 1er janvier 2013 omise (le tableau du décret n° 2014-2438 vaut le décret n° 2012-3084 + 35 D) ; paliers de 2016 et crans de 2017-2018 ajoutés ; le barème du décret gouvernemental n° 2017-69 (JORT n° 5 du 17 janvier 2017) intègre déjà le décret gouvernemental n° 2015-462 et le palier de 2016 : pas de +50 D. La date du 6 janvier 2017 (signature) est remplacée par le 1er janvier 2017 (effet du palier général de 2016-1). Valeurs de 2019 à 2025 relevées de 160 D (145 D pour le professeur adjoint).
+  - Jeunesse et sports : paliers généraux du décret gouvernemental n° 2016-1 (art. 2) ajoutés au 2016-01-01 (au 2016-01-26 pour les deux classes exceptionnelles, valeur relevée) et au 2017-01-01 ; valeurs de 2019 à 2025 inchangées (le barème du décret gouvernemental n° 2019-958 les intègre). Le « spécifique » de 2016-1 (art. 3) n'est pas retenu.
+  - Contrôle : presse du 29 avril 2020 confirmant les montants du décret gouvernemental n° 2017-813 ; crans de 2017-2018 non confirmés par une source indépendante, aucune contradiction. Montants et identités arithmétiques : établis ; cumul des crans : probable.
+  - Non modifié : inspection pédagogique (indécidable : la chaîne 2002-2014 n'est pas modélisée) ; les quatre grades d'animateurs absents (853, 943, 967, 1 087 D) ne sont pas créés ; indemnité spécifique des conseillers avant le 2014-04-01 (valeur 0, chaîne 1998-2014 à reconstituer).
+  - Modèle rechargé relu contre le fichier de résultats : 3 053 valeurs, 0 écart.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.49 - [#634](https://github.com/openfisca/openfisca-tunisia/pull/634)
 
 * Correction de paramètres (indemnités spécifiques mensuelles, décret gouvernemental n° 2015-462 ; lot 23 bis).
