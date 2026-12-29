@@ -9,6 +9,7 @@
   - Enseignants des écoles préparatoires et des lycées (`enseignants_lycees`) et enseignants de langue anglaise et d'informatique : deux tranches seulement (art. 2, 1er janvier 2016 et 1er janvier 2017 : +60 D chacune, soit +120 D relevés de 2019 à 2025) ; l'art. 3 n'est pas appliqué, l'art. 4 le déclarant non cumulable avec la majoration du décret gouvernemental n° 2015-1162 du 3 septembre 2015 (lecture probable).
   - Maîtres principaux d'éducation physique et sportive : valeur de 459,5 D datée du 11 juillet 2014 (décret n° 2014-2438, même montant que le décret gouvernemental n° 2016-153, date de publication : probable) au lieu du 26 janvier 2016.
   - Non appliqué : corps de valeur nulle (aucune ISM au modèle), corps exclus ou à instruire par le juriste ; voir la description de la PR.
+  - Lecture cumulative non confirmée par une grille indépendante : aucune grille, aucun bulletin ni simulateur postérieur à 2018 donnant l'indemnité spécifique seule n'a été trouvé (recherche du 29 décembre 2026) ; aucune source ne la contredit. Pour les maîtres du primaire, les décrets n° 2015-522 et 2019-215 ne visent que des grades supérieurs, et l'art. 4 du décret 2016-1 ne vise que le décret n° 2015-1162 : lecture actuelle confirmée (établi).
   - Aucune formule ni aucun test ne lit ces paramètres.
 
 ### 0.201.44 - [#629](https://github.com/openfisca/openfisca-tunisia/pull/629)
