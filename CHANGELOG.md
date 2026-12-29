@@ -1,5 +1,18 @@
 # Changelog
 
+### 0.201.51 - [#636](https://github.com/openfisca/openfisca-tunisia/pull/636)
+
+* Correction de paramètres et création de paramètres (indemnités spécifiques mensuelles : inspection pédagogique, conseillers des services publics, animateurs culturels, jeunesse et sports ; lot 25).
+* Zones impactées : `parameters/fonction_publique/{personnels_de_l_inspection_pedagogique,conseillers_services_publics,animateurs_culturels}/*/{indemnite_specifique_mensuelle,traitement_de_base}.yaml` ; nouveaux : quatre grades d'animateurs culturels, nœud `parameters/fonction_publique/enseignants_education_physique_jeunesse_sports/` (403 lignes du lot appliquées, 4 878 valeurs échelon par date relues).
+* Détails :
+  - Inspection pédagogique : chaîne 2002-2018 posée (18 paliers du 1er mai 2002 au 1er avril 2018) avec le transfert de 408 D au traitement de base du 1er avril 2007 (décret n° 2007-267, art. 1-2). Le barème du décret gouvernemental n° 2017-347/349 (JORT n° 20 du 10 mars 2017) est le cliché au 1er juillet 2016 (niveau au 1/1/2013 + 50 + 60 + 50 : identité exacte sur trois grades). Valeurs 2015 : 1 298 / 1 044 / 879 D (le modèle sous-estimait de 279 / 199 / 159 D) ; inspecteur général : 1 408 D et non 1 658 D (rang nouveau « expert »), valeurs de 2019 à 2025 abaissées de 90 D ; inspecteurs et principaux : relèvement de 160 D en 2019-2025 (lecture cumulative, probable).
+  - Conseillers des services publics : chaîne 1998-2013 posée (17 paliers) avec le transfert de −408 D du 1er avril 2007 ; paliers établis, niveaux absolus probables (ancre : décret n° 2014-61). L'échelon 1 n'est plus cité depuis le 1er avril 2014 : valeur indécidable, non posée.
+  - Animateurs culturels : quatre grades créés par le décret gouvernemental n° 2017-67 (JORT n° 5 du 17 janvier 2017) : professeur principal émérite et professeur émérite, avec ou sans classe exceptionnelle ; 25 échelons, traitement de base (décret n° 2007-268) et indemnité 1 087 / 967 / 943 / 853 D (décret gouvernemental n° 2017-69, art. 3) avec crans cumulés (probable). Grades « hors classe » et « principal hors classe » portés à 25 échelons au 2017-01-17 (décrets gouvernementaux n° 2017-67 et 2017-68) : échelon n = niveau n. Référence de 2017-69 corrigée (texte français, pages).
+  - Jeunesse et sports : nouveau paramètre distinct `indemnite_specifique_mensuelle_distincte` (décret n° 2014-2149, décrets gouvernementaux n° 2015-1229, 2015-2720 et 2019-759) : trois régimes à montant uniforme (240 D à terme). Aucune formule ne le lit.
+  - Non posé : inspecteur principal de la vie scolaire après 2017-01-01 (indécidable) ; cadres des métiers du sport (date d'effet de l'extension indécidable) ; « spécifique » de 2016-1 pour ces corps.
+  - Modèle rechargé relu contre les fichiers de résultats : 4 878 valeurs, 0 écart. Établi : paliers et identités ; probable : cumul des crans de 2017-2018 et de 2019 à 2025, applicabilité du +35 D de 2013 aux animateurs.
+  - Aucune formule ni aucun test ne lit ces paramètres.
+
 ### 0.201.50 - [#635](https://github.com/openfisca/openfisca-tunisia/pull/635)
 
 * Correction de paramètres (indemnités spécifiques mensuelles : conseillers des services publics, animateurs culturels, jeunesse et sports ; lot 24).
