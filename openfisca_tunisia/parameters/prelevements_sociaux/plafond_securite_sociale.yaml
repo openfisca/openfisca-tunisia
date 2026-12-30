@@ -1,10 +1,18 @@
 description: Plafond de la sécurité sociale (en SMIG)
 values:
-  1960-01-01:
+  1974-01-01:
     value: 6
 metadata:
+  reference:
+    1974-01-01:
+    - title: "Décret n° 74-499 du 27 avril 1974, relatif au régime de vieillesse, d'invalidité et de survivants dans le secteur non agricole, article 18"
+      href: "https://www.pist.tn/jort/1974/1974F/Jo03074.pdf"
+      note: "JORT n° 30 du 30 avril - 3 mai 1974, p. 917 (art. 18), lu à l'image (fascicule scanné) le 30/12/2026 : les salaires de référence de la pension ne sont pris en compte « que dans la limite de six fois le SMIG rapporté à une durée d'occupation annuelle de 2 400 heures ». Entrée en vigueur au 1er janvier 1974 (art. 64, p. 919). Le rectificatif (JORT n° 39 de 1974, p. 1252) n'est pas lu."
   notes:
-    1960-01-01:
-    - note: "Indécidable (D) : plafond de 6 SMIG non trouvé dans un texte. La loi n° 60-30 du 14 décembre 1960 (JORT n° 57 de 1960, p. 1602-1613, fascicule scanné, lue par OCR le 27/12/2026) ne mentionne aucun plafond de salaire en SMIG : seulement le « salaire minimum légal du manœuvre » pour les allocations familiales. Le plafond relève sans doute d'un décret d'assiette (décret n° 74-499 et prédécesseurs), non lu. Pistes : décrets d'application de 1960-1961, régime de 1974, catalogue JORT 1960-1975 (« plafond », « assiette ») (tier C)."
+    1974-01-01:
+    - note: "Portée : plafond des salaires de référence de la pension (régime non agricole), pas de l'assiette des cotisations. Le même décret (art. 9, p. 916) fixe la cotisation vieillesse à 3,75 % des salaires visés à l'art. 42 de la loi n° 60-30, sans plafond. Avant 1974 : aucun plafond de cotisation trouvé (loi n° 60-30, art. 40-42, JORT n° 57 de 1960, p. 1605 ; décret n° 71-452, JORT n° 56 de 1971, p. 1700-1701, sans plafond) ; le seul plafond de la période est celui, en francs, de l'art. 27 de la loi n° 57-73 (JORT n° 43 du 20/12/1957, p. 588 : rentes d'accidents du travail, auquel renvoie l'art. 88 de la loi n° 60-30 pour les indemnités en espèces). L'ancienne date de 1960 n'avait pas de texte ; elle est retirée (TXT-22, tier C). Reports : lois modificatives de la loi n° 60-30 (61-9, 63-26, 64-31, 70-34, 75-82) et loi n° 60-33, non lues ; plafond d'assiette après 1974 non cherché."
   label_ar: سقف الضمان الاجتماعي (بعدد مرات الأجر الأدنى المضمون لمختلف المهن)
   unit: /1
+documentation: |-
+  Le texte qui le fonde borne les salaires de référence de la pension du régime non agricole ; il ne plafonne
+  pas l'assiette des cotisations.

@@ -1,5 +1,14 @@
 # Changelog
 
+### 0.201.60 - [#645](https://github.com/openfisca/openfisca-tunisia/pull/645)
+
+* Correction de paramètre (TXT-22, tier C : plafond de la sécurité sociale).
+* Zones impactées : `parameters/prelevements_sociaux/plafond_securite_sociale.yaml`.
+* Détails :
+  - « 6 SMIG » daté du 1er janvier 1974 (et non 1960) : décret n° 74-499 du 27 avril 1974, art. 18 (JORT n° 30 de 1974, p. 917, lu à l'image), plafond des salaires de référence de la pension du régime non agricole ; effet au 1er janvier 1974 (art. 64).
+  - Portée précisée : pas de plafond de l'assiette des cotisations (art. 9 du même décret, 3,75 % sans plafond) ; aucun plafond de cotisation trouvé de 1960 à 1973 (loi n° 60-30, D. 71-452) ; l'art. 27 de la loi n° 57-73 (JORT n° 43 de 1957, p. 588) plafonne en francs les rentes d'accidents du travail.
+  - Aucune formule ne lit ce paramètre.
+
 ### 0.201.59 - [#644](https://github.com/openfisca/openfisca-tunisia/pull/644)
 
 * Correction de paramètres (reports du lot 25 : indemnité spécifique mensuelle de l'inspection pédagogique, des conseillers des services publics et des animateurs culturels).
