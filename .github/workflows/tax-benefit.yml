@@ -100,7 +100,7 @@ jobs:
         run: ssh -J ssh-proxy@editor.parameters.tn.tax-benefit.org:2222 debian@10.130.3.2 "cd openfisca-tunisia && git pull && sudo systemctl restart tn-parameters-edit.service"
 
   deploy_simulator:
-    uses: tax-benefit/actions/.github/workflows/deploy.yml@v2.1.0
+    uses: tax-benefit/actions/.github/workflows/deploy.yml@v2.2.0
     with:
       python_package: "openfisca_tunisia"
     secrets:
