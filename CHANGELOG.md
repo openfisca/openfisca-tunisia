@@ -1,5 +1,12 @@
 # Changelog
 
+### 0.201.61 - [#648](https://github.com/openfisca/openfisca-tunisia/pull/648)
+
+* Correction de métadonnées (assurance maladie du RSNA, 1996-2007).
+* Zones impactées : `parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_{employeur,salarie}/assurances_sociales/maladie.yaml`.
+* Détails :
+  - Valeurs au 1er octobre 1996 (3,4306 % et 1,3194 %) inchangées, mais la note dit désormais qu'elles sont calculées : rétroprojection de la part de 4,75 % du décret n° 2007-1406 (art. 6), ventilée 13/18 et 5/18. Aucun texte antérieur au 1er juillet 2007 ne fixe cette part (recherche du 30/12/2026) ; la loi n° 97-4 ne fonde que le taux global.
+
 ### 0.201.60 - [#645](https://github.com/openfisca/openfisca-tunisia/pull/645)
 
 * Correction de paramètre (TXT-22, tier C : plafond de la sécurité sociale).
